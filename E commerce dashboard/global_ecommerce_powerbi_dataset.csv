@@ -1,0 +1,2001 @@
+Date,Country,Region,City,Product_Category,Product_Name,Sales,Profit,Quantity,Customer_Satisfaction,Marketing_Spend,Website_Visits,Returns,Shipping_Days
+2024-12-31,Canada,North America,Toronto,Home,Mixer,383979,28462.96,1,2.8,68444,3969,10,5
+2025-08-10,United States,North America,Chicago,Electronics,Tablet,265383,32844.85,8,3.5,15792,1824,10,8
+2025-04-19,United States,North America,New York,Fashion,Handbag,85661,11126.05,2,2.8,12580,9254,10,8
+2024-08-19,Canada,North America,Toronto,Electronics,Tablet,442575,76905.87,6,4.1,44052,9974,9,5
+2025-02-21,Pakistan,Asia,Islamabad,Sports,Gym Bag,304837,44307.49,12,2.7,83929,5878,1,8
+2025-05-05,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,218473,15570.74,15,4.0,23501,3613,9,4
+2025-07-02,Canada,North America,Toronto,Electronics,Laptop,421164,100909.45,17,3.7,82758,4378,8,4
+2024-09-14,United Kingdom,Europe,Manchester,Fashion,Handbag,44215,5070.38,16,4.3,17946,8290,1,6
+2026-05-03,United Arab Emirates,Middle East,Dubai,Home,Mixer,288211,64053.78,8,3.9,7048,7208,2,4
+2026-05-02,Pakistan,Asia,Karachi,Home,Mixer,374541,35766.71,7,3.5,67863,1826,1,2
+2025-05-12,Canada,North America,Vancouver,Home,Vacuum Cleaner,86475,15161.1,7,4.7,82151,1763,8,10
+2025-01-31,Germany,Europe,Berlin,Fashion,Jacket,451909,54151.61,13,3.0,76173,9146,8,3
+2026-01-09,United States,North America,New York,Home,Air Fryer,193930,55093.32,15,4.3,19339,8235,6,9
+2026-01-09,United Kingdom,Europe,Manchester,Sports,Tennis Racket,225773,47951.03,7,4.7,43969,3136,1,5
+2024-09-27,India,Asia,Delhi,Home,Vacuum Cleaner,349075,92346.93,6,4.6,93991,8552,3,10
+2024-07-03,United Arab Emirates,Middle East,Dubai,Home,Mixer,485239,93008.16,20,5.0,27187,1751,1,5
+2024-08-31,United Kingdom,Europe,Manchester,Home,Mixer,308001,55135.28,1,3.7,82830,3081,3,3
+2025-02-08,Germany,Europe,Berlin,Fashion,Jacket,315739,32262.67,2,4.1,48282,8556,9,8
+2025-09-30,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,449851,107174.19,18,3.0,73748,9129,7,9
+2026-04-04,United States,North America,Chicago,Sports,Gym Bag,255935,20551.78,5,3.6,65667,6612,9,6
+2025-01-22,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,151131,30315.71,20,4.1,41326,545,5,4
+2025-07-10,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,143829,9460.07,3,3.2,58679,2657,2,8
+2024-12-22,Saudi Arabia,Middle East,Riyadh,Sports,Football,433596,84622.59,10,4.8,97769,3090,0,7
+2025-08-30,Saudi Arabia,Middle East,Riyadh,Sports,Football,258971,33169.6,19,2.8,93196,8453,10,1
+2024-10-27,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,243270,12876.26,8,4.1,57374,9308,10,5
+2026-06-05,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,95224,22114.4,18,2.7,67234,4364,8,4
+2025-08-02,United States,North America,Los Angeles,Fashion,Handbag,399966,51676.26,15,5.0,79148,3718,9,7
+2024-08-30,United States,North America,New York,Electronics,Tablet,378627,50544.36,16,2.8,63467,6015,10,10
+2025-05-09,Pakistan,Asia,Karachi,Electronics,Laptop,307645,90158.37,16,2.6,75560,9365,6,6
+2025-06-05,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,467574,56141.42,19,2.7,40907,6044,5,1
+2026-02-08,Canada,North America,Toronto,Sports,Gym Bag,70311,12384.7,1,4.4,50576,4571,7,8
+2026-05-06,Canada,North America,Toronto,Fashion,Shoes,176642,30411.55,7,2.9,10846,6914,8,4
+2026-06-18,United Kingdom,Europe,Manchester,Electronics,Laptop,403104,78539.06,15,3.3,7610,3670,10,7
+2026-05-04,India,Asia,Mumbai,Home,Air Fryer,102486,8142.22,1,3.3,23610,2659,5,6
+2026-01-05,United States,North America,Los Angeles,Sports,Gym Bag,135201,31030.64,5,4.9,46881,4295,9,5
+2026-02-03,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,431771,71396.55,1,4.7,29841,6280,5,4
+2026-03-07,India,Asia,Bangalore,Electronics,Smartphone,428798,85648.03,19,2.6,78946,3833,6,4
+2025-09-20,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,473752,24851.98,20,2.5,10181,8619,6,5
+2025-08-23,India,Asia,Mumbai,Fashion,Jacket,158440,12731.64,10,3.9,73293,585,3,10
+2024-09-24,India,Asia,Bangalore,Sports,Tennis Racket,14567,3919.89,17,4.0,52297,9467,3,2
+2025-07-21,Germany,Europe,Berlin,Sports,Football,188907,28589.62,14,4.9,12649,8062,1,10
+2025-08-05,Germany,Europe,Munich,Electronics,Tablet,10763,1096.13,8,4.0,9474,9893,10,1
+2024-09-30,Pakistan,Asia,Lahore,Electronics,Tablet,451799,87478.63,5,3.6,89830,8682,3,7
+2024-12-26,India,Asia,Mumbai,Sports,Football,144093,29027.31,15,3.3,65213,8784,3,9
+2024-06-28,Pakistan,Asia,Karachi,Electronics,Laptop,72658,9329.12,13,2.9,19858,6711,3,1
+2025-02-12,India,Asia,Mumbai,Sports,Gym Bag,118558,6138.4,7,3.0,29898,6553,6,8
+2025-10-12,Germany,Europe,Munich,Fashion,Jacket,398783,39794.95,5,5.0,38274,8217,4,4
+2025-09-11,Germany,Europe,Berlin,Electronics,Laptop,428406,85967.47,2,3.6,46162,3540,9,10
+2025-11-08,Pakistan,Asia,Lahore,Fashion,Handbag,490051,91073.19,17,4.3,73030,5916,1,2
+2025-09-12,United Kingdom,Europe,London,Home,Air Fryer,288797,78534.32,19,4.3,79640,8988,6,3
+2025-06-24,Canada,North America,Toronto,Home,Mixer,292561,75540.79,17,4.9,65391,1998,4,4
+2025-07-24,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,417103,35377.33,10,3.8,48848,5370,4,6
+2025-09-26,Canada,North America,Toronto,Electronics,Smartphone,407283,81437.26,16,3.3,25940,6047,10,5
+2025-06-15,Germany,Europe,Berlin,Sports,Tennis Racket,285294,63694.86,10,3.0,94706,5021,7,1
+2025-02-21,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,333138,88925.21,18,2.9,51105,1615,2,7
+2025-11-12,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,120400,26778.68,19,2.8,11907,7603,6,4
+2025-02-10,United Kingdom,Europe,Manchester,Home,Air Fryer,215118,46214.59,17,3.1,15542,2635,6,2
+2026-04-10,United Kingdom,Europe,London,Sports,Tennis Racket,81352,22386.66,8,3.4,31313,6849,9,3
+2025-03-22,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,354564,81676.71,5,2.8,15714,2882,3,3
+2025-04-25,Germany,Europe,Munich,Electronics,Tablet,209007,20616.67,8,4.6,94491,9540,2,10
+2024-09-06,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,151688,18153.99,17,2.8,16285,1477,1,1
+2026-05-18,United States,North America,Los Angeles,Fashion,Shoes,236639,53670.35,17,2.6,16187,764,9,5
+2026-03-13,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,42914,3316.79,6,3.8,99614,2309,1,6
+2024-11-27,Pakistan,Asia,Islamabad,Sports,Football,156456,8302.09,13,4.6,50212,2373,10,5
+2025-08-13,Canada,North America,Toronto,Fashion,Shoes,34555,9570.78,19,3.2,99448,300,10,4
+2025-12-16,Canada,North America,Toronto,Sports,Football,305463,56810.27,18,4.1,12111,170,2,1
+2024-11-19,United Kingdom,Europe,London,Sports,Football,453028,130816.88,19,3.8,7356,6573,8,1
+2026-01-09,Canada,North America,Vancouver,Fashion,Shoes,408501,42760.05,13,3.2,40605,5517,8,4
+2025-07-24,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,134876,14879.28,13,3.2,41093,2035,5,2
+2026-05-31,Canada,North America,Toronto,Home,Mixer,253782,64085.69,11,4.3,85063,218,8,6
+2026-02-15,India,Asia,Delhi,Electronics,Laptop,495081,55116.97,5,2.5,46172,1696,9,7
+2025-09-25,Canada,North America,Toronto,Fashion,Jacket,346718,28972.83,16,3.2,77023,8595,2,6
+2025-03-15,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,269259,56530.86,10,3.6,40540,2288,0,1
+2025-09-19,Pakistan,Asia,Islamabad,Fashion,Shoes,231401,35319.87,6,4.2,58784,1921,4,10
+2025-09-13,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,260229,14860.29,20,3.9,39336,5852,6,6
+2026-03-05,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,305959,43297.25,14,4.2,16364,5742,10,1
+2024-12-09,India,Asia,Bangalore,Electronics,Tablet,198855,48298.02,10,4.4,12577,5117,9,2
+2026-05-21,Pakistan,Asia,Islamabad,Electronics,Tablet,369561,52101.4,10,3.8,89699,8544,9,4
+2024-07-06,United Kingdom,Europe,Manchester,Fashion,Shoes,107062,8304.19,4,4.7,27858,4981,2,7
+2026-05-14,Germany,Europe,Munich,Electronics,Laptop,27097,5399.42,13,3.8,70906,5057,1,2
+2025-10-27,United States,North America,Los Angeles,Sports,Gym Bag,294688,58763.27,1,4.2,94066,3523,0,1
+2025-07-12,Germany,Europe,Munich,Home,Vacuum Cleaner,366530,19370.62,15,2.5,56094,1682,3,3
+2024-09-25,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,241197,59251.91,20,2.6,17620,2997,1,5
+2025-02-10,Canada,North America,Toronto,Home,Air Fryer,394717,31535.8,3,2.9,91242,4487,8,6
+2026-01-11,Canada,North America,Vancouver,Sports,Football,294742,35292.21,4,3.6,72936,2806,7,9
+2024-07-07,Germany,Europe,Berlin,Home,Mixer,66449,7688.88,5,2.6,16692,3054,10,10
+2025-01-04,Canada,North America,Toronto,Fashion,Handbag,183408,48062.76,12,2.5,53623,3234,9,4
+2026-01-26,United States,North America,New York,Electronics,Laptop,288627,32283.62,2,4.4,14043,8653,8,2
+2026-05-21,United States,North America,New York,Home,Air Fryer,339368,83929.71,10,3.5,46202,316,4,1
+2025-10-09,Germany,Europe,Berlin,Electronics,Laptop,317878,33111.02,10,2.7,85641,7865,8,2
+2024-09-30,Canada,North America,Toronto,Home,Air Fryer,421240,24147.49,16,3.0,73419,5054,1,1
+2025-11-18,Canada,North America,Vancouver,Electronics,Tablet,286044,77647.35,14,4.5,39027,5631,0,10
+2025-01-11,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,26660,6579.32,14,3.1,21835,2871,7,5
+2024-07-11,Saudi Arabia,Middle East,Jeddah,Sports,Football,466413,109850.4,6,4.7,95156,963,0,7
+2026-06-16,Pakistan,Asia,Lahore,Sports,Tennis Racket,284466,50797.29,8,2.9,96513,4650,8,8
+2025-03-29,Germany,Europe,Berlin,Electronics,Smartphone,452128,97919.76,18,2.9,49890,6812,4,7
+2025-12-14,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,237173,30213.04,18,2.7,40808,5292,2,2
+2025-06-15,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,456771,93056.13,12,3.0,12008,1354,9,10
+2026-06-22,United States,North America,Los Angeles,Home,Air Fryer,65973,9479.42,20,4.8,74682,177,10,2
+2026-05-12,Canada,North America,Toronto,Home,Air Fryer,465336,38782.69,11,4.4,26405,9712,8,5
+2025-12-06,India,Asia,Delhi,Fashion,Shoes,338584,100165.27,12,4.3,87642,4931,0,5
+2025-01-24,United States,North America,Chicago,Sports,Gym Bag,69289,11041.32,5,4.2,71729,3103,6,2
+2024-07-06,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,186280,52807.09,6,2.6,60315,6730,2,10
+2026-03-25,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,120620,30903.82,20,4.1,71436,407,2,3
+2024-07-03,Pakistan,Asia,Lahore,Home,Air Fryer,16949,3925.0,12,5.0,10889,9007,0,1
+2026-03-21,United Kingdom,Europe,Manchester,Electronics,Tablet,166916,37425.19,9,3.4,38423,3309,8,1
+2025-08-03,Saudi Arabia,Middle East,Jeddah,Sports,Football,11209,2538.24,11,3.6,43991,4115,5,3
+2026-04-21,United States,North America,Los Angeles,Electronics,Tablet,199912,27121.93,7,2.9,13069,217,9,3
+2025-01-27,Canada,North America,Vancouver,Electronics,Tablet,353348,50229.57,10,3.7,8412,4188,0,5
+2025-03-02,Saudi Arabia,Middle East,Jeddah,Home,Mixer,83845,20027.1,5,2.8,85814,8431,8,4
+2025-08-08,India,Asia,Bangalore,Home,Vacuum Cleaner,11032,3106.91,11,2.8,83791,672,7,3
+2025-03-22,Canada,North America,Vancouver,Home,Vacuum Cleaner,476173,52325.35,10,3.7,93151,1190,5,9
+2025-02-24,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,231900,45323.86,3,4.9,7852,2085,8,9
+2025-11-16,United States,North America,Los Angeles,Home,Air Fryer,34303,9627.0,13,3.4,62246,8901,8,10
+2024-09-18,United States,North America,New York,Home,Mixer,432746,110848.81,17,4.7,47953,7795,5,2
+2024-11-05,India,Asia,Mumbai,Fashion,Handbag,457031,67679.08,18,4.5,91155,974,10,3
+2024-11-19,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,98044,28146.77,16,3.3,6272,861,1,8
+2025-11-11,Canada,North America,Toronto,Electronics,Tablet,87121,19360.84,13,3.7,9212,3898,7,3
+2024-12-01,India,Asia,Mumbai,Electronics,Tablet,342095,93470.17,14,4.0,26963,7493,6,3
+2026-02-10,Canada,North America,Toronto,Home,Mixer,394757,37390.35,4,2.8,16558,8442,3,4
+2026-06-16,United States,North America,Chicago,Sports,Tennis Racket,251400,64720.72,13,4.6,52736,2462,8,1
+2024-07-17,India,Asia,Delhi,Home,Mixer,205491,34631.52,14,2.6,63253,8513,7,3
+2024-08-30,United States,North America,New York,Sports,Gym Bag,168884,44947.55,14,4.1,77336,6450,7,2
+2025-02-13,India,Asia,Bangalore,Electronics,Tablet,138252,17658.51,14,4.7,46575,9235,3,6
+2025-12-17,Canada,North America,Toronto,Home,Mixer,499132,112973.07,11,3.1,53815,1646,6,7
+2025-07-21,India,Asia,Delhi,Home,Vacuum Cleaner,433097,69533.15,18,4.0,99991,838,4,7
+2025-05-25,Canada,North America,Toronto,Sports,Gym Bag,258977,13143.08,12,3.0,14334,4457,5,3
+2025-11-30,Canada,North America,Vancouver,Electronics,Smartphone,148362,20555.65,1,3.5,30560,2167,6,9
+2026-04-14,Germany,Europe,Berlin,Electronics,Laptop,291052,43568.64,12,3.0,23235,4862,7,5
+2025-02-03,Canada,North America,Vancouver,Fashion,Jacket,382646,84411.37,7,3.5,12027,4745,7,8
+2024-08-10,Canada,North America,Toronto,Sports,Football,292932,56112.44,17,2.8,51425,5047,8,3
+2024-07-13,India,Asia,Delhi,Home,Vacuum Cleaner,179486,38617.18,15,3.4,83768,5565,0,4
+2025-10-12,Pakistan,Asia,Karachi,Electronics,Laptop,269617,51072.97,15,3.1,70133,9412,6,5
+2025-08-08,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,293536,83930.56,13,2.6,74977,8712,3,7
+2025-10-13,Canada,North America,Vancouver,Sports,Football,91058,18956.52,1,4.9,95556,9395,9,3
+2024-10-08,Pakistan,Asia,Lahore,Sports,Tennis Racket,60255,6372.06,13,4.1,85731,840,9,5
+2025-11-28,Germany,Europe,Munich,Home,Air Fryer,89878,24219.82,3,3.5,72439,8402,9,7
+2025-03-10,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,36026,10019.85,9,2.7,99132,1966,8,1
+2025-01-14,Canada,North America,Vancouver,Home,Mixer,243144,68202.42,15,3.8,38293,4980,2,1
+2026-03-10,Canada,North America,Vancouver,Fashion,Jacket,226902,12047.27,9,3.3,47767,6965,7,8
+2024-10-27,United States,North America,Los Angeles,Sports,Tennis Racket,267544,37699.38,4,2.6,80464,3404,7,9
+2026-05-27,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,140742,30943.45,5,3.8,42962,6562,4,10
+2024-07-23,United States,North America,Los Angeles,Fashion,Shoes,269440,76834.06,1,2.8,56838,4115,10,9
+2025-06-23,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,130895,20406.16,19,3.1,47218,7509,2,1
+2025-04-03,India,Asia,Mumbai,Sports,Tennis Racket,245542,27714.9,1,2.8,68474,8973,7,6
+2026-02-09,United States,North America,Chicago,Home,Vacuum Cleaner,144911,28993.4,3,3.7,25563,8455,9,4
+2025-12-07,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,133555,20570.46,15,3.4,35615,660,7,8
+2025-08-19,India,Asia,Delhi,Sports,Tennis Racket,191118,57046.67,11,2.7,30789,3678,5,2
+2025-03-11,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,368167,90449.94,8,4.7,14689,9341,5,1
+2026-05-01,United States,North America,New York,Fashion,Shoes,399616,26260.78,8,2.9,72967,1772,2,2
+2025-10-04,United States,North America,New York,Home,Air Fryer,499970,73671.74,16,4.3,88962,9203,9,1
+2025-05-01,India,Asia,Delhi,Sports,Gym Bag,201067,49950.32,16,3.9,39935,7984,9,2
+2025-07-14,Canada,North America,Toronto,Fashion,Jacket,371292,109632.43,17,3.1,11361,3828,1,2
+2025-05-20,Germany,Europe,Berlin,Electronics,Smartphone,260667,67225.8,13,4.8,88320,8523,9,8
+2026-04-17,United Kingdom,Europe,Manchester,Electronics,Laptop,101633,10665.94,11,4.3,84009,1425,10,5
+2026-02-11,United States,North America,Los Angeles,Sports,Football,32536,3431.33,12,4.7,44805,4789,6,2
+2024-10-20,United Kingdom,Europe,London,Electronics,Smartphone,109091,9590.8,1,3.6,9025,9402,5,2
+2025-12-12,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,24119,4040.92,3,3.1,58505,9371,4,10
+2025-09-18,India,Asia,Bangalore,Sports,Gym Bag,177802,8956.09,20,2.5,76401,5156,4,6
+2026-04-23,United States,North America,Chicago,Home,Mixer,457653,137213.15,11,3.7,94978,8077,0,8
+2025-12-13,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,351209,20668.79,15,4.3,69906,5751,0,8
+2025-01-15,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,431146,125820.43,18,4.8,50320,230,1,3
+2026-02-07,Germany,Europe,Munich,Sports,Tennis Racket,194119,35438.72,4,2.9,20110,820,9,8
+2025-07-02,India,Asia,Delhi,Fashion,Jacket,325494,59000.22,18,2.8,53036,4501,9,9
+2024-12-23,India,Asia,Mumbai,Fashion,Handbag,237203,22689.77,18,5.0,89623,3730,0,10
+2026-02-14,India,Asia,Delhi,Electronics,Tablet,414925,69607.78,10,4.7,19270,1068,4,6
+2025-03-06,Saudi Arabia,Middle East,Jeddah,Home,Mixer,101393,19528.46,13,4.8,65384,5316,2,7
+2024-08-09,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,293682,43416.48,9,4.1,71964,1394,8,4
+2025-10-17,Germany,Europe,Berlin,Sports,Football,277913,19600.58,19,4.5,50539,4352,3,2
+2025-10-17,United States,North America,Chicago,Electronics,Laptop,208984,61436.6,18,2.7,73948,4529,7,3
+2026-01-19,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,88427,12258.93,2,4.6,23594,3102,1,6
+2025-08-25,Pakistan,Asia,Islamabad,Sports,Gym Bag,463541,43411.06,15,3.1,85788,7524,2,7
+2025-05-09,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,362192,70333.64,1,3.5,76743,7853,0,3
+2024-11-06,Pakistan,Asia,Islamabad,Electronics,Tablet,115275,13751.06,12,3.7,84196,6090,9,5
+2025-12-14,Canada,North America,Vancouver,Home,Air Fryer,17780,2193.86,3,4.1,98749,8499,9,6
+2026-01-23,United Kingdom,Europe,London,Fashion,Jacket,118271,23177.83,17,4.3,27974,3188,10,3
+2025-02-10,India,Asia,Mumbai,Sports,Tennis Racket,314360,69517.59,8,3.9,37312,5216,8,1
+2026-03-08,United States,North America,Los Angeles,Sports,Tennis Racket,12816,2137.88,18,4.1,46397,6619,6,2
+2025-08-10,United Arab Emirates,Middle East,Abu Dhabi,Home,Vacuum Cleaner,45634,8496.19,9,3.2,70186,3255,0,4
+2025-06-07,Pakistan,Asia,Islamabad,Fashion,Jacket,455803,42574.01,4,4.0,7489,8309,8,2
+2025-09-14,Pakistan,Asia,Lahore,Sports,Football,79706,21325.74,3,4.8,58745,4672,4,3
+2024-10-13,Pakistan,Asia,Karachi,Fashion,Jacket,371646,62080.19,18,2.9,21612,4025,1,1
+2026-01-17,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,99079,23716.4,12,2.8,56115,2096,1,9
+2025-03-14,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,220714,30639.4,3,3.3,61014,235,1,1
+2024-10-18,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,330804,67743.66,10,4.4,20323,7664,9,2
+2026-05-20,United States,North America,New York,Sports,Football,373212,84362.26,7,4.3,43734,9680,10,4
+2025-03-28,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,32546,8166.59,20,2.8,19669,6777,1,3
+2024-09-29,Pakistan,Asia,Islamabad,Electronics,Tablet,262527,19420.27,11,3.7,60475,6647,8,7
+2025-09-08,India,Asia,Delhi,Sports,Tennis Racket,252351,40180.94,1,4.5,53744,5736,0,8
+2024-09-24,Canada,North America,Toronto,Home,Air Fryer,193064,43492.44,9,2.6,81666,1126,7,9
+2025-10-13,United Kingdom,Europe,London,Home,Vacuum Cleaner,300762,66943.59,9,2.6,96898,8454,7,8
+2026-05-22,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,269471,52340.72,6,2.5,75460,5723,10,5
+2025-03-18,United Kingdom,Europe,Manchester,Home,Air Fryer,418189,78364.53,4,4.0,20513,9642,5,3
+2025-05-24,United Kingdom,Europe,Manchester,Sports,Tennis Racket,465645,82427.12,12,4.5,94597,3127,3,10
+2025-03-14,Pakistan,Asia,Islamabad,Home,Mixer,136591,37218.99,9,3.3,86087,2259,7,3
+2026-01-23,United Kingdom,Europe,London,Home,Mixer,258769,26985.75,6,3.6,83297,8455,4,2
+2025-04-13,Germany,Europe,Berlin,Electronics,Laptop,386542,58711.05,17,4.4,34477,4526,6,10
+2025-04-11,Pakistan,Asia,Islamabad,Electronics,Tablet,449089,73750.9,4,4.2,14856,604,1,3
+2025-04-10,United States,North America,New York,Home,Vacuum Cleaner,306338,39359.34,19,3.9,57450,7702,1,1
+2025-05-12,Germany,Europe,Munich,Sports,Gym Bag,155904,9153.17,5,4.6,14786,910,8,2
+2025-05-11,Canada,North America,Vancouver,Sports,Tennis Racket,482085,144058.95,18,3.3,60739,5494,2,1
+2025-05-24,United States,North America,New York,Home,Air Fryer,380784,41007.4,11,3.3,45222,1433,8,6
+2026-06-03,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,192230,17454.35,7,3.8,84163,6856,8,9
+2025-07-31,United States,North America,Los Angeles,Fashion,Shoes,268340,41851.23,6,2.6,87133,4090,7,10
+2025-03-06,Canada,North America,Vancouver,Home,Air Fryer,440903,53949.87,8,4.9,50723,6361,6,6
+2025-12-21,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,143964,18442.58,10,3.3,57870,236,4,4
+2025-03-04,United Kingdom,Europe,Manchester,Fashion,Handbag,282397,59025.44,16,3.0,10390,2823,10,7
+2025-12-28,Germany,Europe,Munich,Sports,Tennis Racket,137200,22925.2,20,4.9,92090,7904,3,6
+2026-04-09,India,Asia,Mumbai,Electronics,Smartphone,324340,79232.97,6,2.8,32143,6606,4,6
+2024-11-22,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,471304,120525.83,12,4.1,9858,6832,10,7
+2025-03-14,Pakistan,Asia,Lahore,Sports,Tennis Racket,43965,5973.08,6,4.8,68699,6668,2,4
+2025-10-13,Pakistan,Asia,Karachi,Home,Air Fryer,329419,68534.17,4,3.1,91162,2000,1,9
+2024-12-20,India,Asia,Bangalore,Home,Vacuum Cleaner,106805,30882.14,12,3.7,69969,4991,4,7
+2025-07-03,Canada,North America,Vancouver,Sports,Tennis Racket,179163,11120.69,7,3.6,31730,7876,6,2
+2024-11-16,Germany,Europe,Munich,Sports,Tennis Racket,127737,22218.66,1,4.2,14325,6050,10,9
+2024-08-04,Canada,North America,Toronto,Sports,Gym Bag,336551,45804.26,9,4.0,49912,2970,2,1
+2026-04-14,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,220445,15145.55,14,2.5,54977,7503,3,2
+2025-07-27,Pakistan,Asia,Lahore,Home,Air Fryer,443145,75897.57,20,3.0,92857,951,3,3
+2025-01-02,Germany,Europe,Munich,Sports,Football,43738,10759.13,2,3.0,89819,5546,5,10
+2025-07-23,Germany,Europe,Munich,Sports,Gym Bag,246819,56925.9,4,5.0,95324,2327,8,1
+2024-08-24,Canada,North America,Toronto,Electronics,Laptop,476468,73158.18,6,4.3,86845,9802,9,1
+2025-04-13,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,67537,13182.28,13,4.1,7133,1675,4,8
+2025-01-03,Germany,Europe,Munich,Sports,Football,472475,122156.11,3,4.1,71962,6852,4,6
+2024-08-31,Germany,Europe,Munich,Sports,Gym Bag,363107,46431.31,9,4.3,31759,6528,10,7
+2026-02-12,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,19083,4032.75,15,2.5,84492,1557,0,4
+2024-08-08,Germany,Europe,Berlin,Fashion,Jacket,147267,14488.28,4,4.0,27466,5255,6,1
+2025-08-10,United Arab Emirates,Middle East,Abu Dhabi,Home,Vacuum Cleaner,315732,21012.07,4,3.4,27284,2311,2,6
+2025-05-26,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,246101,15919.24,18,4.6,91632,508,7,7
+2025-09-23,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,456582,26194.68,15,4.4,8073,6953,0,7
+2025-08-31,India,Asia,Mumbai,Home,Air Fryer,496854,136152.83,19,3.0,53544,9662,0,5
+2026-04-26,United States,North America,New York,Fashion,Handbag,227519,31954.89,2,4.9,87568,4484,8,9
+2025-01-03,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,232432,62458.84,1,4.0,9843,1783,9,6
+2026-03-15,Pakistan,Asia,Islamabad,Sports,Tennis Racket,278859,71899.61,13,2.7,69488,8697,0,2
+2025-09-21,India,Asia,Bangalore,Sports,Football,429772,62617.15,12,3.8,15141,6502,3,7
+2026-03-30,United States,North America,Chicago,Fashion,Jacket,373518,106007.87,11,2.8,70582,6872,8,1
+2025-09-05,Canada,North America,Vancouver,Sports,Football,284879,31294.32,18,4.7,55175,3545,4,4
+2024-12-25,United States,North America,Los Angeles,Electronics,Smartphone,393195,110585.3,2,2.7,58839,1198,6,9
+2025-11-29,United Kingdom,Europe,Manchester,Fashion,Shoes,202878,39695.39,3,4.7,47908,9885,2,10
+2026-03-07,United Kingdom,Europe,Manchester,Sports,Gym Bag,486455,142253.34,20,3.2,61113,5818,0,4
+2025-10-10,India,Asia,Mumbai,Home,Air Fryer,331996,41424.94,18,2.6,74011,1857,10,3
+2024-11-03,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,498687,26400.12,10,4.6,28282,5503,5,6
+2026-05-13,Pakistan,Asia,Islamabad,Electronics,Smartphone,486375,97471.42,8,3.1,83684,5401,0,7
+2024-08-24,Germany,Europe,Munich,Sports,Football,326624,31693.72,19,2.8,90488,6306,9,4
+2026-05-27,Canada,North America,Toronto,Home,Vacuum Cleaner,410919,57136.27,17,2.7,28084,9478,3,5
+2025-07-11,Pakistan,Asia,Islamabad,Fashion,Handbag,278306,75569.19,13,3.9,5227,7975,4,4
+2025-08-16,United Kingdom,Europe,London,Home,Vacuum Cleaner,346083,59807.39,6,2.6,60589,4799,5,4
+2026-04-03,Germany,Europe,Berlin,Electronics,Tablet,478462,109555.65,20,2.6,22931,3882,9,4
+2025-02-20,United Kingdom,Europe,Manchester,Sports,Tennis Racket,411048,112836.34,10,4.2,92287,3488,7,6
+2024-09-27,Saudi Arabia,Middle East,Jeddah,Home,Mixer,410249,47009.37,19,4.3,25940,6659,1,3
+2025-10-24,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,90849,8110.49,18,2.7,21040,1808,0,2
+2024-12-11,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,227359,12240.53,20,4.5,41154,2147,4,5
+2025-02-25,Germany,Europe,Munich,Electronics,Tablet,209002,22621.05,11,5.0,13739,1626,4,5
+2024-07-27,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,233014,15077.42,19,4.3,16961,3980,3,9
+2025-03-26,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,412385,87686.62,20,3.4,38812,4838,4,8
+2024-09-12,India,Asia,Mumbai,Sports,Football,236777,38266.19,1,4.4,30902,9142,5,4
+2024-08-01,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,414421,100223.16,7,4.3,79144,5621,1,7
+2025-02-11,India,Asia,Bangalore,Home,Vacuum Cleaner,432353,53419.33,16,4.7,56221,3668,10,4
+2024-11-23,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,120237,24134.39,5,2.8,37198,7759,1,3
+2026-03-14,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,231357,46956.47,16,3.8,52470,3366,9,5
+2024-12-10,United Kingdom,Europe,London,Electronics,Smartphone,25899,1643.17,11,4.5,88264,1156,5,3
+2024-07-11,India,Asia,Mumbai,Home,Vacuum Cleaner,296819,56840.94,20,4.8,73281,3067,2,6
+2025-05-08,United States,North America,Los Angeles,Electronics,Laptop,173685,23022.47,4,4.5,44961,6997,3,4
+2025-05-29,United States,North America,New York,Sports,Football,49713,6082.15,18,4.2,16006,4374,9,10
+2025-05-02,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,325884,97064.5,17,3.3,40761,1694,7,1
+2024-09-08,Canada,North America,Vancouver,Sports,Tennis Racket,107448,12788.99,5,4.9,14971,5574,2,1
+2025-08-25,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,333895,43998.88,14,3.2,6437,1240,4,7
+2026-03-08,United States,North America,Los Angeles,Sports,Football,242398,50591.27,6,2.5,95657,4075,1,10
+2024-12-11,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,262935,64936.67,5,3.7,93660,339,10,10
+2026-01-30,United States,North America,Chicago,Home,Air Fryer,222711,43371.16,10,2.8,9717,7008,9,3
+2025-12-01,United Kingdom,Europe,London,Electronics,Smartphone,279264,47698.7,11,4.3,86135,9452,7,7
+2025-03-24,United Kingdom,Europe,Manchester,Fashion,Shoes,358817,42528.32,3,2.8,65430,4288,9,10
+2025-02-17,India,Asia,Delhi,Electronics,Smartphone,66434,10963.03,1,3.4,64209,3253,7,8
+2024-11-26,Canada,North America,Vancouver,Home,Vacuum Cleaner,346261,79026.31,10,2.6,70121,8178,2,5
+2026-04-19,Canada,North America,Toronto,Fashion,Handbag,42778,7015.56,10,2.6,52015,7074,9,1
+2024-09-03,Pakistan,Asia,Lahore,Fashion,Jacket,83774,23697.31,4,4.5,29392,3070,2,10
+2025-05-05,United Arab Emirates,Middle East,Dubai,Sports,Football,450094,56154.98,15,3.6,41105,1722,10,10
+2024-09-07,United Kingdom,Europe,London,Sports,Tennis Racket,340132,89305.23,11,4.2,64389,4490,6,10
+2025-08-18,Germany,Europe,Berlin,Electronics,Tablet,67396,12362.77,3,3.7,21626,2757,0,4
+2026-05-18,United Kingdom,Europe,Manchester,Fashion,Jacket,210848,40270.05,15,4.4,15103,6544,5,10
+2025-09-10,United States,North America,Los Angeles,Sports,Football,145405,31549.89,16,4.7,22835,7247,3,8
+2025-05-29,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,354789,40838.29,1,3.2,77982,4422,8,5
+2025-09-22,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,247536,44395.73,1,3.9,23661,2231,5,1
+2024-06-30,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,134252,23650.83,8,3.0,20167,5785,0,6
+2026-05-20,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,56016,11161.17,2,2.6,27409,7430,7,5
+2024-08-21,Pakistan,Asia,Karachi,Home,Mixer,336053,32517.9,11,2.8,8603,9403,9,8
+2025-09-18,Germany,Europe,Munich,Sports,Gym Bag,426918,97648.56,3,3.3,51047,2192,5,8
+2024-07-02,United Kingdom,Europe,Manchester,Sports,Football,437412,88123.72,16,3.6,24249,2410,6,9
+2026-06-23,United States,North America,Chicago,Electronics,Smartphone,429269,58563.34,2,4.5,76405,4357,2,10
+2024-09-16,Germany,Europe,Munich,Home,Mixer,10648,857.87,1,2.5,80985,8575,5,4
+2024-12-07,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,202453,43004.42,6,4.1,76611,4344,2,5
+2025-05-28,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,173296,50183.75,17,3.2,62940,4273,4,8
+2025-11-19,United Kingdom,Europe,London,Home,Mixer,317799,88689.39,7,4.8,39253,3312,2,5
+2026-03-25,United States,North America,Chicago,Fashion,Shoes,121791,33781.03,19,3.4,86219,4282,10,2
+2025-09-03,Canada,North America,Toronto,Electronics,Laptop,440719,39475.83,13,4.2,95722,122,7,3
+2025-09-06,Canada,North America,Toronto,Sports,Gym Bag,117301,18042.66,10,3.0,85943,9485,8,10
+2026-04-28,India,Asia,Delhi,Fashion,Handbag,360325,57019.91,12,3.3,19498,9138,8,2
+2025-08-19,United States,North America,New York,Fashion,Jacket,257130,60319.07,6,4.9,83743,1418,10,1
+2026-01-28,United States,North America,Chicago,Electronics,Tablet,221333,42084.24,15,3.8,81211,3384,3,2
+2026-05-23,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,105738,28079.31,20,3.9,63650,646,6,9
+2025-03-17,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,444947,107391.45,12,4.3,15120,5018,10,10
+2026-02-01,Pakistan,Asia,Lahore,Sports,Football,152768,15413.82,18,2.6,88370,1465,5,8
+2026-01-22,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,75896,5821.06,19,3.4,45910,6993,6,1
+2025-04-15,United Kingdom,Europe,Manchester,Electronics,Laptop,213267,54290.02,19,3.3,99195,5356,8,5
+2024-07-11,United States,North America,Los Angeles,Electronics,Smartphone,413307,56909.79,3,2.5,64329,8395,10,4
+2025-08-02,Pakistan,Asia,Islamabad,Sports,Football,298999,70049.95,2,3.5,86802,9504,4,9
+2026-04-28,Pakistan,Asia,Islamabad,Electronics,Laptop,103745,20300.33,16,4.8,74432,2488,2,7
+2025-09-10,Pakistan,Asia,Lahore,Fashion,Shoes,30698,8243.44,18,3.7,18096,932,4,4
+2025-11-27,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,148981,29333.14,11,2.5,57678,753,0,1
+2025-01-25,India,Asia,Delhi,Fashion,Jacket,211033,56933.43,18,3.2,77724,3720,4,10
+2026-06-12,Saudi Arabia,Middle East,Jeddah,Sports,Football,416957,53157.79,5,2.7,18620,876,0,2
+2025-06-12,India,Asia,Delhi,Fashion,Shoes,301067,24664.73,5,3.7,70571,5230,1,5
+2024-08-05,Pakistan,Asia,Karachi,Sports,Tennis Racket,222814,65873.17,1,2.7,88048,3972,8,9
+2024-08-21,United States,North America,Los Angeles,Home,Mixer,443286,65578.28,11,2.5,12103,9123,3,7
+2026-04-07,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,438690,89176.08,19,3.3,43314,5721,5,6
+2025-05-05,Germany,Europe,Berlin,Fashion,Jacket,424268,33067.51,8,2.7,24143,8111,0,9
+2025-10-12,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,133890,7574.95,12,4.6,25431,1458,6,3
+2025-04-30,United States,North America,Chicago,Home,Mixer,72376,15453.82,17,3.1,19759,233,8,3
+2024-12-30,India,Asia,Delhi,Fashion,Shoes,432676,124068.45,16,4.1,78132,1405,10,1
+2025-12-06,United States,North America,Chicago,Home,Vacuum Cleaner,223109,41073.58,4,3.1,39339,4523,3,10
+2025-09-19,Canada,North America,Toronto,Electronics,Laptop,154524,35279.36,7,2.9,54670,1851,6,10
+2026-04-17,United States,North America,Chicago,Fashion,Shoes,487937,68583.21,17,2.9,21061,6002,4,6
+2025-08-21,Canada,North America,Vancouver,Sports,Tennis Racket,243198,57620.0,18,4.3,30412,2122,7,7
+2025-04-05,Pakistan,Asia,Lahore,Sports,Football,216001,18639.01,7,2.7,71930,1392,2,8
+2024-10-12,United States,North America,New York,Electronics,Laptop,365563,29128.36,18,4.7,39858,2657,9,10
+2025-06-16,United States,North America,Chicago,Fashion,Shoes,112077,23248.58,15,3.4,52200,539,4,8
+2026-04-29,Canada,North America,Toronto,Sports,Football,209780,27007.86,8,4.7,63497,9974,5,4
+2026-06-01,Canada,North America,Vancouver,Electronics,Laptop,219977,15285.28,16,4.3,73562,2931,9,3
+2026-05-01,United States,North America,New York,Electronics,Laptop,381897,66837.76,11,2.8,67421,7268,10,4
+2026-06-14,United Kingdom,Europe,Manchester,Home,Mixer,331080,19799.26,19,3.0,22221,8770,9,7
+2026-02-24,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,262242,76945.32,7,3.7,77377,2158,2,2
+2026-05-14,Pakistan,Asia,Lahore,Electronics,Smartphone,247505,35751.17,10,3.2,93989,9884,9,9
+2026-06-15,Pakistan,Asia,Karachi,Electronics,Tablet,351194,18868.94,4,2.6,92508,5940,4,2
+2024-09-05,Germany,Europe,Munich,Sports,Gym Bag,456867,28350.39,20,4.7,24420,4633,10,3
+2026-05-17,United States,North America,Los Angeles,Electronics,Tablet,287590,58558.85,20,2.8,71657,6921,1,9
+2025-05-05,India,Asia,Mumbai,Electronics,Laptop,311323,18579.71,8,3.2,61902,2985,1,7
+2026-06-15,Pakistan,Asia,Lahore,Home,Mixer,411292,74677.15,3,4.0,98889,3956,10,3
+2024-08-27,Pakistan,Asia,Lahore,Home,Vacuum Cleaner,101051,7463.77,14,3.7,78714,1695,1,8
+2026-04-01,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,451811,117519.32,1,4.7,95965,7773,1,9
+2026-05-07,Pakistan,Asia,Islamabad,Sports,Football,81483,8715.57,5,4.5,54255,3948,7,1
+2025-11-30,Pakistan,Asia,Islamabad,Fashion,Shoes,95021,28242.35,5,4.6,96442,8398,2,3
+2025-04-25,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,408029,51255.84,16,2.7,28550,6969,7,7
+2025-06-06,United States,North America,New York,Electronics,Tablet,211663,52452.03,16,4.3,79858,6217,9,4
+2024-07-29,Canada,North America,Vancouver,Sports,Football,439337,76196.47,12,2.7,67772,4884,5,1
+2026-01-01,Germany,Europe,Berlin,Fashion,Shoes,228232,55040.5,17,3.3,82264,3060,0,9
+2025-12-26,Canada,North America,Vancouver,Electronics,Tablet,253914,23486.53,4,4.4,52160,473,0,8
+2024-11-14,Germany,Europe,Berlin,Electronics,Laptop,450517,112471.61,7,4.9,39892,6246,1,5
+2025-01-27,United States,North America,New York,Electronics,Tablet,484400,62246.76,20,3.3,23095,8901,6,2
+2025-12-06,Germany,Europe,Berlin,Electronics,Laptop,237659,53173.01,19,5.0,92880,4930,5,8
+2025-11-16,India,Asia,Bangalore,Sports,Tennis Racket,358559,99653.25,10,2.5,33062,2694,5,6
+2024-12-06,India,Asia,Delhi,Electronics,Laptop,81288,4596.99,3,2.5,76036,7285,7,5
+2025-09-16,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,126440,9383.18,17,4.9,40217,1077,5,10
+2026-02-26,Canada,North America,Toronto,Fashion,Jacket,208649,38337.75,6,2.8,59059,8029,4,4
+2025-11-26,India,Asia,Mumbai,Sports,Tennis Racket,440154,45295.55,3,2.8,85836,879,10,7
+2026-04-27,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,70982,9141.63,20,4.7,52174,2467,8,10
+2025-08-25,Germany,Europe,Berlin,Sports,Tennis Racket,80025,5761.73,17,3.3,7418,6153,2,1
+2025-06-14,United States,North America,Los Angeles,Electronics,Smartphone,18994,4633.86,15,3.1,57765,3632,1,5
+2026-05-22,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,140478,33030.23,5,3.7,62667,5790,2,3
+2025-06-10,Canada,North America,Vancouver,Fashion,Handbag,272790,80246.0,6,4.5,80281,554,4,3
+2025-09-01,Pakistan,Asia,Lahore,Fashion,Shoes,358214,57278.69,10,3.8,51775,8734,1,9
+2026-01-10,Canada,North America,Vancouver,Home,Air Fryer,390482,88393.04,10,4.3,78396,8829,1,7
+2025-11-17,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,42242,8596.86,6,3.1,21495,411,0,7
+2025-06-23,India,Asia,Delhi,Electronics,Tablet,150229,18525.65,3,4.5,97143,7351,3,9
+2026-01-22,United States,North America,New York,Sports,Tennis Racket,155242,23758.53,14,3.1,60291,2897,5,6
+2025-12-26,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,264011,55963.17,12,2.5,86825,4856,3,3
+2025-04-13,United States,North America,Los Angeles,Home,Mixer,262388,68532.67,19,4.4,62893,6463,1,3
+2024-11-30,Germany,Europe,Munich,Sports,Football,410299,91052.45,12,3.4,12920,1034,8,9
+2024-07-28,United States,North America,Los Angeles,Home,Mixer,485583,46545.15,6,4.5,5856,4857,4,3
+2025-02-28,Canada,North America,Toronto,Electronics,Laptop,110477,18834.86,10,3.8,73989,5894,3,8
+2026-03-27,United States,North America,New York,Sports,Football,82722,8779.65,11,2.6,27455,7840,0,4
+2025-12-15,Pakistan,Asia,Karachi,Sports,Gym Bag,96452,6656.24,19,4.3,44670,2751,9,4
+2025-06-21,United States,North America,Chicago,Fashion,Handbag,88577,12928.44,15,2.8,57050,1078,2,9
+2026-04-04,India,Asia,Mumbai,Home,Vacuum Cleaner,264472,67431.64,3,3.8,83023,8119,4,2
+2024-07-07,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,324157,28794.64,10,4.0,49243,2289,9,10
+2025-08-01,United Kingdom,Europe,London,Home,Air Fryer,195816,55874.43,10,3.3,35935,3634,3,5
+2025-07-16,United States,North America,Los Angeles,Sports,Gym Bag,392362,30449.49,18,4.3,71747,4645,3,10
+2025-04-06,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,496323,29262.27,9,4.3,76172,6954,2,2
+2025-08-25,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,486638,87181.74,12,4.6,31258,8644,5,7
+2026-05-18,Canada,North America,Vancouver,Electronics,Laptop,368112,53738.68,9,3.6,24183,4052,7,7
+2025-06-04,Canada,North America,Vancouver,Home,Air Fryer,193522,31044.37,16,4.9,54561,1533,1,10
+2025-12-24,United States,North America,Chicago,Electronics,Smartphone,458004,136801.85,13,4.0,99008,5524,5,6
+2025-04-23,India,Asia,Bangalore,Sports,Tennis Racket,187141,30070.42,5,4.4,10499,7696,0,8
+2025-04-12,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,494873,69486.54,19,2.9,36137,2469,4,3
+2025-10-03,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,201139,54927.82,13,3.4,79339,5263,7,5
+2025-01-30,Pakistan,Asia,Karachi,Electronics,Tablet,324593,82361.32,16,3.6,16150,1911,9,3
+2026-05-12,United States,North America,New York,Sports,Tennis Racket,395328,105811.59,3,2.8,94042,4289,0,10
+2024-11-17,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,349152,28433.37,18,4.8,12906,1267,6,3
+2025-02-17,Pakistan,Asia,Islamabad,Electronics,Laptop,97860,13751.85,12,4.3,62908,8327,7,4
+2024-10-07,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,78632,17117.89,17,3.3,52595,3974,1,5
+2025-05-25,Pakistan,Asia,Karachi,Electronics,Tablet,181860,54393.87,19,3.6,83882,2776,6,9
+2024-07-04,Saudi Arabia,Middle East,Riyadh,Home,Mixer,63495,3853.96,12,3.1,84636,6318,3,9
+2026-03-21,Canada,North America,Toronto,Fashion,Shoes,499008,139614.49,14,2.6,22246,4622,2,1
+2025-05-03,Canada,North America,Vancouver,Sports,Football,197080,32125.65,1,4.8,61909,1164,3,9
+2026-06-12,United Kingdom,Europe,London,Home,Vacuum Cleaner,443766,25102.21,15,4.2,67476,208,9,9
+2026-05-02,India,Asia,Bangalore,Home,Vacuum Cleaner,204068,49317.87,13,3.5,23548,7928,10,1
+2025-03-28,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,213742,15102.71,8,3.5,55382,991,9,3
+2024-11-26,United States,North America,Chicago,Electronics,Smartphone,217337,40818.33,17,2.5,99145,1322,9,5
+2024-07-11,India,Asia,Mumbai,Home,Air Fryer,240545,70367.02,17,3.8,35144,5012,2,5
+2024-10-04,India,Asia,Delhi,Sports,Gym Bag,267108,39127.88,10,5.0,39529,6259,1,1
+2024-07-09,United Kingdom,Europe,Manchester,Sports,Football,327618,92058.78,7,4.6,73377,1217,6,7
+2024-07-02,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,252159,49533.13,10,2.9,78291,8563,0,7
+2024-10-29,United States,North America,Chicago,Home,Mixer,384702,55605.37,1,3.2,49139,1106,0,5
+2025-01-29,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,416447,113801.14,1,2.8,33314,9585,0,7
+2024-07-31,India,Asia,Mumbai,Sports,Tennis Racket,279056,60550.09,13,4.3,17095,3013,6,9
+2025-03-23,United States,North America,New York,Home,Air Fryer,246874,20155.4,14,3.9,60863,3486,0,2
+2025-08-06,India,Asia,Delhi,Sports,Football,150928,35235.14,16,4.2,80896,5248,10,1
+2025-11-06,India,Asia,Bangalore,Fashion,Jacket,305684,42829.45,14,3.7,8776,8104,8,3
+2026-04-26,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,437424,101701.23,1,4.0,27228,1198,10,9
+2025-09-29,India,Asia,Delhi,Electronics,Tablet,273418,22159.57,6,4.8,81893,1245,8,8
+2025-06-18,Germany,Europe,Berlin,Sports,Gym Bag,152752,40983.92,18,3.2,11388,7101,0,10
+2025-10-10,Canada,North America,Vancouver,Electronics,Tablet,127068,36893.28,10,2.6,68925,9239,0,5
+2024-08-23,India,Asia,Bangalore,Electronics,Laptop,307870,61446.72,11,2.9,48482,4928,0,9
+2026-01-04,Pakistan,Asia,Islamabad,Sports,Gym Bag,139602,7442.91,19,3.4,52775,8107,10,6
+2025-03-01,Pakistan,Asia,Islamabad,Fashion,Shoes,76962,6059.49,5,2.8,92568,4876,5,5
+2024-11-08,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,461413,74766.99,4,3.9,74863,363,2,10
+2026-04-09,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,449179,95404.96,18,4.8,43726,5793,6,2
+2025-08-18,India,Asia,Delhi,Sports,Football,24079,6389.23,10,4.5,90699,6354,3,2
+2025-05-07,United States,North America,Los Angeles,Sports,Football,209449,60339.8,8,4.3,29685,110,1,5
+2025-04-16,Canada,North America,Vancouver,Home,Air Fryer,342461,47383.02,12,4.4,30841,1778,6,5
+2026-02-10,Canada,North America,Toronto,Sports,Football,43514,10137.34,15,3.3,85757,4186,6,6
+2026-02-21,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,250420,13896.44,13,2.7,5258,7712,3,9
+2024-11-25,United Arab Emirates,Middle East,Dubai,Sports,Football,12631,3158.81,10,4.8,68749,4584,7,7
+2026-05-20,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,336799,74375.7,6,4.4,77192,4941,0,8
+2024-09-27,United Kingdom,Europe,London,Home,Mixer,167388,28167.74,17,3.6,56368,6257,0,3
+2026-04-07,Germany,Europe,Munich,Electronics,Tablet,122863,28434.25,9,3.5,86392,6130,8,10
+2025-05-14,India,Asia,Bangalore,Sports,Gym Bag,262942,46895.5,10,2.7,60166,8799,4,9
+2026-04-13,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,383872,20566.82,9,2.8,73308,7032,10,5
+2026-03-21,Pakistan,Asia,Karachi,Sports,Football,326765,89135.99,12,3.4,75155,9650,4,9
+2025-11-27,United States,North America,New York,Electronics,Laptop,273663,22483.85,10,3.5,73682,9736,10,2
+2024-07-23,United Kingdom,Europe,Manchester,Sports,Tennis Racket,117840,34680.58,8,4.5,41452,9560,2,4
+2025-11-15,Pakistan,Asia,Lahore,Fashion,Handbag,473738,141753.63,3,4.8,70248,184,1,3
+2025-08-25,United Kingdom,Europe,London,Electronics,Laptop,68420,12944.66,8,4.8,79432,8955,4,9
+2024-10-26,Pakistan,Asia,Islamabad,Home,Mixer,387683,60756.03,16,2.9,73729,6141,6,6
+2026-05-02,United States,North America,Los Angeles,Fashion,Handbag,197389,54649.57,18,4.9,96979,1302,3,4
+2025-03-07,India,Asia,Mumbai,Electronics,Laptop,217366,16921.67,4,2.8,86495,3475,3,1
+2025-11-24,Pakistan,Asia,Karachi,Electronics,Tablet,208652,12095.04,12,5.0,51796,6487,0,10
+2024-08-07,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,134665,36723.51,13,3.6,44046,4186,1,1
+2026-02-14,India,Asia,Bangalore,Home,Air Fryer,33868,6382.9,19,4.2,85107,580,7,9
+2026-01-28,India,Asia,Mumbai,Sports,Football,495181,68309.42,8,4.4,20444,733,7,5
+2025-06-22,Saudi Arabia,Middle East,Riyadh,Home,Mixer,91268,15468.55,12,4.3,66746,3258,5,8
+2025-09-22,Canada,North America,Toronto,Fashion,Handbag,373225,25169.81,14,3.7,10810,8143,9,9
+2025-01-25,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,402959,108760.13,15,3.8,40470,5193,1,10
+2024-11-17,United States,North America,New York,Sports,Gym Bag,64966,9296.53,2,4.4,66431,6007,4,7
+2024-09-02,Canada,North America,Vancouver,Sports,Tennis Racket,399000,52474.05,17,3.2,13075,4287,7,8
+2026-03-03,Germany,Europe,Munich,Fashion,Handbag,223140,42361.21,10,3.0,84603,9679,1,9
+2024-08-18,Canada,North America,Toronto,Electronics,Tablet,185660,40543.06,10,2.9,97414,7228,9,6
+2024-12-11,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,72920,13936.45,1,2.6,51525,7310,10,8
+2026-02-10,United States,North America,Chicago,Sports,Football,20092,5281.59,17,3.5,70306,2365,8,6
+2026-05-30,India,Asia,Mumbai,Sports,Gym Bag,67822,14699.59,15,4.2,57308,2045,10,3
+2025-03-10,Pakistan,Asia,Lahore,Sports,Gym Bag,354073,84665.63,13,2.9,47133,421,0,2
+2025-06-07,Germany,Europe,Munich,Home,Mixer,155975,17059.02,3,4.3,59042,2562,2,9
+2026-05-22,Germany,Europe,Munich,Home,Air Fryer,372871,98857.13,5,5.0,23020,288,2,4
+2024-09-20,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,431573,111720.18,16,3.2,97819,2076,3,9
+2025-12-10,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,300907,16894.27,13,3.5,31274,1503,4,9
+2025-11-20,India,Asia,Delhi,Fashion,Shoes,60578,14254.02,2,4.9,23425,5838,6,5
+2026-05-27,Germany,Europe,Berlin,Sports,Football,252161,15614.22,7,3.3,14850,3436,7,4
+2024-10-09,United States,North America,Chicago,Home,Vacuum Cleaner,200651,20804.08,20,4.0,92008,2840,4,10
+2024-09-02,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,193670,28875.9,16,2.9,29950,267,9,5
+2024-09-20,United States,North America,New York,Home,Air Fryer,216743,45891.57,14,3.5,22296,5885,8,7
+2025-02-13,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,432141,129417.31,1,4.0,73773,5734,2,5
+2025-12-26,United Kingdom,Europe,London,Sports,Tennis Racket,199743,36785.24,18,3.0,26665,344,7,1
+2024-11-08,Pakistan,Asia,Karachi,Electronics,Tablet,306202,46461.66,15,4.1,49464,3564,6,7
+2025-03-19,Germany,Europe,Berlin,Sports,Gym Bag,48165,10271.25,5,2.8,20397,3108,10,1
+2026-04-19,United Kingdom,Europe,Manchester,Electronics,Smartphone,401270,25552.55,1,3.1,90402,3651,5,3
+2024-09-08,India,Asia,Bangalore,Fashion,Jacket,347404,66099.88,19,5.0,7481,2812,4,1
+2024-11-12,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,121702,12624.69,9,3.6,26986,8247,0,3
+2024-10-23,United States,North America,New York,Electronics,Laptop,234490,43592.08,10,3.2,42341,2970,7,9
+2025-05-22,Germany,Europe,Berlin,Fashion,Handbag,324130,31724.94,1,3.3,19756,9676,7,3
+2026-01-23,Saudi Arabia,Middle East,Jeddah,Sports,Football,286854,23578.77,20,4.0,59483,4912,1,2
+2024-07-14,United States,North America,Chicago,Home,Air Fryer,343134,84796.38,9,3.0,11257,2850,6,3
+2024-09-26,Canada,North America,Vancouver,Home,Air Fryer,133349,10849.15,13,4.5,9358,9409,6,8
+2026-04-23,Germany,Europe,Munich,Electronics,Laptop,204159,31161.9,11,2.8,11834,6310,1,10
+2024-06-30,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,128119,31410.84,4,4.6,78811,8107,9,7
+2024-07-24,United States,North America,Chicago,Fashion,Handbag,165971,32994.29,18,2.9,19944,407,3,7
+2024-10-05,Germany,Europe,Munich,Electronics,Laptop,389667,59838.55,5,3.5,96218,8584,6,7
+2025-07-31,Saudi Arabia,Middle East,Jeddah,Sports,Football,167137,24336.89,6,4.9,18646,5812,9,10
+2025-07-30,Saudi Arabia,Middle East,Jeddah,Home,Mixer,491192,48262.44,6,3.3,22769,8313,10,4
+2026-03-16,United States,North America,Chicago,Sports,Football,369179,48635.26,11,3.4,94340,4723,1,2
+2025-03-29,India,Asia,Delhi,Electronics,Laptop,364679,102582.06,20,3.1,43060,4486,6,8
+2024-10-08,India,Asia,Delhi,Fashion,Handbag,16130,3711.69,7,2.5,57583,6770,10,4
+2026-04-12,United Kingdom,Europe,London,Fashion,Shoes,233027,65802.42,4,4.5,96271,4194,4,7
+2024-07-14,United Arab Emirates,Middle East,Dubai,Sports,Football,249010,72544.87,14,2.8,63274,2266,4,7
+2026-01-11,Pakistan,Asia,Lahore,Electronics,Tablet,288174,72180.14,7,2.9,54433,3615,0,1
+2024-08-22,United States,North America,Chicago,Sports,Tennis Racket,139781,7117.16,9,4.4,82769,6271,9,3
+2026-06-21,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,62500,13391.56,14,3.5,98309,4003,5,6
+2024-10-18,Saudi Arabia,Middle East,Jeddah,Electronics,Tablet,221015,40622.84,7,4.0,37112,8077,5,9
+2025-12-18,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,153961,36631.15,3,3.8,21670,8310,4,5
+2026-03-19,United States,North America,Chicago,Sports,Football,305660,66300.69,4,3.3,51620,1196,1,5
+2026-05-13,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,226201,27533.32,16,4.5,53953,759,9,4
+2025-06-19,United Kingdom,Europe,Manchester,Home,Air Fryer,260465,35274.57,6,4.4,26810,5728,3,9
+2026-01-27,United Kingdom,Europe,Manchester,Electronics,Smartphone,380326,47363.04,16,4.0,92459,3365,10,2
+2025-08-13,India,Asia,Mumbai,Fashion,Jacket,51301,4870.91,15,3.8,24763,6155,0,5
+2024-10-21,Germany,Europe,Berlin,Fashion,Jacket,195406,36176.57,13,5.0,63792,7942,5,10
+2025-09-07,United States,North America,Los Angeles,Sports,Gym Bag,300076,40372.96,9,4.7,39903,3689,1,1
+2026-04-22,Germany,Europe,Berlin,Electronics,Tablet,87912,22723.63,19,2.7,11518,7655,1,7
+2025-05-03,United Kingdom,Europe,Manchester,Fashion,Handbag,161849,13053.3,13,3.2,96284,7674,9,10
+2024-07-06,United Arab Emirates,Middle East,Dubai,Home,Mixer,29454,3748.57,1,3.9,49029,9966,4,1
+2026-03-10,Canada,North America,Toronto,Home,Air Fryer,171203,21560.84,19,4.0,42010,9033,1,1
+2024-11-15,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,263590,72492.88,15,3.3,7791,1451,0,9
+2026-04-13,United States,North America,Chicago,Home,Vacuum Cleaner,247888,68497.71,14,2.9,54248,2602,6,5
+2025-11-21,Pakistan,Asia,Islamabad,Sports,Football,425491,108511.39,13,3.6,98370,9499,7,8
+2025-04-13,India,Asia,Delhi,Home,Air Fryer,205600,21695.27,4,3.1,50470,614,0,3
+2025-08-03,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,494474,74118.52,14,3.0,62924,2636,2,10
+2024-10-03,Germany,Europe,Berlin,Home,Vacuum Cleaner,378324,69431.33,15,4.3,91112,8315,7,3
+2026-03-17,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,465008,138366.83,10,4.3,22664,2244,1,8
+2024-12-31,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,435454,93839.73,16,3.7,75356,3813,4,2
+2024-12-02,India,Asia,Mumbai,Fashion,Shoes,110564,6823.44,2,2.9,95505,1914,5,7
+2025-12-16,Pakistan,Asia,Lahore,Electronics,Laptop,52059,6669.41,6,3.3,84538,533,9,6
+2025-09-17,Pakistan,Asia,Islamabad,Electronics,Smartphone,333427,56630.68,18,3.7,89221,606,5,5
+2024-06-26,Germany,Europe,Berlin,Fashion,Jacket,485697,47337.22,2,5.0,27284,5583,6,10
+2024-07-13,United States,North America,Los Angeles,Electronics,Tablet,266343,77446.69,4,4.1,43258,8384,0,10
+2026-05-23,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,93103,5342.72,5,2.9,97043,4460,4,1
+2025-07-16,India,Asia,Mumbai,Home,Mixer,248321,70628.85,6,3.5,50768,6282,3,8
+2025-10-01,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,63625,4933.51,5,4.7,97925,4401,6,8
+2026-04-11,United Kingdom,Europe,London,Home,Mixer,350670,102356.06,1,3.5,78950,9875,7,2
+2026-02-10,India,Asia,Delhi,Electronics,Smartphone,454790,79042.1,16,4.5,23798,7654,6,2
+2024-12-22,India,Asia,Bangalore,Electronics,Laptop,160420,15481.07,19,4.9,69384,4701,3,9
+2024-07-11,United States,North America,Chicago,Home,Vacuum Cleaner,106539,28662.08,6,4.4,12208,9031,2,9
+2025-01-13,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,402014,100803.8,13,2.7,24004,8648,4,3
+2025-02-04,United Kingdom,Europe,Manchester,Electronics,Tablet,90935,22928.68,16,4.6,36343,4791,7,8
+2025-04-25,Germany,Europe,Munich,Home,Mixer,271628,33206.69,6,3.8,97032,9585,7,5
+2026-04-15,Canada,North America,Toronto,Electronics,Tablet,69041,4947.85,4,3.5,72643,6531,6,2
+2024-12-22,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,254799,55951.23,3,4.6,63379,4057,5,8
+2025-08-01,United Kingdom,Europe,London,Sports,Gym Bag,334841,50633.82,1,3.9,59408,8520,4,5
+2025-07-21,United States,North America,Los Angeles,Electronics,Laptop,275540,69499.95,19,3.7,38423,4307,9,3
+2026-02-02,India,Asia,Mumbai,Fashion,Shoes,215455,45740.16,2,3.8,30760,4061,6,3
+2025-06-19,Saudi Arabia,Middle East,Riyadh,Home,Mixer,241108,68247.85,6,4.5,65657,8991,6,4
+2026-04-24,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,253605,26080.29,13,3.7,60056,6470,3,9
+2024-12-15,India,Asia,Delhi,Sports,Tennis Racket,208324,34657.14,7,4.0,89353,7910,3,5
+2025-04-04,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,371808,33578.88,13,3.4,62698,1328,8,8
+2025-06-29,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,295655,47667.46,16,3.0,71136,6695,0,4
+2024-12-22,Germany,Europe,Berlin,Fashion,Jacket,375277,62009.24,16,2.9,19832,5723,8,3
+2024-10-11,India,Asia,Mumbai,Sports,Gym Bag,86285,14455.32,7,4.3,78617,9548,2,10
+2025-08-20,Germany,Europe,Berlin,Sports,Football,221211,26611.84,9,4.2,54033,6900,7,7
+2024-09-24,Canada,North America,Toronto,Home,Mixer,372778,85050.73,9,2.6,44476,210,7,1
+2024-11-05,Canada,North America,Toronto,Sports,Gym Bag,480376,84215.42,20,4.2,93046,3609,0,2
+2025-11-29,United Kingdom,Europe,London,Electronics,Tablet,77140,19860.61,14,2.9,5004,9094,7,8
+2026-01-11,India,Asia,Mumbai,Home,Mixer,329416,38160.92,19,2.8,57508,538,5,8
+2025-09-15,India,Asia,Delhi,Sports,Football,341222,94528.8,2,3.0,92503,2384,6,2
+2025-02-22,India,Asia,Bangalore,Electronics,Smartphone,366152,93138.38,2,3.4,89116,4065,4,8
+2025-01-22,United States,North America,Chicago,Sports,Football,383294,101362.04,11,2.5,46461,9171,0,1
+2025-12-14,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,209767,52845.95,3,3.8,32412,3213,6,4
+2026-01-31,Canada,North America,Vancouver,Electronics,Laptop,14974,1818.21,16,4.0,80833,9735,0,8
+2025-07-07,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,488375,141052.85,17,4.0,69924,7875,3,6
+2025-04-22,Canada,North America,Toronto,Electronics,Tablet,243679,29440.99,17,4.4,27531,548,0,8
+2025-06-09,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,307197,53730.38,13,3.3,41253,4237,4,7
+2024-09-07,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,320309,66057.89,11,3.5,83882,9946,9,9
+2024-08-14,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,93098,8134.45,9,4.5,63492,2592,2,6
+2025-07-28,United States,North America,New York,Fashion,Shoes,138678,30581.51,5,4.4,26039,7185,8,3
+2025-02-05,Canada,North America,Vancouver,Sports,Gym Bag,49547,6465.52,6,2.8,99864,6678,10,4
+2026-01-06,India,Asia,Bangalore,Fashion,Shoes,300688,25303.66,6,2.6,33639,3756,4,2
+2025-12-27,India,Asia,Delhi,Home,Vacuum Cleaner,465620,127263.17,12,4.2,26486,1726,10,3
+2025-07-31,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,143508,42595.94,20,3.5,68743,2966,10,7
+2024-10-27,Saudi Arabia,Middle East,Riyadh,Home,Mixer,370691,68469.48,8,3.0,89692,9840,10,1
+2026-03-01,India,Asia,Delhi,Fashion,Handbag,110394,24748.33,1,3.0,8287,8842,3,3
+2025-06-15,United States,North America,Los Angeles,Fashion,Jacket,165538,29507.2,6,4.9,25200,1443,1,9
+2026-03-01,Germany,Europe,Berlin,Home,Vacuum Cleaner,14053,713.22,10,3.8,87962,9407,8,3
+2026-01-15,United States,North America,Chicago,Electronics,Smartphone,172611,13777.22,18,4.4,91834,6733,10,2
+2025-03-07,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,291402,21761.75,2,2.6,13668,1659,3,10
+2025-03-15,India,Asia,Mumbai,Electronics,Laptop,189681,30554.63,12,4.5,71426,3896,7,2
+2026-03-10,India,Asia,Bangalore,Fashion,Jacket,224639,16814.03,3,4.8,26923,6359,5,8
+2026-05-05,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,379074,34961.5,14,3.5,6621,9313,2,6
+2025-06-27,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,217840,57901.79,16,4.6,75610,1963,6,6
+2024-06-24,India,Asia,Mumbai,Home,Mixer,68069,17207.73,13,4.3,61018,9826,4,9
+2025-12-06,United States,North America,New York,Fashion,Handbag,172416,41152.84,15,3.6,28124,3953,10,5
+2024-11-04,United States,North America,Los Angeles,Electronics,Smartphone,272724,20450.37,18,3.8,92494,8572,6,10
+2025-03-22,Pakistan,Asia,Lahore,Electronics,Smartphone,260098,35146.47,7,4.6,68490,3246,1,1
+2025-09-01,Canada,North America,Toronto,Home,Air Fryer,466771,139274.73,17,3.4,91378,2086,5,9
+2024-08-15,United Kingdom,Europe,London,Fashion,Handbag,386236,94174.07,9,3.1,71360,8679,4,5
+2026-04-09,India,Asia,Bangalore,Sports,Gym Bag,56360,10624.06,20,2.7,14210,1794,7,7
+2024-11-11,Germany,Europe,Munich,Fashion,Jacket,476947,34219.12,13,3.2,33523,878,6,8
+2025-06-14,United States,North America,Chicago,Sports,Football,461212,112249.45,19,4.6,81194,3449,1,2
+2024-08-16,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,288735,26097.43,14,4.6,99813,6222,1,7
+2025-09-13,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,253195,73816.27,15,4.1,55828,9743,0,9
+2026-06-04,Canada,North America,Vancouver,Sports,Football,354566,27087.24,7,4.2,15658,5839,8,1
+2025-01-06,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,119110,20889.0,20,4.4,62953,455,0,5
+2025-01-29,Pakistan,Asia,Karachi,Sports,Gym Bag,480490,143930.39,11,4.8,20200,7381,10,6
+2024-12-21,Canada,North America,Vancouver,Electronics,Smartphone,485041,111882.24,14,4.7,38973,6809,1,7
+2025-04-26,Canada,North America,Toronto,Fashion,Jacket,16835,4384.39,7,3.2,40909,7930,5,3
+2025-04-08,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,227629,27902.35,20,3.6,15243,8782,1,7
+2026-05-16,Canada,North America,Toronto,Electronics,Tablet,129716,12399.47,14,3.1,52084,5454,9,4
+2024-06-26,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,193024,43628.09,7,3.8,81444,8886,3,5
+2024-11-14,Saudi Arabia,Middle East,Riyadh,Home,Mixer,355172,71677.76,3,2.8,81184,9578,6,9
+2025-12-06,Canada,North America,Vancouver,Electronics,Tablet,291593,21994.97,8,2.6,10718,7829,7,6
+2025-04-16,Germany,Europe,Berlin,Sports,Football,403038,79429.35,19,2.6,56071,6217,4,4
+2025-09-26,United Arab Emirates,Middle East,Abu Dhabi,Home,Vacuum Cleaner,315647,79872.63,2,2.9,47645,6121,2,5
+2026-01-25,United States,North America,New York,Fashion,Jacket,233032,34814.19,12,4.4,81276,7276,3,3
+2024-08-04,Canada,North America,Toronto,Sports,Gym Bag,125496,7605.82,18,4.1,34083,2886,3,10
+2024-12-02,Canada,North America,Toronto,Home,Vacuum Cleaner,340367,59015.5,3,3.2,39172,9828,0,6
+2025-05-31,United States,North America,Los Angeles,Sports,Tennis Racket,22718,1862.82,18,3.6,28039,4871,5,5
+2024-07-05,India,Asia,Bangalore,Home,Air Fryer,42490,4935.16,3,3.5,92150,9949,2,7
+2026-02-25,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,332965,94759.77,17,3.2,69152,9038,2,4
+2025-05-26,United States,North America,Los Angeles,Electronics,Smartphone,190566,27212.33,4,4.4,19885,7838,1,8
+2026-02-20,United States,North America,Los Angeles,Fashion,Handbag,48270,14430.0,7,3.8,81991,7930,7,2
+2025-09-18,India,Asia,Delhi,Home,Mixer,418878,51958.24,15,3.6,86037,6837,4,8
+2024-12-23,Canada,North America,Toronto,Fashion,Jacket,441556,50815.16,2,3.3,20048,4527,3,8
+2025-12-30,India,Asia,Mumbai,Electronics,Tablet,422334,39736.97,9,3.0,94474,2713,9,7
+2026-01-05,Pakistan,Asia,Lahore,Sports,Gym Bag,292825,36242.18,2,4.2,36592,5974,1,7
+2025-07-02,United Kingdom,Europe,Manchester,Sports,Gym Bag,249227,22087.13,5,2.8,42306,306,9,1
+2024-08-09,Canada,North America,Vancouver,Fashion,Jacket,446531,128422.88,15,4.9,38625,7629,7,5
+2025-10-28,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,82065,7876.4,20,4.7,31722,1312,8,4
+2024-07-18,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,363377,20004.32,8,4.0,79234,1708,9,9
+2025-08-19,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,415103,97733.33,9,4.5,98632,1084,5,1
+2025-09-01,Germany,Europe,Munich,Sports,Football,219169,33539.62,17,2.8,78646,1468,8,6
+2025-09-09,India,Asia,Bangalore,Fashion,Shoes,160831,21428.52,12,3.5,68114,1040,1,7
+2026-01-13,United Kingdom,Europe,Manchester,Electronics,Smartphone,180768,41385.71,4,4.9,59360,8272,3,3
+2024-08-23,United Kingdom,Europe,London,Electronics,Tablet,234085,28741.62,17,3.0,68085,2906,8,9
+2025-08-15,United States,North America,New York,Electronics,Tablet,150525,28977.14,6,3.8,36895,674,9,3
+2026-06-08,Pakistan,Asia,Karachi,Fashion,Jacket,307830,43728.75,2,4.9,35523,8293,5,8
+2026-04-24,Pakistan,Asia,Karachi,Electronics,Smartphone,78929,19892.9,2,4.6,19713,5428,4,1
+2026-05-13,Canada,North America,Vancouver,Fashion,Jacket,338776,31360.23,17,4.7,58558,1128,2,5
+2025-08-08,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,334139,60678.95,12,3.0,40724,5285,9,6
+2025-01-06,Canada,North America,Vancouver,Home,Mixer,441349,124590.23,7,2.9,95513,2233,2,8
+2025-04-17,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,464862,53931.97,9,3.1,39354,3301,6,1
+2024-10-28,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,294991,20007.44,8,3.5,10148,315,5,2
+2026-05-28,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,486273,103833.16,17,4.6,84061,1404,1,9
+2025-08-22,India,Asia,Mumbai,Home,Mixer,145995,33139.38,9,4.8,99780,3342,10,3
+2024-12-24,Pakistan,Asia,Lahore,Sports,Football,103711,15279.36,3,2.9,85365,4754,2,2
+2026-02-02,United Kingdom,Europe,Manchester,Sports,Gym Bag,188271,43249.69,20,4.8,74062,2548,9,2
+2026-05-25,Canada,North America,Vancouver,Sports,Gym Bag,161061,39170.3,14,4.4,37012,454,8,4
+2024-09-06,United Kingdom,Europe,Manchester,Sports,Tennis Racket,155783,28545.03,12,2.7,39337,6486,8,9
+2025-04-04,India,Asia,Mumbai,Electronics,Tablet,332853,52512.49,7,2.7,25230,9320,2,7
+2024-07-28,Saudi Arabia,Middle East,Riyadh,Home,Mixer,452964,87540.82,10,4.5,68908,1870,8,2
+2026-02-26,United States,North America,Los Angeles,Fashion,Handbag,499120,91685.74,12,4.4,74291,1645,7,5
+2025-12-10,United Kingdom,Europe,London,Fashion,Shoes,84366,17042.52,19,4.1,51184,5236,8,8
+2025-11-02,Canada,North America,Toronto,Home,Mixer,18377,4791.97,14,4.7,44254,4936,1,2
+2024-12-14,Germany,Europe,Munich,Electronics,Laptop,385893,34556.24,18,4.3,5809,3700,8,1
+2025-01-05,United Kingdom,Europe,London,Electronics,Tablet,307552,37376.65,8,2.9,19377,4718,2,1
+2024-09-25,Germany,Europe,Munich,Home,Air Fryer,163846,21882.44,9,2.7,51821,306,9,9
+2024-09-17,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,199704,44705.48,1,3.6,76215,5534,5,5
+2024-10-02,United Kingdom,Europe,Manchester,Electronics,Laptop,251540,61320.09,5,2.9,87687,5296,0,6
+2024-10-07,Saudi Arabia,Middle East,Jeddah,Home,Mixer,268601,53040.28,20,2.5,75624,1609,5,3
+2025-06-25,Canada,North America,Vancouver,Fashion,Shoes,481356,105442.6,14,4.1,15034,5032,10,3
+2025-11-21,Germany,Europe,Berlin,Home,Mixer,210008,44033.4,5,4.9,73883,6926,10,1
+2025-01-09,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,388392,97561.43,20,3.9,42728,1807,3,3
+2024-11-04,Pakistan,Asia,Islamabad,Fashion,Handbag,217941,14330.18,5,3.0,67158,9003,7,8
+2025-01-13,Pakistan,Asia,Islamabad,Fashion,Shoes,288465,27611.77,17,3.0,47225,6879,1,8
+2024-08-12,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,416850,55620.32,13,3.7,66765,6598,8,9
+2025-09-11,United Kingdom,Europe,Manchester,Sports,Football,116367,15439.76,10,3.0,80646,6484,8,5
+2024-09-02,Saudi Arabia,Middle East,Jeddah,Sports,Football,346890,30221.42,11,3.3,45344,6793,2,2
+2025-06-09,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,446131,65485.73,2,4.2,23078,3773,3,7
+2024-12-20,United Kingdom,Europe,London,Sports,Football,178291,44086.21,7,3.2,59990,6995,5,3
+2025-02-28,Germany,Europe,Munich,Fashion,Handbag,222179,38959.24,17,4.9,77732,5393,5,2
+2025-05-02,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,430579,31051.55,8,4.4,29369,1945,8,1
+2024-08-24,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,99512,21312.66,4,3.2,49210,9192,7,6
+2025-09-08,Canada,North America,Toronto,Home,Air Fryer,403007,60122.95,15,4.4,95605,2330,4,6
+2025-10-15,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,212676,48263.94,13,4.3,43116,8613,5,10
+2025-05-02,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,46999,10550.7,20,3.7,88419,8742,7,5
+2026-02-08,United States,North America,Los Angeles,Sports,Tennis Racket,194031,17139.78,5,4.5,37345,1480,0,7
+2024-08-02,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,346999,36506.66,4,2.8,75458,1897,2,9
+2025-06-24,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,41016,9941.24,8,2.7,17258,1778,2,8
+2026-04-12,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,73078,10822.85,16,3.9,82367,7989,5,6
+2025-01-13,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,243618,66764.28,12,4.3,47311,3699,5,10
+2026-01-02,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,492879,65613.99,20,4.8,64891,3546,8,3
+2026-01-11,United States,North America,Chicago,Fashion,Handbag,146630,19077.49,3,2.9,25477,8366,8,7
+2024-12-12,United Kingdom,Europe,Manchester,Home,Air Fryer,357737,62786.54,7,4.0,88479,5202,5,5
+2024-07-23,India,Asia,Bangalore,Home,Mixer,495731,143832.6,17,4.6,75153,4697,8,1
+2025-02-23,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,324017,40814.02,12,3.6,76804,3907,9,2
+2025-05-19,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,203381,15432.8,11,4.0,90489,4286,5,1
+2025-08-25,United States,North America,New York,Home,Mixer,421371,58695.15,2,3.0,29076,3645,0,7
+2024-12-26,United Kingdom,Europe,London,Home,Mixer,108901,13700.13,5,4.3,47222,1099,6,5
+2025-11-15,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,263292,36338.4,2,3.8,56265,8387,3,2
+2024-08-25,United States,North America,Chicago,Sports,Tennis Racket,239072,65348.1,10,2.6,17599,9461,3,10
+2026-04-18,Pakistan,Asia,Islamabad,Fashion,Jacket,166228,45060.01,13,2.9,19615,9683,8,6
+2025-08-02,United Kingdom,Europe,London,Home,Vacuum Cleaner,395080,39513.11,16,4.7,11855,7062,0,4
+2024-11-23,India,Asia,Delhi,Sports,Gym Bag,62751,5004.92,18,4.7,24457,4799,6,7
+2026-05-19,United Kingdom,Europe,Manchester,Electronics,Laptop,54166,10799.49,19,4.9,8046,8575,2,9
+2024-11-22,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,42329,4642.36,13,3.7,10670,8094,7,5
+2026-04-25,Pakistan,Asia,Lahore,Electronics,Smartphone,162736,23939.99,19,3.1,83473,4867,1,10
+2025-07-17,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,242580,18106.79,19,4.0,27270,431,6,3
+2024-08-10,United Kingdom,Europe,London,Home,Vacuum Cleaner,199371,32516.37,1,4.7,62768,1723,6,1
+2025-07-09,United Kingdom,Europe,London,Electronics,Smartphone,490963,57829.35,8,2.6,29164,7382,2,6
+2024-09-09,Canada,North America,Toronto,Fashion,Handbag,481432,45552.06,2,3.9,90278,6014,8,4
+2026-03-03,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,431580,60947.9,20,3.3,96580,3514,5,5
+2025-04-16,United Kingdom,Europe,London,Electronics,Smartphone,138350,27798.98,12,2.7,96511,2712,2,9
+2026-04-05,Germany,Europe,Munich,Electronics,Tablet,248045,61706.15,9,4.7,10280,1878,8,7
+2025-12-04,Pakistan,Asia,Islamabad,Sports,Football,242042,12975.81,5,4.6,49927,4787,4,4
+2025-12-08,Germany,Europe,Munich,Home,Vacuum Cleaner,23325,5958.8,14,3.6,99809,4452,7,1
+2025-07-16,United States,North America,Chicago,Home,Mixer,118256,7385.96,13,4.9,10273,8380,6,2
+2026-04-04,India,Asia,Mumbai,Home,Vacuum Cleaner,274030,63007.27,9,2.5,70953,303,10,5
+2026-05-06,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,373440,23969.52,17,4.3,97365,5829,10,2
+2024-08-21,India,Asia,Bangalore,Sports,Tennis Racket,94947,5867.32,8,4.2,17200,4625,3,7
+2026-01-25,United States,North America,New York,Electronics,Tablet,123477,8686.5,6,4.2,23068,9018,7,8
+2025-06-19,United Kingdom,Europe,Manchester,Electronics,Smartphone,228589,12714.91,6,3.5,98047,953,7,6
+2026-04-23,United States,North America,New York,Home,Air Fryer,320073,46572.63,3,4.2,45723,2905,10,9
+2025-07-23,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,336675,26663.97,6,4.4,24535,1995,3,6
+2026-04-04,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,471224,130855.0,16,3.3,77078,8308,3,9
+2025-10-25,Canada,North America,Vancouver,Sports,Football,12594,2322.03,15,3.0,61527,5195,5,1
+2024-11-06,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,217027,57688.62,16,2.8,46274,6692,9,6
+2025-06-11,India,Asia,Bangalore,Home,Air Fryer,459721,91787.45,8,4.3,84055,7689,2,5
+2026-01-24,Germany,Europe,Munich,Electronics,Smartphone,96362,7807.66,13,5.0,57433,2453,0,2
+2026-01-16,United States,North America,Chicago,Home,Air Fryer,406393,118087.5,11,3.3,35860,4142,1,3
+2025-08-31,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,330147,39935.15,8,3.5,10811,6010,10,3
+2026-03-31,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,145571,17168.74,9,4.4,37190,8934,0,10
+2026-01-31,Germany,Europe,Munich,Electronics,Tablet,23668,1651.85,10,4.2,17747,5697,3,10
+2025-09-11,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,144316,14707.94,18,4.8,48633,2556,0,7
+2025-03-12,Germany,Europe,Munich,Sports,Tennis Racket,51946,9178.42,1,4.0,75452,1819,9,7
+2025-09-21,Germany,Europe,Munich,Electronics,Smartphone,168589,48696.91,6,3.2,80596,1556,8,3
+2025-04-23,Germany,Europe,Munich,Home,Air Fryer,138458,15667.75,5,2.8,62647,2200,4,7
+2026-02-18,Canada,North America,Toronto,Home,Mixer,242649,29941.49,20,2.7,48450,6915,10,7
+2024-12-07,United Kingdom,Europe,Manchester,Electronics,Tablet,185643,24518.04,12,3.2,70340,1079,2,9
+2026-06-06,Pakistan,Asia,Islamabad,Electronics,Laptop,57805,14270.89,20,3.0,61343,4840,7,2
+2024-12-19,United States,North America,Los Angeles,Electronics,Smartphone,387956,101472.73,12,2.8,20901,2728,5,5
+2026-01-11,Germany,Europe,Berlin,Electronics,Smartphone,285489,71773.48,2,4.1,44914,5466,8,7
+2024-10-17,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,232988,20282.6,14,3.5,99831,5941,4,6
+2025-05-28,India,Asia,Bangalore,Fashion,Shoes,344077,67033.16,20,4.9,7702,7866,6,7
+2026-02-03,United States,North America,Chicago,Sports,Gym Bag,288972,85852.98,8,4.7,28019,1013,6,8
+2026-03-12,United Kingdom,Europe,Manchester,Home,Mixer,10830,2250.19,14,2.8,72463,3730,3,2
+2025-11-20,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,364836,50787.41,16,3.8,97761,4860,10,5
+2026-03-16,Pakistan,Asia,Lahore,Electronics,Tablet,432282,71904.82,12,3.6,32776,5478,8,6
+2025-07-04,India,Asia,Delhi,Sports,Tennis Racket,36192,8968.26,13,4.3,54653,9421,9,3
+2026-06-14,Saudi Arabia,Middle East,Jeddah,Home,Mixer,389393,53392.15,18,3.0,46372,7483,5,2
+2025-07-06,United States,North America,Los Angeles,Fashion,Jacket,35017,9436.28,19,5.0,22429,484,10,3
+2024-09-21,Germany,Europe,Munich,Electronics,Tablet,483227,35547.15,13,3.8,71608,9201,10,8
+2026-04-11,United Kingdom,Europe,London,Electronics,Tablet,244551,26297.65,19,3.7,10608,9543,6,10
+2024-08-14,United States,North America,Chicago,Electronics,Laptop,293991,39711.08,5,3.9,86535,6043,6,5
+2025-10-26,Saudi Arabia,Middle East,Riyadh,Sports,Football,369475,31773.83,15,3.2,60178,6849,0,10
+2025-12-14,United States,North America,New York,Home,Air Fryer,61640,14051.06,7,2.6,92164,8887,1,4
+2026-06-15,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,367133,106599.53,13,4.2,93176,275,10,8
+2025-03-20,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,301916,34394.36,8,4.3,34107,6611,1,4
+2025-10-06,United States,North America,Chicago,Electronics,Laptop,475298,141296.68,2,4.6,9121,6948,7,8
+2026-05-05,India,Asia,Delhi,Sports,Football,237425,58440.34,13,4.3,14810,9933,1,7
+2025-08-15,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,140338,10080.69,17,4.8,73436,5839,7,1
+2026-02-25,Saudi Arabia,Middle East,Jeddah,Electronics,Tablet,61458,5506.97,14,4.0,89351,9023,0,7
+2025-09-26,Canada,North America,Vancouver,Fashion,Jacket,78372,14893.06,6,2.8,30734,6087,5,3
+2025-06-04,United States,North America,Chicago,Home,Vacuum Cleaner,166095,41506.21,18,3.9,76379,7125,10,4
+2025-12-08,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,106013,13617.92,10,3.0,90175,479,1,8
+2025-08-23,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,287698,34508.61,18,4.8,55216,7301,2,1
+2026-04-01,Canada,North America,Toronto,Electronics,Smartphone,439721,47195.94,12,3.6,52439,5610,6,1
+2024-08-25,United Kingdom,Europe,London,Fashion,Shoes,292375,82831.42,3,3.4,54797,1068,0,8
+2025-08-01,Germany,Europe,Munich,Fashion,Handbag,41967,5943.68,13,3.5,37722,8733,4,3
+2024-08-25,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,227676,68250.03,5,4.1,16383,4435,3,1
+2026-04-24,Germany,Europe,Munich,Fashion,Jacket,190290,52164.32,8,5.0,90438,546,8,1
+2024-12-01,United Kingdom,Europe,Manchester,Fashion,Jacket,383564,47556.73,11,3.7,28494,3818,0,10
+2026-05-03,United States,North America,Los Angeles,Home,Air Fryer,219562,35007.98,2,3.0,44398,6012,0,6
+2026-02-22,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,164195,22001.11,20,4.9,52040,5025,10,2
+2024-11-29,Germany,Europe,Berlin,Fashion,Handbag,300850,72333.44,15,4.4,37980,9060,6,7
+2026-06-07,Pakistan,Asia,Islamabad,Sports,Gym Bag,156736,42263.39,5,3.7,52042,7429,7,2
+2025-09-12,United Kingdom,Europe,London,Fashion,Jacket,143438,42691.35,12,2.7,24062,3682,10,5
+2026-01-20,United States,North America,New York,Electronics,Smartphone,68361,4373.92,6,4.4,90347,7875,0,5
+2025-02-06,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,87569,18627.37,4,4.6,88728,3427,9,10
+2025-01-20,Germany,Europe,Berlin,Fashion,Shoes,262318,65537.57,18,3.5,21497,8787,9,1
+2026-04-06,India,Asia,Bangalore,Home,Vacuum Cleaner,341048,54755.69,20,3.3,18352,2458,3,2
+2025-06-21,India,Asia,Mumbai,Home,Air Fryer,276522,65854.76,20,2.6,57985,648,6,1
+2026-06-03,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,13516,988.25,12,4.2,92074,7774,10,6
+2025-07-29,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,210411,46378.23,16,3.2,82843,1957,4,7
+2026-01-10,United Kingdom,Europe,Manchester,Sports,Football,36038,5339.51,5,4.6,91847,7054,4,8
+2026-04-07,Canada,North America,Toronto,Fashion,Jacket,196460,40544.11,1,2.5,48669,3568,2,3
+2026-05-11,Canada,North America,Toronto,Electronics,Laptop,159349,34053.53,20,4.8,56653,4418,10,3
+2026-03-26,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,62050,14161.06,15,2.7,57035,5915,8,2
+2025-03-06,United States,North America,Chicago,Electronics,Tablet,273676,67941.93,5,3.3,49632,6128,6,8
+2025-04-11,United Kingdom,Europe,London,Electronics,Smartphone,259315,56671.28,9,2.8,93065,7696,1,6
+2025-10-25,Pakistan,Asia,Islamabad,Sports,Gym Bag,490427,106944.28,10,3.5,49958,4081,2,7
+2025-09-09,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,55246,4511.04,12,2.8,60312,1120,3,8
+2024-10-30,Pakistan,Asia,Karachi,Sports,Football,480760,93613.16,7,4.1,73840,1829,1,8
+2025-06-22,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,106318,11652.52,9,3.3,71230,513,7,5
+2025-01-07,Canada,North America,Toronto,Fashion,Jacket,234595,18718.06,18,3.5,81294,9867,7,8
+2026-04-29,United States,North America,New York,Fashion,Shoes,428294,121087.05,3,4.4,41872,9861,4,3
+2025-04-19,Canada,North America,Toronto,Fashion,Handbag,253825,68750.37,10,4.7,29992,3616,1,10
+2024-09-30,Germany,Europe,Munich,Sports,Gym Bag,12372,1249.31,2,2.9,67877,4040,5,2
+2026-01-07,Germany,Europe,Berlin,Sports,Tennis Racket,234941,15241.61,6,4.8,80850,6775,3,8
+2026-03-27,India,Asia,Mumbai,Fashion,Handbag,442080,49231.15,14,4.5,75480,3437,0,5
+2025-12-21,United Kingdom,Europe,Manchester,Fashion,Jacket,60386,11059.7,2,3.5,52733,2034,1,3
+2025-11-22,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,386433,58299.13,7,4.8,88052,836,6,7
+2024-12-23,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,283728,28667.67,8,3.9,81095,773,6,7
+2026-03-08,United Kingdom,Europe,London,Sports,Football,27843,8134.77,3,3.6,74599,1123,8,1
+2026-01-27,Germany,Europe,Munich,Electronics,Tablet,280744,20664.93,9,4.8,96708,3069,3,4
+2024-09-20,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,290734,67136.86,11,3.8,18073,8051,7,7
+2025-03-11,United States,North America,Los Angeles,Fashion,Shoes,209611,17025.02,19,3.3,87992,7869,10,3
+2025-08-08,United States,North America,New York,Electronics,Smartphone,197552,15442.2,14,2.7,85648,5662,6,10
+2025-07-16,India,Asia,Delhi,Fashion,Jacket,427088,33492.07,9,3.2,91413,6317,4,2
+2026-04-17,United States,North America,New York,Home,Mixer,78132,13508.79,19,4.6,23003,5573,3,1
+2025-02-05,United Kingdom,Europe,Manchester,Fashion,Jacket,259496,56804.67,11,2.8,72810,1881,4,6
+2025-10-05,United States,North America,Chicago,Fashion,Handbag,292877,37599.97,19,3.8,92161,5465,2,3
+2024-09-25,United States,North America,Chicago,Fashion,Handbag,427537,82077.88,9,3.3,6281,3124,8,10
+2025-07-17,India,Asia,Delhi,Home,Mixer,457659,86819.19,12,4.3,17457,822,2,4
+2025-03-27,India,Asia,Delhi,Home,Air Fryer,283382,66391.67,7,3.7,82313,2625,3,3
+2026-01-11,Saudi Arabia,Middle East,Riyadh,Sports,Football,442489,110726.46,19,4.0,14981,9278,5,4
+2024-12-30,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,427087,74996.26,12,3.2,9373,1046,4,10
+2026-06-02,Pakistan,Asia,Lahore,Electronics,Tablet,432141,106131.06,15,4.6,76211,8871,5,5
+2025-02-11,United Arab Emirates,Middle East,Dubai,Home,Mixer,12331,1052.02,1,4.3,94257,6364,5,8
+2025-10-09,Pakistan,Asia,Islamabad,Electronics,Laptop,403066,76397.72,4,3.0,10126,1522,0,9
+2025-10-15,United States,North America,New York,Electronics,Laptop,444255,104274.4,11,2.6,72765,9470,8,10
+2025-01-18,Germany,Europe,Munich,Electronics,Laptop,59670,17682.03,9,5.0,25904,4829,1,3
+2025-01-04,India,Asia,Mumbai,Electronics,Smartphone,54795,9228.88,18,4.4,91060,8172,4,3
+2026-03-06,United Kingdom,Europe,London,Sports,Football,71297,15049.82,13,3.2,50620,2942,9,5
+2024-09-01,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,85245,21220.32,3,3.2,24111,8052,6,1
+2026-02-01,Saudi Arabia,Middle East,Jeddah,Electronics,Tablet,134329,32919.27,7,4.7,42879,9254,3,4
+2025-09-09,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,357101,68203.31,11,2.8,79216,1644,9,1
+2026-01-01,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,308909,59425.89,6,4.9,79014,6651,9,4
+2024-09-29,Pakistan,Asia,Lahore,Home,Vacuum Cleaner,333050,18662.37,1,3.4,98294,5025,4,3
+2026-04-24,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,433481,116817.69,11,4.0,89551,6166,8,5
+2024-11-28,Pakistan,Asia,Lahore,Fashion,Handbag,389012,79138.25,2,2.6,7160,7500,5,6
+2026-02-14,Germany,Europe,Munich,Fashion,Handbag,343133,64832.85,12,4.7,6153,9946,1,9
+2024-06-26,Canada,North America,Toronto,Sports,Tennis Racket,191572,46255.52,8,3.1,32695,4254,7,7
+2024-12-31,India,Asia,Bangalore,Electronics,Smartphone,213111,20171.36,13,3.3,90302,8845,5,8
+2025-12-22,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,453789,59813.34,19,3.4,90230,2166,5,6
+2025-06-27,Pakistan,Asia,Lahore,Home,Vacuum Cleaner,320020,55383.9,12,3.9,13857,4560,7,7
+2024-07-02,Germany,Europe,Munich,Sports,Football,338214,63383.89,2,2.6,27516,6371,8,2
+2025-11-29,Canada,North America,Toronto,Electronics,Smartphone,420937,81894.45,5,4.9,38351,5439,7,8
+2024-09-22,Canada,North America,Toronto,Electronics,Smartphone,59986,7312.86,8,3.8,45964,9768,2,6
+2026-04-14,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,112379,7318.3,8,4.5,73592,4688,10,10
+2025-11-18,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,266229,74946.27,10,2.8,95694,409,5,4
+2026-04-21,Germany,Europe,Munich,Fashion,Shoes,328501,23749.87,12,3.5,82006,5162,10,8
+2026-02-24,Canada,North America,Vancouver,Electronics,Smartphone,358613,31162.62,9,4.5,7735,9040,5,1
+2024-07-03,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,77569,17728.61,14,4.6,91840,4080,4,6
+2024-09-25,United Arab Emirates,Middle East,Dubai,Home,Mixer,482063,91985.18,14,2.8,45223,5924,8,6
+2025-01-06,United Kingdom,Europe,Manchester,Electronics,Smartphone,341134,97749.31,20,3.5,90454,2619,2,4
+2024-09-16,Germany,Europe,Munich,Home,Mixer,492675,103428.6,16,3.0,62759,4275,3,10
+2024-07-20,India,Asia,Bangalore,Electronics,Smartphone,479491,36337.83,13,4.3,34643,3741,1,9
+2025-12-10,United States,North America,Los Angeles,Fashion,Jacket,81606,5155.98,11,3.0,17641,6406,9,1
+2026-01-01,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,137058,9959.34,18,4.0,98798,5345,7,2
+2024-12-03,Canada,North America,Toronto,Home,Vacuum Cleaner,341476,66072.78,19,3.5,14355,1252,5,10
+2025-12-15,India,Asia,Bangalore,Electronics,Tablet,68276,10645.18,4,2.8,31040,457,4,8
+2025-03-20,Pakistan,Asia,Karachi,Electronics,Smartphone,216636,39157.52,9,3.9,41797,351,4,2
+2025-06-14,Germany,Europe,Munich,Sports,Gym Bag,420807,90975.2,9,3.1,85945,1306,1,6
+2024-07-16,Germany,Europe,Berlin,Fashion,Jacket,66409,14214.23,18,3.0,64221,7440,0,4
+2026-01-29,United States,North America,New York,Fashion,Jacket,390676,113266.53,7,3.5,54258,6508,0,3
+2025-09-11,Pakistan,Asia,Karachi,Fashion,Handbag,56982,10883.33,9,4.8,41088,1884,6,8
+2026-03-06,Canada,North America,Vancouver,Fashion,Shoes,140520,39759.03,13,2.8,59847,2119,5,9
+2025-09-28,India,Asia,Bangalore,Electronics,Laptop,405342,51866.48,4,4.3,55104,8251,3,1
+2025-07-31,Canada,North America,Vancouver,Fashion,Handbag,300045,82262.16,17,4.3,16879,8227,9,8
+2026-04-14,United States,North America,New York,Home,Mixer,257223,30963.66,13,4.9,93534,5198,0,5
+2025-10-04,Germany,Europe,Munich,Fashion,Shoes,11348,2673.26,15,4.6,66723,9685,4,8
+2025-04-07,United Kingdom,Europe,Manchester,Sports,Gym Bag,402112,39871.11,5,2.6,21164,2689,2,3
+2025-08-10,United Kingdom,Europe,Manchester,Fashion,Shoes,231201,52491.86,6,3.5,34491,5386,3,7
+2026-02-22,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,283306,59974.43,3,4.4,78623,5374,2,2
+2025-07-13,Canada,North America,Toronto,Sports,Football,146397,21652.81,10,3.4,63388,2151,3,4
+2026-02-03,Pakistan,Asia,Lahore,Home,Mixer,399126,26547.73,4,4.9,70039,2922,8,10
+2024-08-08,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,184911,44559.61,8,3.6,5725,4988,5,4
+2025-10-02,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,438015,77080.62,17,3.4,46843,3738,7,5
+2025-02-16,United States,North America,Chicago,Home,Vacuum Cleaner,36891,10702.72,17,4.7,75301,1541,1,3
+2025-11-14,United Kingdom,Europe,Manchester,Sports,Tennis Racket,314009,43196.06,4,3.9,32985,622,3,10
+2024-08-28,Germany,Europe,Munich,Sports,Tennis Racket,263503,26016.25,16,2.8,23871,1557,0,8
+2025-03-16,Canada,North America,Vancouver,Electronics,Smartphone,150079,35065.88,8,4.6,74337,200,10,7
+2025-01-13,United States,North America,Los Angeles,Electronics,Laptop,326993,87321.94,4,4.8,13136,7956,2,4
+2025-04-01,United Kingdom,Europe,London,Sports,Tennis Racket,154919,34184.86,7,4.5,73947,5850,4,8
+2025-11-10,Germany,Europe,Munich,Sports,Football,27111,1614.44,6,4.2,77815,2609,8,6
+2025-11-12,India,Asia,Mumbai,Electronics,Smartphone,129138,17431.76,17,3.6,78736,6207,6,2
+2024-07-25,Pakistan,Asia,Lahore,Electronics,Laptop,462216,78987.36,8,4.8,93845,6769,3,9
+2024-12-24,Pakistan,Asia,Islamabad,Sports,Tennis Racket,63944,12539.25,19,2.7,31736,5865,5,4
+2025-04-24,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,449892,32269.77,20,2.6,80576,5951,0,5
+2024-10-01,United Kingdom,Europe,Manchester,Electronics,Laptop,304074,27024.7,7,3.2,82438,1961,10,10
+2026-02-20,United States,North America,New York,Sports,Gym Bag,318091,32734.33,15,2.7,46867,9351,5,2
+2024-10-12,Germany,Europe,Munich,Home,Mixer,200361,51735.09,10,2.8,50957,6326,6,2
+2024-08-23,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,383729,109785.32,3,4.8,32117,3012,6,4
+2026-04-14,United States,North America,New York,Fashion,Jacket,17161,2652.53,7,3.8,53566,9902,0,10
+2024-10-13,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,69911,14228.0,13,3.3,63957,8936,7,2
+2024-07-02,Germany,Europe,Berlin,Sports,Gym Bag,412694,77530.06,6,4.8,74911,1402,3,1
+2025-09-20,Pakistan,Asia,Lahore,Sports,Tennis Racket,121197,23898.63,3,3.5,57542,1326,2,8
+2026-01-30,Pakistan,Asia,Karachi,Sports,Tennis Racket,426786,59290.59,9,4.2,77897,9094,0,2
+2025-01-28,Germany,Europe,Munich,Fashion,Handbag,51663,15097.34,17,3.9,13450,9298,4,10
+2025-09-19,India,Asia,Delhi,Fashion,Handbag,357490,88311.23,9,3.2,44429,9302,6,3
+2026-04-19,United States,North America,Los Angeles,Electronics,Smartphone,108429,21382.33,17,4.0,85299,6359,0,10
+2025-08-10,United Arab Emirates,Middle East,Dubai,Home,Mixer,244318,67179.91,4,3.7,58902,2440,2,9
+2025-03-27,Germany,Europe,Berlin,Electronics,Tablet,178358,19414.08,13,4.1,5107,2875,9,1
+2026-06-19,Pakistan,Asia,Islamabad,Electronics,Laptop,221974,20429.01,8,3.2,47180,6066,10,9
+2024-12-17,Germany,Europe,Munich,Sports,Tennis Racket,468406,52315.63,8,4.8,64073,1129,1,6
+2024-12-22,Germany,Europe,Berlin,Fashion,Handbag,455976,111151.64,11,4.9,73863,240,6,6
+2025-06-11,Canada,North America,Vancouver,Sports,Football,414580,85169.85,8,3.1,49224,4583,7,10
+2025-05-18,United States,North America,Los Angeles,Fashion,Jacket,168044,35868.96,18,5.0,17788,7698,10,6
+2026-01-28,United States,North America,New York,Electronics,Smartphone,70161,15141.23,10,4.9,74241,3526,6,8
+2025-11-06,Canada,North America,Toronto,Fashion,Jacket,259044,77674.35,8,3.4,84165,6688,9,4
+2026-02-13,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,108802,30779.87,11,4.9,84945,4944,6,10
+2025-02-25,United Kingdom,Europe,London,Fashion,Shoes,275059,77686.28,1,3.8,70111,6841,8,10
+2025-02-06,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,247393,37367.26,9,2.6,7948,6096,0,4
+2026-06-13,Canada,North America,Toronto,Home,Mixer,325237,27897.82,20,4.7,95118,6640,9,7
+2026-03-30,United Kingdom,Europe,London,Fashion,Shoes,360590,62118.74,17,3.6,47568,5456,6,8
+2025-02-18,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,175421,28765.79,13,3.3,38071,9865,9,10
+2026-04-24,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,337652,89507.42,13,3.8,19226,4121,1,7
+2024-10-26,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,119162,13921.41,8,3.2,16914,8346,7,6
+2026-06-13,United Kingdom,Europe,London,Home,Mixer,437120,88514.86,3,2.8,8551,7674,9,1
+2026-02-13,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,143873,27698.94,13,4.3,20232,2582,3,10
+2026-04-06,Canada,North America,Toronto,Electronics,Smartphone,436587,117570.7,13,3.6,15109,7485,4,5
+2025-02-23,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,493868,77546.78,13,5.0,15985,3093,8,9
+2026-03-20,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,414305,51458.45,19,2.9,93577,6135,5,5
+2025-10-08,Canada,North America,Toronto,Fashion,Shoes,94698,13885.46,19,5.0,67862,9823,8,6
+2025-03-03,United Arab Emirates,Middle East,Dubai,Home,Mixer,499303,31259.63,9,2.7,78228,1821,2,8
+2026-05-01,Saudi Arabia,Middle East,Riyadh,Home,Mixer,119597,33031.62,12,3.4,46886,9071,10,10
+2025-10-14,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,84331,8253.12,15,3.6,80899,1599,8,5
+2025-08-07,Canada,North America,Vancouver,Electronics,Tablet,126067,7623.63,13,2.9,34527,8188,1,4
+2026-03-06,United States,North America,Chicago,Electronics,Laptop,465844,33558.09,9,2.9,61324,5662,9,6
+2024-10-31,United States,North America,New York,Fashion,Handbag,157458,30828.83,15,4.7,61777,5682,5,3
+2026-01-03,United States,North America,Chicago,Fashion,Handbag,185136,38961.44,11,4.5,21113,6482,2,6
+2024-09-09,Germany,Europe,Munich,Electronics,Tablet,494366,128860.2,13,3.7,70088,2880,8,5
+2024-12-23,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,290308,81556.4,3,4.2,76978,2514,6,7
+2026-01-03,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,105230,18795.61,17,4.4,70055,381,6,8
+2026-01-11,Canada,North America,Vancouver,Fashion,Shoes,82195,6821.51,8,4.2,93785,2178,2,5
+2025-11-23,India,Asia,Delhi,Electronics,Laptop,320975,77668.65,17,3.7,11207,1459,2,7
+2025-04-08,India,Asia,Delhi,Home,Vacuum Cleaner,482107,46530.53,17,4.1,26801,7795,6,3
+2025-07-31,India,Asia,Bangalore,Fashion,Jacket,337858,19457.84,2,2.7,65697,4793,8,9
+2025-07-09,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,226436,41711.48,13,3.5,91730,5670,2,10
+2025-08-03,United Kingdom,Europe,Manchester,Sports,Football,359859,29760.13,10,4.1,10977,3661,6,4
+2026-01-15,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,441441,24677.19,18,4.8,51967,9800,10,7
+2024-09-06,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,71976,15642.84,9,4.5,96508,2589,4,10
+2025-12-09,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,287115,81512.35,20,4.0,48947,3322,3,1
+2024-08-07,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,271694,48193.59,20,4.2,55143,2496,5,6
+2025-06-18,Pakistan,Asia,Karachi,Fashion,Shoes,284984,73864.05,2,4.9,96714,7891,3,1
+2024-08-06,Germany,Europe,Munich,Electronics,Laptop,359056,30341.72,13,4.8,40298,5832,9,8
+2025-12-14,United Kingdom,Europe,London,Fashion,Shoes,55289,6866.79,19,2.7,57255,7694,3,3
+2024-09-24,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,440241,89253.84,12,3.8,24911,5740,4,8
+2026-04-18,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,157228,40709.78,14,2.8,80118,9819,3,9
+2025-04-24,Canada,North America,Toronto,Sports,Football,262474,70146.91,7,3.9,68974,7317,0,1
+2024-08-14,United States,North America,New York,Home,Vacuum Cleaner,328807,63460.21,19,3.8,58140,7417,8,1
+2025-06-19,United States,North America,New York,Sports,Gym Bag,468345,41072.57,19,4.1,23590,2767,2,5
+2025-09-23,Canada,North America,Vancouver,Fashion,Handbag,458056,120976.35,15,3.8,7355,8846,2,3
+2025-02-09,Canada,North America,Vancouver,Fashion,Handbag,88018,14305.09,2,2.9,85020,2021,3,10
+2025-03-22,Canada,North America,Vancouver,Sports,Gym Bag,34028,9329.71,14,2.8,46570,3869,10,4
+2025-10-22,India,Asia,Delhi,Electronics,Smartphone,239492,68105.45,1,4.3,63707,1851,2,2
+2025-07-23,United States,North America,Chicago,Electronics,Laptop,151524,45454.46,2,4.7,8694,2002,1,8
+2026-05-13,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,130978,32144.37,1,2.7,76625,1385,4,4
+2024-11-14,United Kingdom,Europe,Manchester,Home,Air Fryer,196995,37829.22,10,3.2,39803,1786,7,3
+2025-01-29,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,69209,16870.98,4,4.0,43457,3582,4,3
+2025-07-22,Pakistan,Asia,Lahore,Fashion,Shoes,108561,28029.84,4,4.2,45949,6681,3,8
+2026-04-10,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,138711,39568.45,15,3.5,43611,4784,0,1
+2026-04-17,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,332061,56171.22,15,3.8,98150,2505,7,6
+2025-04-07,Pakistan,Asia,Lahore,Home,Mixer,142043,38823.39,1,3.3,62257,4745,1,7
+2025-11-05,Pakistan,Asia,Karachi,Electronics,Laptop,329767,25182.31,18,4.2,90292,1541,0,4
+2025-02-12,United States,North America,Los Angeles,Electronics,Smartphone,451159,60777.25,18,4.3,46567,6848,4,9
+2026-06-17,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,140182,7934.5,18,4.5,81351,1834,1,8
+2026-02-08,United Kingdom,Europe,London,Home,Air Fryer,328092,27111.52,13,3.2,86709,6250,7,1
+2026-03-27,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,499557,46610.8,6,4.3,64143,7626,8,8
+2024-10-30,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,151399,28130.9,12,3.6,77557,7898,0,5
+2024-10-22,United Kingdom,Europe,London,Home,Vacuum Cleaner,62508,16821.01,14,2.9,90893,9481,7,3
+2024-09-20,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,166222,9950.45,15,2.9,61310,271,2,6
+2026-02-15,United Kingdom,Europe,Manchester,Electronics,Laptop,191833,47967.91,4,4.1,30270,8490,0,3
+2024-07-25,Pakistan,Asia,Islamabad,Electronics,Laptop,346370,22641.97,9,2.5,86850,1691,2,6
+2026-05-10,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,84625,5481.83,1,3.2,33605,2437,9,2
+2024-07-21,United States,North America,Chicago,Electronics,Tablet,81280,8675.82,12,3.0,7496,855,3,7
+2026-03-16,United States,North America,Los Angeles,Sports,Gym Bag,16255,1084.89,14,3.3,97464,6934,10,2
+2025-12-01,Canada,North America,Vancouver,Fashion,Shoes,228380,56820.55,12,2.7,61178,8664,10,2
+2025-07-04,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,473543,69000.16,12,3.7,74633,7153,7,10
+2025-06-06,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,189062,14760.05,16,4.5,88173,6215,4,4
+2024-08-10,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,68519,5871.71,6,4.0,38346,7124,4,10
+2026-03-11,India,Asia,Delhi,Fashion,Jacket,109262,28639.32,3,4.2,63999,5911,9,3
+2026-02-23,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,430952,29517.01,16,4.9,40613,1552,0,4
+2025-02-22,Canada,North America,Vancouver,Home,Air Fryer,160469,34033.16,18,3.8,27992,4629,7,6
+2024-12-14,United Arab Emirates,Middle East,Dubai,Sports,Football,186539,32884.04,2,4.8,58979,3123,8,8
+2026-02-15,United States,North America,New York,Home,Air Fryer,173178,41779.71,13,4.7,81426,3498,0,3
+2025-12-28,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,329673,90731.61,8,4.1,33184,9847,7,2
+2025-02-14,Saudi Arabia,Middle East,Jeddah,Electronics,Tablet,86054,16905.81,16,3.9,19594,8100,8,5
+2025-12-10,Canada,North America,Toronto,Electronics,Smartphone,194351,45189.23,3,4.0,93908,5871,0,9
+2026-04-07,Canada,North America,Vancouver,Sports,Gym Bag,129946,6689.64,14,3.5,43149,4372,9,6
+2025-06-04,India,Asia,Bangalore,Fashion,Jacket,158885,15103.25,2,3.9,87866,1315,6,7
+2025-01-01,United States,North America,Chicago,Sports,Tennis Racket,192583,54245.85,17,2.7,85515,972,5,10
+2024-12-18,Pakistan,Asia,Islamabad,Fashion,Handbag,411817,45336.43,13,4.3,50553,7791,3,4
+2026-04-11,Canada,North America,Toronto,Electronics,Tablet,470120,84532.58,9,2.5,8504,5741,2,5
+2025-01-29,Germany,Europe,Munich,Home,Mixer,192754,37290.97,16,2.8,72974,2798,3,5
+2025-02-09,Saudi Arabia,Middle East,Jeddah,Home,Mixer,270637,41802.03,1,3.5,51303,9154,5,3
+2025-11-19,United States,North America,Los Angeles,Home,Mixer,54445,2802.23,19,3.4,42209,9843,9,2
+2024-10-20,Canada,North America,Vancouver,Fashion,Shoes,156927,21269.52,16,4.4,26844,2375,10,9
+2025-01-02,Canada,North America,Toronto,Electronics,Smartphone,181872,13208.33,17,2.8,95318,7251,9,3
+2026-05-16,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,100437,5310.14,12,2.7,70384,2998,4,8
+2025-05-08,United States,North America,Chicago,Fashion,Jacket,60399,12432.27,8,3.6,52689,8330,5,4
+2024-09-16,United Kingdom,Europe,Manchester,Sports,Gym Bag,103751,14731.22,10,4.3,6202,7701,3,10
+2024-08-22,Germany,Europe,Munich,Electronics,Tablet,164588,17098.42,14,3.5,63737,1896,9,4
+2024-12-11,United States,North America,New York,Fashion,Handbag,292165,62109.75,16,2.9,52115,4914,8,8
+2025-12-25,Germany,Europe,Munich,Sports,Football,428990,86122.94,2,4.4,34809,4834,7,5
+2025-06-11,India,Asia,Bangalore,Fashion,Jacket,274462,52962.94,8,4.3,40667,3283,5,1
+2025-02-28,India,Asia,Mumbai,Sports,Gym Bag,430536,80130.66,13,4.1,36457,9697,1,3
+2024-09-27,India,Asia,Mumbai,Electronics,Smartphone,219124,43437.07,14,2.7,73720,3153,0,8
+2024-11-10,United States,North America,Chicago,Electronics,Smartphone,468310,82356.12,11,5.0,32360,985,2,9
+2025-12-04,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,20114,1219.06,4,2.7,73071,4314,9,10
+2025-01-29,Pakistan,Asia,Karachi,Electronics,Tablet,264131,37273.39,8,2.5,98677,1007,4,9
+2026-02-11,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,228575,47782.99,17,3.7,95025,6976,8,7
+2025-01-18,India,Asia,Bangalore,Sports,Gym Bag,129478,33334.57,5,3.3,26512,9923,6,2
+2026-02-10,United Kingdom,Europe,London,Sports,Gym Bag,227412,17610.23,7,4.3,40856,9680,1,2
+2025-11-03,Pakistan,Asia,Karachi,Home,Air Fryer,420273,43273.93,16,2.7,5822,3990,10,2
+2025-07-26,Canada,North America,Vancouver,Electronics,Smartphone,192501,46208.04,7,5.0,53070,9741,9,4
+2025-12-21,Germany,Europe,Munich,Electronics,Smartphone,444519,29537.92,4,3.6,62509,3149,1,7
+2025-06-07,Pakistan,Asia,Karachi,Fashion,Handbag,362965,34804.76,18,3.8,36740,1125,10,10
+2025-08-27,Germany,Europe,Munich,Sports,Tennis Racket,378429,38964.77,20,4.2,53137,8057,2,8
+2024-12-21,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,405426,26517.86,13,4.8,59800,2996,10,10
+2025-09-01,Canada,North America,Vancouver,Sports,Tennis Racket,306764,90345.96,17,3.4,64236,1398,9,3
+2025-09-19,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,236501,40285.51,5,4.0,65013,6736,1,6
+2025-10-13,India,Asia,Delhi,Electronics,Smartphone,356049,97395.7,19,4.9,46158,7795,8,2
+2026-01-31,United Kingdom,Europe,Manchester,Sports,Football,331882,64901.21,11,2.7,32835,4379,9,1
+2026-04-20,Pakistan,Asia,Karachi,Fashion,Jacket,205410,13608.18,19,3.6,41472,9826,7,9
+2026-06-05,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,260459,36640.81,14,4.8,51090,1173,6,5
+2025-01-27,Pakistan,Asia,Lahore,Electronics,Tablet,397809,34792.85,19,3.2,24107,2320,9,8
+2025-09-10,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,102871,27361.16,5,3.1,81000,9448,0,6
+2025-03-18,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,281133,74871.27,9,4.6,9025,8791,7,2
+2025-04-13,United Kingdom,Europe,Manchester,Sports,Gym Bag,325839,32546.14,8,4.4,88443,2350,2,6
+2025-05-03,Germany,Europe,Berlin,Sports,Gym Bag,240093,52170.94,15,4.1,78447,2847,0,2
+2025-09-23,Germany,Europe,Munich,Home,Vacuum Cleaner,402453,40968.12,2,3.9,9360,8225,3,9
+2025-04-10,India,Asia,Delhi,Home,Air Fryer,122555,8614.05,3,4.2,10293,1486,8,10
+2025-01-27,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,166011,42114.84,17,3.4,34791,7789,8,4
+2025-04-07,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,72667,11862.02,19,4.8,64725,2455,9,4
+2024-07-23,Pakistan,Asia,Lahore,Sports,Football,177249,14633.19,20,4.7,13679,6390,1,5
+2026-02-13,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,207233,24292.05,2,3.1,71573,2946,2,3
+2025-09-02,Pakistan,Asia,Lahore,Fashion,Shoes,21907,4006.29,12,4.5,18218,771,9,5
+2026-01-10,Germany,Europe,Berlin,Home,Mixer,191258,11538.69,17,3.6,63735,1599,6,10
+2024-07-12,Germany,Europe,Berlin,Home,Vacuum Cleaner,16164,3126.14,16,3.6,86361,1991,6,10
+2025-01-01,Pakistan,Asia,Lahore,Electronics,Smartphone,264308,38816.91,18,4.4,42923,1660,2,5
+2026-05-19,India,Asia,Mumbai,Electronics,Tablet,293278,24429.68,6,3.1,88236,3491,1,2
+2025-03-31,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,244561,30854.88,5,4.2,10750,6454,5,5
+2024-08-01,Germany,Europe,Munich,Home,Vacuum Cleaner,170601,36277.86,18,2.6,65489,2861,3,4
+2026-01-17,Canada,North America,Vancouver,Sports,Gym Bag,274273,23101.04,8,4.1,91706,3795,2,7
+2025-06-21,United States,North America,Los Angeles,Home,Vacuum Cleaner,380842,95009.78,9,3.1,63961,7910,10,5
+2026-03-26,United Kingdom,Europe,Manchester,Sports,Gym Bag,497372,111371.03,14,3.2,49654,7720,2,8
+2025-09-18,Saudi Arabia,Middle East,Jeddah,Sports,Football,400210,59673.08,19,2.9,34756,7822,1,6
+2025-10-01,Germany,Europe,Munich,Electronics,Tablet,124862,16207.05,5,3.6,67873,2352,3,2
+2024-10-25,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,370688,42331.86,4,3.0,57720,2052,8,8
+2025-12-23,United States,North America,Chicago,Sports,Football,355767,64847.52,9,3.4,67188,653,10,9
+2025-01-29,Pakistan,Asia,Karachi,Fashion,Shoes,94305,6351.14,7,3.6,30318,1462,9,10
+2024-08-25,Saudi Arabia,Middle East,Riyadh,Home,Mixer,406097,74153.7,6,2.6,57341,4914,3,10
+2025-11-07,Germany,Europe,Berlin,Home,Vacuum Cleaner,92610,20742.23,8,4.0,11721,8557,5,6
+2025-01-12,United Kingdom,Europe,Manchester,Fashion,Shoes,265735,33959.25,7,4.9,79131,1020,4,1
+2024-10-04,Pakistan,Asia,Karachi,Fashion,Jacket,332857,99755.59,1,4.3,60545,410,10,10
+2024-11-25,India,Asia,Delhi,Fashion,Shoes,344945,88070.47,7,3.1,39508,3651,8,8
+2025-03-24,Germany,Europe,Berlin,Home,Air Fryer,15291,3498.85,15,3.4,95333,2392,5,4
+2025-09-02,India,Asia,Mumbai,Home,Vacuum Cleaner,236862,16546.72,2,4.9,97220,9968,1,10
+2025-12-28,Canada,North America,Vancouver,Fashion,Handbag,28145,7712.68,5,4.2,53977,5901,4,5
+2025-02-02,United States,North America,Los Angeles,Sports,Gym Bag,287948,76029.28,2,3.2,76982,1601,6,2
+2024-10-22,United Kingdom,Europe,Manchester,Sports,Gym Bag,280260,41232.55,4,4.0,52034,7919,10,7
+2024-08-04,Pakistan,Asia,Lahore,Home,Mixer,429992,127307.64,6,3.1,96025,1948,8,7
+2026-06-21,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,47924,6968.52,16,2.7,69063,5668,10,7
+2025-03-20,Germany,Europe,Munich,Electronics,Laptop,443291,88337.98,20,3.2,26929,9925,7,1
+2025-08-06,Germany,Europe,Munich,Fashion,Jacket,372497,88288.83,7,3.9,7775,4463,8,4
+2024-11-09,Pakistan,Asia,Lahore,Home,Air Fryer,61763,16482.41,11,3.6,17448,5031,7,9
+2024-09-30,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,20640,4077.73,10,4.7,28863,2395,1,9
+2025-12-28,Germany,Europe,Munich,Electronics,Tablet,329598,52310.67,8,4.9,84658,1207,3,2
+2025-03-24,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,388774,22902.42,3,3.3,93546,6306,1,10
+2025-05-22,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,411100,54449.83,8,2.7,91739,8065,8,3
+2024-07-31,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,208528,49851.16,17,3.3,9053,2036,5,6
+2025-10-10,Saudi Arabia,Middle East,Jeddah,Sports,Football,30421,8958.07,18,3.2,94171,6062,9,8
+2026-04-01,United States,North America,Los Angeles,Fashion,Jacket,271321,56177.39,4,4.3,94410,5465,7,9
+2025-02-05,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,93755,14957.66,6,3.4,94736,1526,9,8
+2025-05-14,Germany,Europe,Munich,Fashion,Jacket,352529,103480.6,17,3.1,20443,2384,4,7
+2026-02-01,Germany,Europe,Munich,Fashion,Jacket,308905,46516.14,16,5.0,47005,2639,6,5
+2026-03-04,Pakistan,Asia,Lahore,Sports,Football,431536,35483.73,17,2.7,31598,616,2,6
+2026-03-08,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,384456,84755.77,9,4.4,18177,753,7,6
+2026-02-11,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,333513,53648.33,13,2.9,57927,7105,4,2
+2025-04-23,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,238034,18411.08,4,3.1,33384,3374,8,7
+2026-03-17,Germany,Europe,Munich,Home,Vacuum Cleaner,202447,47684.47,2,4.3,26985,5119,1,7
+2025-01-30,Saudi Arabia,Middle East,Jeddah,Electronics,Tablet,270332,50607.69,9,2.6,88445,3567,7,7
+2025-09-19,United Kingdom,Europe,London,Fashion,Jacket,253349,35550.67,19,3.1,46021,2681,10,2
+2025-01-15,Germany,Europe,Munich,Fashion,Handbag,219670,63595.4,14,3.5,11315,2092,3,5
+2025-09-08,Saudi Arabia,Middle East,Riyadh,Sports,Football,331746,21504.83,8,3.7,5986,9369,9,10
+2026-02-19,Pakistan,Asia,Islamabad,Electronics,Smartphone,413477,97881.95,10,2.5,26798,7507,10,4
+2025-04-12,Germany,Europe,Berlin,Sports,Gym Bag,375106,32043.35,7,2.6,17553,8284,8,1
+2025-09-20,United Kingdom,Europe,London,Fashion,Jacket,154968,44757.25,9,3.2,89741,8033,2,1
+2025-08-15,Canada,North America,Toronto,Fashion,Shoes,286944,24853.74,20,2.9,89863,7095,7,1
+2025-05-20,Saudi Arabia,Middle East,Jeddah,Electronics,Tablet,375920,76834.47,8,3.5,23924,9135,5,7
+2025-05-05,United Arab Emirates,Middle East,Dubai,Home,Mixer,323646,85715.0,15,3.7,61430,4748,6,8
+2025-10-05,Pakistan,Asia,Lahore,Sports,Tennis Racket,251320,42313.89,12,2.8,62620,300,2,6
+2026-06-06,United States,North America,New York,Sports,Tennis Racket,123109,21786.23,7,4.9,93621,3692,5,9
+2025-10-20,Canada,North America,Toronto,Electronics,Tablet,119853,9863.86,14,3.2,57596,7094,7,4
+2024-08-13,Germany,Europe,Munich,Sports,Football,304648,15677.23,6,4.4,15827,7673,1,2
+2026-05-30,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,295948,20379.37,11,4.5,46266,3051,6,1
+2024-08-21,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,162550,10416.9,1,3.1,27473,6802,9,5
+2026-03-11,Germany,Europe,Munich,Fashion,Jacket,492552,47748.46,15,4.0,32617,1481,5,9
+2025-05-16,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,203252,59283.41,12,4.8,11240,6030,4,4
+2024-11-21,United States,North America,Chicago,Electronics,Laptop,118551,30292.09,11,3.8,90415,205,8,4
+2024-11-02,Canada,North America,Toronto,Fashion,Handbag,242226,29311.81,12,3.9,68761,790,6,4
+2026-06-09,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,20379,2665.96,1,4.8,14267,8841,3,2
+2025-05-30,Germany,Europe,Berlin,Electronics,Smartphone,331107,20899.15,10,3.0,48644,4999,8,6
+2025-12-14,Pakistan,Asia,Islamabad,Fashion,Handbag,487114,135835.58,18,5.0,50037,1450,4,1
+2025-12-09,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,57048,15135.4,12,4.3,99071,2911,1,9
+2025-12-24,United Kingdom,Europe,Manchester,Home,Air Fryer,312174,80561.56,4,3.7,8220,2236,4,9
+2025-10-06,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,270800,70139.97,15,2.8,76732,683,7,3
+2026-01-29,United States,North America,Chicago,Electronics,Laptop,323090,50741.63,6,2.7,74577,7054,3,2
+2026-03-01,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,348571,94685.52,4,4.9,44454,9926,8,7
+2025-12-02,Canada,North America,Toronto,Sports,Tennis Racket,192759,29470.66,6,3.9,93906,8294,9,8
+2024-09-04,Canada,North America,Vancouver,Sports,Football,225365,63545.58,12,3.0,8780,8800,9,8
+2024-12-10,United Kingdom,Europe,London,Fashion,Jacket,88138,24869.66,16,3.4,81886,5549,8,3
+2025-04-07,Canada,North America,Toronto,Sports,Football,450866,111316.59,4,2.7,7064,7258,0,4
+2024-11-01,Canada,North America,Toronto,Home,Air Fryer,201046,52393.75,13,3.7,40800,7040,1,3
+2026-05-22,Saudi Arabia,Middle East,Jeddah,Home,Mixer,410268,78647.56,9,3.7,43196,1381,5,2
+2025-01-14,United States,North America,Chicago,Home,Air Fryer,217945,42781.47,4,4.9,36010,1246,10,2
+2025-12-07,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,229115,58565.26,10,2.8,98224,7920,9,1
+2025-11-18,United Kingdom,Europe,Manchester,Home,Mixer,125495,34521.52,9,4.5,58496,3024,10,2
+2025-07-30,Pakistan,Asia,Islamabad,Electronics,Tablet,354071,39821.52,11,2.9,42663,8810,10,10
+2026-02-18,United States,North America,Los Angeles,Electronics,Laptop,250694,62538.12,12,4.6,80514,6292,9,8
+2025-11-30,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,278223,82599.92,18,4.2,56895,2389,5,5
+2025-09-16,India,Asia,Bangalore,Electronics,Smartphone,466815,76367.97,8,2.8,49044,1099,5,10
+2025-01-26,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,215531,50773.46,20,2.7,86102,764,7,4
+2025-01-04,Canada,North America,Vancouver,Fashion,Shoes,391530,109354.46,2,5.0,73800,1101,5,6
+2026-03-20,Pakistan,Asia,Islamabad,Fashion,Handbag,294628,39725.49,13,4.4,89129,8281,7,3
+2025-01-26,Pakistan,Asia,Lahore,Fashion,Jacket,438140,61080.12,2,4.0,78795,4086,3,1
+2024-08-12,United Arab Emirates,Middle East,Dubai,Home,Mixer,330990,63596.97,3,4.3,76811,1455,7,8
+2025-09-24,Pakistan,Asia,Karachi,Fashion,Jacket,164934,35419.6,1,2.6,51964,1509,0,4
+2026-03-16,United States,North America,Chicago,Fashion,Jacket,479543,29530.69,7,4.5,7888,4833,2,3
+2026-06-23,Canada,North America,Vancouver,Home,Mixer,324828,89948.06,19,2.7,26484,2266,7,6
+2026-05-08,Pakistan,Asia,Islamabad,Sports,Tennis Racket,474180,75296.03,20,3.4,25663,9661,8,9
+2024-10-24,United Arab Emirates,Middle East,Dubai,Home,Mixer,191169,11599.2,5,3.6,13234,1516,2,6
+2024-12-06,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,72518,5670.62,5,3.5,92829,3183,5,3
+2024-09-30,Saudi Arabia,Middle East,Riyadh,Home,Mixer,335001,25765.68,11,3.7,90636,4079,7,6
+2026-03-03,Pakistan,Asia,Lahore,Electronics,Tablet,74084,11277.31,14,2.9,55471,9034,7,6
+2025-07-25,United States,North America,Los Angeles,Fashion,Handbag,440246,47197.39,14,3.1,53540,8775,9,1
+2026-05-27,United States,North America,Chicago,Home,Air Fryer,160251,28069.12,1,4.4,24572,8987,0,2
+2024-11-28,United States,North America,Chicago,Electronics,Smartphone,438990,111866.46,16,4.2,77583,3655,2,8
+2026-06-12,United Kingdom,Europe,Manchester,Fashion,Handbag,242198,47815.38,7,2.5,34843,7408,2,3
+2025-10-19,United States,North America,Los Angeles,Electronics,Tablet,498553,59796.05,15,3.0,35477,8018,9,6
+2025-06-06,Canada,North America,Toronto,Sports,Tennis Racket,364608,69904.7,16,2.6,41528,1076,9,7
+2025-06-09,Pakistan,Asia,Islamabad,Fashion,Handbag,444246,99759.33,1,3.3,60126,1063,1,9
+2026-05-24,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,140675,7218.8,14,2.6,19498,8650,5,3
+2025-01-31,India,Asia,Delhi,Sports,Football,198060,36241.31,16,5.0,60848,4460,10,7
+2025-07-09,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,31324,9388.91,4,3.9,38553,3721,2,2
+2025-09-29,Germany,Europe,Munich,Electronics,Smartphone,215821,53017.54,4,3.6,75149,225,10,9
+2024-09-13,United States,North America,Los Angeles,Electronics,Laptop,189837,33909.24,4,3.3,22215,7117,3,3
+2025-06-20,Pakistan,Asia,Lahore,Sports,Football,51394,15257.8,15,4.5,74514,1638,5,2
+2024-12-24,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,159976,30498.84,11,3.8,14478,1569,3,1
+2025-09-26,United States,North America,Chicago,Sports,Football,173461,45217.77,5,2.6,26941,2547,0,6
+2025-05-27,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,435243,102343.37,10,2.7,91460,8132,4,2
+2025-02-13,United Kingdom,Europe,London,Fashion,Handbag,451422,44768.97,8,4.3,83755,1113,5,4
+2026-03-07,Canada,North America,Vancouver,Electronics,Smartphone,331946,59513.57,3,2.8,23389,9102,6,6
+2025-03-24,Pakistan,Asia,Karachi,Fashion,Shoes,384498,110835.71,2,5.0,88986,5962,1,2
+2026-02-05,United States,North America,Chicago,Home,Air Fryer,262720,24443.49,16,3.4,23264,1105,10,3
+2024-11-16,Pakistan,Asia,Lahore,Electronics,Tablet,34215,7787.87,6,4.6,88121,4039,9,2
+2026-04-01,India,Asia,Delhi,Home,Air Fryer,245230,64448.48,19,3.1,99794,1391,4,2
+2024-12-18,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,65885,5135.77,9,2.7,98896,7137,7,9
+2025-10-07,United States,North America,Los Angeles,Home,Mixer,486854,137948.0,13,3.1,22158,2113,0,7
+2024-09-10,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,413774,70368.8,5,3.0,25591,2578,10,10
+2025-06-03,United States,North America,Chicago,Electronics,Laptop,278516,74977.86,16,3.3,67884,8997,1,9
+2026-05-10,Canada,North America,Toronto,Fashion,Jacket,99483,6773.03,5,2.6,77623,5068,9,3
+2024-09-10,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,312766,70016.07,11,3.6,19632,5400,6,7
+2026-03-25,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,108488,31634.77,16,4.2,92413,2064,6,10
+2026-04-25,Germany,Europe,Munich,Electronics,Smartphone,74140,17742.49,19,4.7,27185,1458,0,5
+2025-04-17,United States,North America,New York,Fashion,Handbag,244934,52156.34,1,3.3,51525,5291,2,9
+2025-02-10,Germany,Europe,Berlin,Home,Air Fryer,218738,55647.94,2,4.6,85807,1277,6,7
+2024-12-11,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,322969,30523.82,18,4.3,95633,8625,9,3
+2024-08-24,United Arab Emirates,Middle East,Dubai,Home,Mixer,384334,88236.37,20,3.3,74110,4723,2,8
+2025-02-06,Pakistan,Asia,Karachi,Electronics,Laptop,259069,33460.59,14,3.7,98821,1259,8,3
+2025-06-07,India,Asia,Mumbai,Sports,Football,57824,6806.43,10,4.9,84530,7184,3,8
+2024-07-01,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,448365,101321.33,16,3.8,84900,1919,4,10
+2026-04-01,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,234977,16428.44,7,4.6,27340,9284,8,4
+2024-07-31,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,426838,125348.83,3,3.9,55174,1549,2,4
+2025-04-05,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,281873,79763.81,4,3.0,89723,2778,6,7
+2025-07-15,United Kingdom,Europe,Manchester,Electronics,Tablet,343538,29504.0,14,4.1,63240,8851,0,8
+2025-07-30,United States,North America,Chicago,Home,Vacuum Cleaner,263480,75522.71,14,4.2,88542,6313,1,6
+2025-09-04,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,403180,61609.78,1,4.2,97342,4220,7,7
+2025-09-18,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,264140,69741.2,14,3.8,15405,909,5,2
+2025-07-31,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,368748,40452.42,1,3.8,77975,3727,10,10
+2025-10-14,Germany,Europe,Munich,Fashion,Handbag,367059,60853.26,9,3.3,28163,4599,9,2
+2025-11-09,India,Asia,Mumbai,Fashion,Jacket,440925,31441.36,12,3.3,73949,7225,0,3
+2024-10-20,Germany,Europe,Berlin,Home,Air Fryer,455215,97118.46,18,3.4,67892,9424,10,9
+2024-09-11,Germany,Europe,Munich,Home,Mixer,101295,9732.43,3,3.4,23406,8594,4,9
+2025-12-05,Canada,North America,Toronto,Sports,Football,265417,23111.33,12,3.2,10152,9542,1,9
+2025-05-16,United Kingdom,Europe,London,Electronics,Laptop,167800,16496.87,19,3.1,35975,6677,1,7
+2025-09-13,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,31982,7811.91,3,2.6,89985,418,9,9
+2025-03-05,Pakistan,Asia,Lahore,Fashion,Shoes,73527,13546.82,13,3.5,67412,7326,2,8
+2026-03-30,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,115878,10269.24,10,2.7,81316,8222,8,10
+2024-09-10,United Kingdom,Europe,Manchester,Fashion,Jacket,119921,22204.33,9,4.6,23243,5346,5,10
+2025-05-05,India,Asia,Mumbai,Fashion,Shoes,294043,25756.46,11,3.3,61656,256,9,7
+2025-11-14,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,102515,21035.63,20,4.1,15462,8948,1,5
+2024-09-16,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,332966,33068.34,18,2.9,24945,3166,3,3
+2024-12-03,United Kingdom,Europe,Manchester,Fashion,Jacket,396843,74879.61,16,3.2,58764,2385,9,9
+2026-05-28,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,377765,95937.0,6,4.0,14674,2748,1,7
+2025-10-25,India,Asia,Delhi,Sports,Gym Bag,181916,54172.28,18,2.6,18187,5161,7,7
+2025-03-21,Germany,Europe,Berlin,Home,Mixer,96938,8654.88,17,2.5,50133,6397,2,3
+2025-08-04,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,445711,57077.02,4,4.2,45103,8520,6,5
+2025-10-13,United Kingdom,Europe,London,Home,Mixer,279042,35273.35,14,2.8,88605,9492,5,7
+2025-09-03,India,Asia,Bangalore,Electronics,Tablet,167255,35383.95,5,3.2,18898,2669,2,7
+2025-01-04,Canada,North America,Vancouver,Electronics,Laptop,49461,10892.7,5,2.8,41136,1402,10,4
+2025-08-12,Canada,North America,Vancouver,Home,Mixer,378603,54024.19,15,4.8,94491,2193,1,6
+2026-02-24,Pakistan,Asia,Lahore,Electronics,Smartphone,313641,30872.53,11,4.4,41334,9194,0,2
+2024-10-01,Pakistan,Asia,Lahore,Electronics,Smartphone,364495,62749.97,12,4.7,98486,1072,3,10
+2025-04-16,Pakistan,Asia,Islamabad,Sports,Tennis Racket,361886,29792.18,6,4.0,79036,1230,3,2
+2025-04-13,India,Asia,Mumbai,Home,Vacuum Cleaner,473505,77539.88,18,3.9,35853,148,1,4
+2024-09-03,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,401086,77914.86,19,4.3,34663,9135,2,7
+2025-10-27,India,Asia,Delhi,Electronics,Smartphone,403817,55226.25,19,3.8,67679,4149,7,5
+2024-08-05,Germany,Europe,Munich,Electronics,Smartphone,376418,42002.92,6,2.6,51195,1360,3,8
+2025-04-27,United States,North America,New York,Electronics,Tablet,210244,29619.15,7,2.9,83872,1176,2,8
+2025-07-05,Canada,North America,Toronto,Home,Air Fryer,296615,52753.31,16,4.6,24681,5339,1,5
+2025-09-27,Pakistan,Asia,Islamabad,Home,Mixer,106443,8312.1,5,4.5,87983,9302,2,9
+2024-10-15,India,Asia,Mumbai,Fashion,Jacket,209018,56005.97,17,4.2,23336,2589,7,3
+2024-07-30,United States,North America,New York,Fashion,Handbag,68105,9789.53,17,3.4,24284,7800,10,8
+2025-07-04,India,Asia,Mumbai,Home,Air Fryer,97088,9992.86,4,3.6,63151,4923,7,5
+2025-03-01,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,362794,60045.34,1,3.9,94562,3911,7,10
+2026-04-10,India,Asia,Mumbai,Fashion,Jacket,48211,7179.87,15,3.7,80976,7287,2,3
+2024-10-20,Germany,Europe,Munich,Fashion,Handbag,404026,80497.34,15,2.9,92333,5788,4,4
+2025-11-13,India,Asia,Bangalore,Electronics,Smartphone,210663,32763.52,7,3.4,22801,1641,8,2
+2025-09-05,India,Asia,Bangalore,Electronics,Smartphone,90217,14168.06,14,4.3,44097,6978,4,5
+2024-07-10,United States,North America,Los Angeles,Sports,Gym Bag,475415,111882.96,5,3.9,57902,5463,10,9
+2025-05-04,Pakistan,Asia,Lahore,Electronics,Smartphone,110945,20431.42,19,3.7,32174,7767,1,2
+2026-06-22,Pakistan,Asia,Karachi,Home,Air Fryer,251295,29462.93,8,3.0,82321,3032,0,3
+2025-01-16,Canada,North America,Toronto,Electronics,Tablet,359053,80391.17,20,3.2,27205,4246,7,5
+2024-12-25,United States,North America,New York,Electronics,Laptop,263024,61047.93,12,2.6,60360,6517,10,10
+2024-09-12,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,300290,78048.46,8,2.8,11879,1025,2,2
+2025-03-11,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,63285,9519.54,18,4.3,63136,1777,2,2
+2025-10-19,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,81630,19715.17,12,4.1,41101,3819,1,9
+2025-09-13,United States,North America,Chicago,Home,Air Fryer,126021,11156.14,17,3.1,85666,9734,4,7
+2026-06-08,India,Asia,Bangalore,Electronics,Smartphone,31990,1807.56,8,3.2,25063,4417,7,1
+2025-06-08,Germany,Europe,Munich,Home,Vacuum Cleaner,326516,33063.43,12,4.6,77698,1917,10,3
+2026-04-09,United States,North America,Los Angeles,Sports,Tennis Racket,46521,5786.83,14,3.5,80731,1891,0,9
+2026-01-21,Saudi Arabia,Middle East,Riyadh,Sports,Football,480516,112521.31,20,2.6,88482,1409,5,6
+2024-09-16,Canada,North America,Toronto,Electronics,Laptop,485199,123265.1,8,4.9,64834,7164,4,9
+2025-06-16,United Kingdom,Europe,London,Home,Mixer,68731,5857.25,17,3.8,78488,7122,3,7
+2025-10-01,Germany,Europe,Munich,Home,Mixer,256572,20745.65,18,3.5,17462,6991,10,5
+2024-12-28,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,424840,115037.14,14,2.7,48888,442,3,2
+2026-04-09,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,130533,36423.53,18,2.5,54573,4144,2,1
+2025-02-23,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,150663,29118.65,7,3.8,69331,8131,2,10
+2024-08-27,Germany,Europe,Munich,Fashion,Jacket,201064,17772.17,7,3.5,39548,3021,10,9
+2025-11-26,India,Asia,Bangalore,Electronics,Laptop,210568,22991.8,12,4.1,11972,2260,3,4
+2024-07-26,Germany,Europe,Berlin,Home,Air Fryer,349708,74422.99,3,4.7,72334,8683,6,5
+2025-03-18,Canada,North America,Toronto,Home,Air Fryer,30188,8718.2,9,2.7,26700,5720,10,1
+2026-02-26,Pakistan,Asia,Karachi,Fashion,Jacket,85515,21940.18,5,3.0,32402,7763,4,2
+2026-01-27,Canada,North America,Vancouver,Sports,Football,457684,124408.28,19,4.4,43255,5784,0,1
+2024-09-09,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,136720,31239.53,12,4.9,52737,2805,2,8
+2025-12-27,Germany,Europe,Munich,Home,Air Fryer,216083,45708.49,7,3.6,91563,9818,9,6
+2025-10-27,United States,North America,Los Angeles,Electronics,Tablet,33825,5202.9,15,4.9,46413,9145,5,10
+2026-04-02,Germany,Europe,Berlin,Fashion,Jacket,465959,109544.76,1,3.4,63699,7843,5,8
+2026-01-27,Germany,Europe,Munich,Fashion,Shoes,341749,96825.23,1,3.7,19355,3669,6,3
+2024-12-23,United States,North America,Los Angeles,Electronics,Smartphone,356771,97768.33,15,3.7,58651,7964,0,3
+2025-12-07,Germany,Europe,Berlin,Fashion,Jacket,309773,76717.99,5,3.1,80791,8042,8,8
+2025-10-16,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,49631,11512.61,9,3.2,53723,9390,6,6
+2025-01-23,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,323114,30848.92,8,4.8,68395,7670,2,8
+2025-11-20,United Kingdom,Europe,London,Home,Air Fryer,375157,71714.71,9,2.8,25879,1835,2,7
+2026-02-19,India,Asia,Mumbai,Fashion,Jacket,363168,107519.99,3,3.3,62109,530,9,6
+2024-06-24,Pakistan,Asia,Lahore,Fashion,Jacket,370076,77649.98,5,4.6,41153,1029,1,3
+2024-11-03,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,234744,38995.37,20,3.2,97425,6657,10,4
+2024-08-24,Germany,Europe,Berlin,Home,Vacuum Cleaner,356738,29046.23,12,2.9,65055,6021,9,7
+2025-03-03,United States,North America,Chicago,Electronics,Laptop,183587,20672.63,15,3.2,48414,9109,7,7
+2024-12-07,United Kingdom,Europe,London,Home,Vacuum Cleaner,49775,10289.79,5,3.8,25318,3409,0,2
+2025-08-03,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,70825,5377.9,7,3.7,89361,7742,4,7
+2025-02-14,Canada,North America,Vancouver,Home,Air Fryer,47028,11031.55,8,3.3,75182,7352,7,2
+2026-05-15,India,Asia,Bangalore,Home,Air Fryer,88871,17288.74,6,3.4,38679,6088,7,3
+2024-11-11,Canada,North America,Vancouver,Electronics,Smartphone,359854,105547.12,9,3.4,48169,8385,6,7
+2025-05-26,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,24890,4412.1,8,2.9,23781,8389,7,8
+2026-04-02,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,223901,51297.62,17,5.0,87383,4593,6,10
+2025-01-30,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,447265,82422.45,18,4.8,30806,4581,6,2
+2026-05-03,Pakistan,Asia,Karachi,Fashion,Shoes,469928,115295.69,9,4.2,10602,7267,0,8
+2024-10-06,United Kingdom,Europe,London,Sports,Tennis Racket,417235,116952.31,12,4.9,57168,1915,1,9
+2025-10-02,United Kingdom,Europe,Manchester,Electronics,Laptop,168692,38637.32,4,2.6,75890,1276,1,9
+2026-05-26,Canada,North America,Vancouver,Sports,Gym Bag,432809,26655.57,5,4.0,33552,1451,0,5
+2024-09-11,Germany,Europe,Berlin,Electronics,Tablet,404495,33122.76,15,4.3,97497,9279,4,8
+2025-09-19,United Kingdom,Europe,Manchester,Sports,Gym Bag,215427,59007.17,2,4.8,94369,4583,9,8
+2025-08-17,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,306465,87826.53,9,3.8,30954,9153,9,3
+2025-11-02,India,Asia,Delhi,Sports,Gym Bag,467651,29780.36,18,4.1,21233,8148,1,8
+2025-03-09,Germany,Europe,Berlin,Home,Air Fryer,182665,28288.25,13,2.5,82804,2150,10,1
+2025-09-07,India,Asia,Bangalore,Home,Vacuum Cleaner,81430,4772.81,19,4.1,73492,8145,6,1
+2024-07-14,Pakistan,Asia,Karachi,Sports,Gym Bag,76430,12505.31,12,3.7,86776,9692,1,9
+2025-02-21,United States,North America,Chicago,Electronics,Smartphone,262713,28661.55,10,3.2,85643,5522,0,2
+2025-02-26,Germany,Europe,Berlin,Home,Mixer,188978,32670.7,12,4.4,27888,5037,7,4
+2025-10-30,United Kingdom,Europe,Manchester,Sports,Gym Bag,448817,30810.56,2,3.5,61553,7553,3,8
+2026-02-14,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,409209,78326.44,16,3.3,7797,909,8,9
+2026-03-20,Pakistan,Asia,Karachi,Electronics,Smartphone,169577,11051.72,20,4.4,8886,680,1,1
+2024-11-27,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,449943,94932.25,18,2.9,95428,9986,8,6
+2025-05-22,United States,North America,Chicago,Fashion,Shoes,457121,25773.59,7,2.8,15816,940,7,4
+2026-03-17,Pakistan,Asia,Islamabad,Electronics,Tablet,73733,14778.25,20,2.7,45519,7202,5,5
+2024-06-25,Canada,North America,Vancouver,Fashion,Handbag,34644,8587.33,1,3.0,82316,6368,0,3
+2025-11-27,United Arab Emirates,Middle East,Abu Dhabi,Home,Vacuum Cleaner,331886,85325.21,9,2.6,43731,3098,1,4
+2025-12-02,Canada,North America,Toronto,Electronics,Laptop,69954,18936.57,14,3.8,16551,8642,5,7
+2024-07-06,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,211817,34148.93,14,2.9,35493,220,2,4
+2024-11-16,Canada,North America,Vancouver,Home,Vacuum Cleaner,213283,26595.83,16,3.3,35529,1971,3,6
+2025-06-05,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,289391,59927.88,9,3.0,29088,8122,4,4
+2025-02-14,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,427400,22648.01,3,4.9,94492,3449,5,8
+2025-10-27,United Arab Emirates,Middle East,Dubai,Sports,Football,55173,13816.31,2,3.2,11949,5021,0,8
+2025-08-09,India,Asia,Delhi,Electronics,Tablet,373748,24621.74,10,3.0,44826,9929,0,5
+2024-08-22,Canada,North America,Vancouver,Sports,Gym Bag,440811,23389.3,17,3.0,41362,3674,3,10
+2024-12-15,Pakistan,Asia,Lahore,Electronics,Smartphone,413445,111021.06,16,4.8,34871,7516,7,10
+2026-04-13,United States,North America,Los Angeles,Sports,Gym Bag,88812,15072.42,7,3.7,8496,4822,4,4
+2024-09-06,United States,North America,Los Angeles,Sports,Gym Bag,370145,74934.12,10,4.2,27660,7938,0,3
+2024-09-14,Pakistan,Asia,Karachi,Fashion,Shoes,170112,23377.52,16,4.1,19664,6712,7,2
+2024-07-21,United Arab Emirates,Middle East,Dubai,Sports,Gym Bag,203969,18427.93,1,2.8,29986,9573,10,8
+2025-03-07,India,Asia,Mumbai,Electronics,Tablet,232481,65784.15,8,4.8,80460,404,3,1
+2024-07-25,Pakistan,Asia,Karachi,Electronics,Tablet,398033,49102.17,1,4.0,91079,5681,5,1
+2025-01-10,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,243499,72123.81,4,4.5,22413,2478,6,5
+2026-06-19,Germany,Europe,Munich,Electronics,Smartphone,306728,32453.51,19,4.8,51033,9689,3,2
+2026-01-15,Canada,North America,Vancouver,Home,Air Fryer,31069,8224.74,4,3.6,89097,669,10,6
+2024-07-02,United States,North America,Chicago,Sports,Gym Bag,350729,99367.88,12,3.2,56360,2491,3,5
+2026-01-19,India,Asia,Mumbai,Sports,Gym Bag,183613,45596.76,14,2.9,45071,2176,4,6
+2025-09-17,Canada,North America,Toronto,Sports,Football,261397,22157.25,18,3.8,61482,9157,3,2
+2024-06-29,United States,North America,Los Angeles,Home,Mixer,372680,78390.68,14,4.3,60758,861,7,5
+2025-08-06,Germany,Europe,Munich,Electronics,Smartphone,19744,2959.26,7,4.8,71689,2938,6,4
+2026-02-24,Canada,North America,Toronto,Fashion,Jacket,170895,46007.24,17,3.1,90467,7506,6,9
+2025-10-03,United Kingdom,Europe,Manchester,Electronics,Tablet,291262,45440.3,9,4.3,48947,8969,0,5
+2026-02-14,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,478748,48615.39,14,4.8,40300,1571,8,6
+2025-08-17,United Kingdom,Europe,Manchester,Home,Air Fryer,205326,46641.92,1,4.4,98772,517,6,4
+2025-04-07,Germany,Europe,Munich,Fashion,Jacket,341550,58187.66,17,4.6,33375,4453,8,10
+2026-04-06,United States,North America,New York,Electronics,Tablet,38345,6264.66,5,2.5,12261,2533,9,3
+2025-03-23,Pakistan,Asia,Islamabad,Fashion,Jacket,272497,17570.13,2,2.9,71985,5673,9,4
+2026-05-27,Canada,North America,Vancouver,Electronics,Laptop,297692,64177.0,13,4.5,49047,8756,8,6
+2025-11-01,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,200369,50269.41,14,4.8,39008,1590,8,2
+2025-12-28,Pakistan,Asia,Islamabad,Electronics,Tablet,26051,5787.35,13,4.1,8533,4733,8,3
+2026-01-29,United States,North America,Chicago,Sports,Tennis Racket,67717,8868.38,18,2.9,19409,7117,9,4
+2026-01-29,India,Asia,Delhi,Sports,Football,454980,23476.45,14,4.3,17020,3689,4,7
+2025-12-17,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,190076,56303.08,1,4.9,17635,3390,6,7
+2026-04-03,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,403750,44757.55,3,5.0,49261,5109,3,2
+2025-10-19,United States,North America,Chicago,Electronics,Tablet,67360,6934.58,16,3.7,87871,9864,4,8
+2025-07-15,Canada,North America,Toronto,Fashion,Jacket,196624,22013.22,20,4.0,11336,9255,6,10
+2025-08-04,Pakistan,Asia,Islamabad,Fashion,Shoes,336521,86017.4,5,3.0,12859,942,1,4
+2026-02-06,United Kingdom,Europe,London,Sports,Football,17797,1255.08,15,3.2,45556,4418,10,8
+2026-06-16,Canada,North America,Toronto,Electronics,Smartphone,142982,31969.86,8,3.7,50036,8616,0,7
+2025-12-07,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,23967,3840.76,7,2.8,65613,2092,2,4
+2026-05-14,India,Asia,Bangalore,Electronics,Laptop,99957,9844.12,15,3.4,82835,4476,10,9
+2026-04-28,United States,North America,Los Angeles,Fashion,Handbag,15696,1046.42,20,3.8,65997,304,2,2
+2024-10-19,United Kingdom,Europe,London,Sports,Gym Bag,174229,26978.72,9,4.5,32802,5941,7,7
+2025-02-08,Germany,Europe,Munich,Fashion,Handbag,275317,47843.35,17,2.6,49112,6197,6,9
+2024-11-15,Saudi Arabia,Middle East,Jeddah,Home,Mixer,403290,87131.92,7,4.8,25287,4354,8,1
+2025-06-06,Germany,Europe,Berlin,Fashion,Shoes,352156,67897.03,14,2.7,87263,1112,6,1
+2026-03-06,United States,North America,Chicago,Electronics,Smartphone,268619,25323.55,20,4.6,40075,5909,5,6
+2024-07-30,India,Asia,Bangalore,Home,Air Fryer,397846,118013.55,6,4.3,43534,7900,8,8
+2026-04-07,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,19047,5234.98,13,4.2,57136,4477,8,1
+2026-04-26,United States,North America,Los Angeles,Electronics,Laptop,96345,16345.71,4,4.0,67431,4850,3,9
+2024-10-27,Saudi Arabia,Middle East,Riyadh,Sports,Football,217483,42794.16,8,3.1,66208,2925,7,3
+2025-04-26,United States,North America,New York,Fashion,Jacket,383873,107039.28,20,2.6,47316,1589,4,9
+2025-03-21,India,Asia,Bangalore,Home,Air Fryer,256210,73450.57,2,4.5,88268,2560,3,9
+2026-03-31,Pakistan,Asia,Islamabad,Electronics,Smartphone,74938,10592.79,2,3.1,40039,501,4,1
+2026-06-21,Pakistan,Asia,Islamabad,Fashion,Shoes,78211,13952.48,10,2.7,86513,2873,9,1
+2025-09-23,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,292521,32505.12,9,4.3,65854,5972,7,9
+2025-02-20,Pakistan,Asia,Islamabad,Fashion,Jacket,450085,72794.11,14,3.2,56666,1939,8,2
+2024-07-26,Canada,North America,Vancouver,Sports,Gym Bag,63803,18754.77,1,3.0,61391,6185,9,10
+2024-11-11,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,44067,6719.79,10,3.5,77836,849,3,3
+2025-06-17,United Kingdom,Europe,London,Fashion,Jacket,456387,106496.66,1,3.5,65604,7815,5,3
+2026-04-10,Germany,Europe,Munich,Fashion,Shoes,332673,47686.1,1,4.2,17538,6968,7,10
+2025-07-16,Germany,Europe,Munich,Electronics,Laptop,130147,37212.02,16,4.0,43039,9507,5,10
+2026-01-29,Canada,North America,Vancouver,Sports,Gym Bag,346720,35515.9,14,4.5,89700,6059,5,4
+2025-04-03,Canada,North America,Vancouver,Electronics,Smartphone,215981,43790.07,15,4.7,71408,3112,6,8
+2026-03-15,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,493179,93837.53,17,2.7,78687,8389,10,3
+2025-09-28,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,185977,29351.95,5,4.1,29111,7450,6,4
+2026-04-04,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,333739,86688.78,5,3.1,28109,1864,6,3
+2025-02-17,Pakistan,Asia,Lahore,Fashion,Jacket,376884,70886.41,10,2.7,71222,6644,2,9
+2024-12-21,India,Asia,Bangalore,Sports,Tennis Racket,370828,59850.38,11,3.8,61657,6931,10,8
+2025-11-16,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,39091,7638.18,2,3.8,50356,3697,0,3
+2025-06-18,Germany,Europe,Munich,Fashion,Shoes,221291,55528.07,16,4.8,22992,9066,2,8
+2026-01-19,Germany,Europe,Munich,Home,Mixer,311540,15943.11,19,4.8,36021,2478,6,7
+2025-10-27,Pakistan,Asia,Lahore,Sports,Football,62654,15138.17,19,4.4,16488,2579,2,10
+2026-01-27,Pakistan,Asia,Karachi,Fashion,Shoes,271915,72832.25,18,4.4,39034,1756,9,4
+2024-09-28,India,Asia,Bangalore,Sports,Football,262196,52435.06,19,2.6,25284,6683,6,10
+2026-01-31,Pakistan,Asia,Karachi,Electronics,Tablet,248433,47856.62,18,3.0,33025,6621,1,6
+2025-06-19,Pakistan,Asia,Karachi,Electronics,Smartphone,74364,6779.01,6,2.9,16380,1939,10,5
+2025-09-23,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,240608,44364.11,10,2.9,13642,1544,6,5
+2026-05-15,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,24773,2158.85,6,3.9,72211,9215,6,2
+2024-10-13,United Kingdom,Europe,Manchester,Electronics,Tablet,469585,109621.62,10,3.5,24140,8259,7,7
+2025-06-21,India,Asia,Mumbai,Sports,Tennis Racket,334897,34356.01,16,2.6,74177,8629,7,5
+2025-05-25,India,Asia,Mumbai,Fashion,Handbag,487403,101246.2,2,3.1,65313,8585,1,10
+2025-01-04,Pakistan,Asia,Islamabad,Home,Mixer,184976,24688.33,13,2.7,87920,3098,3,4
+2025-05-31,United States,North America,Los Angeles,Fashion,Handbag,363390,104918.94,15,2.5,7224,5177,1,3
+2025-11-22,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,222862,64375.68,6,3.8,9103,4224,8,3
+2025-09-15,United Kingdom,Europe,London,Sports,Gym Bag,150070,21925.17,17,3.3,42614,5642,3,1
+2024-11-13,Pakistan,Asia,Islamabad,Home,Air Fryer,104661,29808.88,20,3.3,35916,7050,10,1
+2024-09-10,United States,North America,Chicago,Sports,Gym Bag,265296,18859.67,20,3.7,94071,849,2,4
+2025-04-22,Canada,North America,Vancouver,Sports,Gym Bag,328512,21863.07,10,3.7,79408,3748,10,10
+2025-04-11,United States,North America,New York,Sports,Gym Bag,103671,9209.54,2,3.2,94425,8997,3,1
+2025-11-05,Canada,North America,Vancouver,Electronics,Laptop,492190,139651.15,19,3.3,77309,7401,9,8
+2024-08-22,Saudi Arabia,Middle East,Riyadh,Home,Mixer,190541,27792.33,13,3.5,10022,8909,0,5
+2025-06-30,Canada,North America,Toronto,Home,Mixer,47024,3142.98,4,3.9,27862,6760,5,2
+2025-12-27,Canada,North America,Toronto,Fashion,Shoes,162262,12871.09,19,3.4,78875,5532,5,7
+2026-03-07,Canada,North America,Toronto,Fashion,Handbag,49261,14058.9,15,4.5,92418,9231,1,4
+2025-09-17,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,265128,66672.77,8,3.9,55653,2601,7,6
+2025-07-29,United Kingdom,Europe,Manchester,Home,Air Fryer,122655,35981.53,11,3.2,56151,9286,5,8
+2024-09-04,India,Asia,Bangalore,Home,Mixer,184511,35977.66,4,4.0,97843,1738,7,2
+2024-12-23,India,Asia,Mumbai,Home,Air Fryer,74030,20817.35,17,4.8,97254,946,5,8
+2024-08-17,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,113932,14254.38,5,2.8,97526,6781,3,10
+2025-07-12,Pakistan,Asia,Lahore,Sports,Gym Bag,473729,58901.94,12,4.4,24478,5544,7,2
+2026-04-10,United States,North America,New York,Home,Air Fryer,408889,85615.77,3,3.7,93364,855,3,4
+2025-04-18,United States,North America,Chicago,Electronics,Tablet,309778,64248.31,18,2.9,90822,9190,2,4
+2025-12-01,Saudi Arabia,Middle East,Riyadh,Sports,Football,374185,61366.45,6,4.7,31542,4113,9,6
+2025-11-29,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,450005,119810.74,3,4.5,50128,6826,9,9
+2025-09-04,United Kingdom,Europe,London,Fashion,Jacket,425100,83968.62,4,2.6,98611,9208,7,10
+2024-06-29,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,83708,13429.23,3,3.6,54743,6638,2,7
+2025-02-03,Canada,North America,Toronto,Fashion,Shoes,200594,25016.4,11,4.8,93660,3004,3,3
+2026-04-01,Saudi Arabia,Middle East,Jeddah,Sports,Football,97448,24915.72,17,4.6,99290,375,5,10
+2024-10-18,Canada,North America,Vancouver,Sports,Tennis Racket,496538,61955.94,14,3.1,71954,7815,7,7
+2026-03-28,Canada,North America,Vancouver,Electronics,Tablet,316200,78630.03,11,3.3,28158,3237,6,7
+2024-09-14,United Kingdom,Europe,Manchester,Electronics,Tablet,99849,29456.0,9,4.6,81217,9854,1,1
+2025-01-09,Germany,Europe,Munich,Sports,Tennis Racket,225034,28123.8,1,5.0,36881,6398,5,5
+2024-12-18,India,Asia,Delhi,Electronics,Tablet,241886,66262.82,11,3.3,72548,9229,9,8
+2025-02-26,India,Asia,Bangalore,Sports,Gym Bag,28561,5899.65,14,2.8,43083,5144,5,1
+2026-04-30,India,Asia,Delhi,Electronics,Laptop,243955,48380.29,5,3.6,79343,3175,9,4
+2026-02-15,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,72099,7257.6,19,4.7,6047,573,3,8
+2025-01-28,United States,North America,Chicago,Home,Air Fryer,14880,926.1,1,4.4,89165,1642,9,8
+2024-08-30,Pakistan,Asia,Karachi,Home,Air Fryer,278371,58838.01,16,4.5,7578,6355,2,8
+2025-02-13,United States,North America,Los Angeles,Sports,Football,479156,42109.73,3,4.1,27028,3814,8,1
+2025-10-22,India,Asia,Bangalore,Electronics,Smartphone,140625,14502.11,1,2.5,56819,7490,0,1
+2026-06-14,Germany,Europe,Berlin,Sports,Football,290281,57877.69,20,4.9,77959,7557,4,1
+2025-11-18,India,Asia,Bangalore,Electronics,Smartphone,261727,58191.53,16,4.5,87977,3377,0,1
+2025-09-18,United States,North America,Chicago,Home,Air Fryer,233597,61417.08,9,3.1,25471,660,1,6
+2025-03-12,India,Asia,Mumbai,Electronics,Laptop,110640,7564.35,6,4.7,19517,9126,8,4
+2025-03-18,Germany,Europe,Berlin,Home,Air Fryer,220527,59886.82,2,4.6,64512,374,9,4
+2025-11-03,United States,North America,Los Angeles,Electronics,Laptop,157568,24265.86,7,2.6,28033,4508,6,5
+2026-05-04,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,145512,26804.57,2,2.6,22947,4235,9,6
+2025-03-09,United Kingdom,Europe,London,Sports,Tennis Racket,393674,74824.49,2,4.9,89442,8386,1,7
+2025-06-02,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,403841,43638.68,7,3.6,90954,4115,9,9
+2025-12-16,United Kingdom,Europe,London,Fashion,Handbag,122639,33784.88,10,4.5,24997,1550,1,5
+2025-11-30,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,217676,15657.18,16,3.5,78694,857,4,9
+2025-02-08,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,340413,37438.03,15,3.7,85137,1049,0,2
+2026-02-09,United States,North America,Chicago,Home,Vacuum Cleaner,293770,77584.19,3,4.5,34895,5241,9,2
+2025-09-02,United States,North America,New York,Home,Air Fryer,57374,9113.9,16,3.5,63385,9227,9,9
+2025-08-07,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,298338,22049.48,11,3.9,67193,2882,2,8
+2026-01-05,United Kingdom,Europe,London,Home,Air Fryer,108635,21549.08,15,4.6,24708,7161,7,4
+2025-04-18,Canada,North America,Toronto,Electronics,Tablet,446199,35404.83,14,4.7,23737,1441,4,4
+2024-08-15,United States,North America,Chicago,Fashion,Jacket,496703,69708.47,11,2.8,57106,5471,10,10
+2025-01-17,United States,North America,Chicago,Sports,Football,466733,26845.26,10,2.8,71530,1597,4,1
+2024-12-18,Pakistan,Asia,Islamabad,Electronics,Laptop,345139,100794.31,8,3.8,73424,374,9,2
+2026-06-20,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,234089,56024.51,6,3.8,45796,8793,7,1
+2025-02-06,Germany,Europe,Munich,Home,Air Fryer,277075,71965.79,17,2.8,60684,9103,5,3
+2025-04-28,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,159127,25788.03,20,3.1,62593,5359,7,8
+2026-05-12,India,Asia,Mumbai,Fashion,Shoes,203175,16384.53,11,2.7,9421,7517,1,8
+2026-02-09,Canada,North America,Toronto,Fashion,Handbag,124319,17855.91,12,5.0,63367,5582,9,2
+2026-03-16,Germany,Europe,Munich,Home,Mixer,105929,8688.28,9,2.8,40203,3437,5,7
+2025-02-14,Canada,North America,Toronto,Electronics,Laptop,298521,70070.41,14,4.2,18684,3461,10,2
+2025-01-16,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,358026,36072.82,11,4.3,99846,5537,9,7
+2024-07-21,United Kingdom,Europe,Manchester,Fashion,Jacket,63643,15936.29,8,3.8,19029,7871,8,6
+2025-03-01,India,Asia,Delhi,Fashion,Shoes,299646,77706.91,3,3.4,10291,3648,3,2
+2025-09-17,Pakistan,Asia,Islamabad,Fashion,Shoes,218253,62910.3,1,4.9,34299,4029,9,1
+2025-05-18,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,379235,110313.06,20,2.6,40950,2347,5,9
+2025-01-15,Germany,Europe,Berlin,Sports,Gym Bag,17488,2349.15,20,2.6,99380,7148,3,5
+2025-07-07,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,434411,73266.28,15,4.1,52263,5695,6,4
+2025-04-26,Germany,Europe,Munich,Fashion,Handbag,82812,9212.98,3,4.4,91576,120,3,9
+2025-06-05,Germany,Europe,Berlin,Fashion,Jacket,408272,33116.34,4,3.1,62371,3157,3,9
+2024-10-10,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,101018,26403.67,15,4.5,72908,8701,1,9
+2025-03-28,Germany,Europe,Munich,Electronics,Smartphone,308677,87107.21,17,2.9,82926,618,0,9
+2025-12-16,Canada,North America,Toronto,Electronics,Laptop,182203,49404.94,11,3.5,6543,8421,2,3
+2024-10-15,Pakistan,Asia,Islamabad,Home,Vacuum Cleaner,23492,5733.78,14,4.1,50356,6234,5,3
+2024-12-28,United States,North America,Los Angeles,Fashion,Handbag,491456,144687.08,14,4.3,22243,7511,5,1
+2025-05-31,Germany,Europe,Berlin,Sports,Football,237363,12353.73,11,4.0,20529,9534,9,8
+2025-05-26,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,241719,45254.03,3,2.8,81699,7431,7,7
+2025-12-13,Germany,Europe,Munich,Home,Vacuum Cleaner,200848,52186.33,20,4.3,13904,2417,1,9
+2026-06-02,Pakistan,Asia,Lahore,Home,Air Fryer,369878,106602.0,10,3.2,29262,9111,6,4
+2026-05-10,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,274295,56455.84,9,3.2,87803,9595,10,4
+2025-04-19,United States,North America,Los Angeles,Home,Air Fryer,484031,85726.6,11,2.7,77143,100,2,5
+2026-05-18,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,187366,51343.56,18,2.9,57400,991,2,7
+2024-07-04,India,Asia,Bangalore,Home,Vacuum Cleaner,282341,51340.85,18,4.3,60413,6433,4,5
+2026-03-11,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,438109,70655.84,12,4.2,41870,4278,2,5
+2025-01-15,India,Asia,Delhi,Sports,Football,356158,82773.36,12,3.5,86635,9033,1,3
+2024-06-27,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,469097,76379.57,7,2.7,18168,8058,2,3
+2024-09-29,United States,North America,Los Angeles,Fashion,Handbag,335380,77876.25,13,4.6,80284,8929,2,10
+2025-02-12,Pakistan,Asia,Lahore,Home,Air Fryer,291367,66425.03,16,4.4,17550,4873,7,1
+2025-07-16,United Kingdom,Europe,London,Home,Air Fryer,300845,75745.94,1,2.9,29459,828,2,6
+2024-07-22,Saudi Arabia,Middle East,Jeddah,Fashion,Shoes,381527,110763.76,5,3.5,13331,8620,4,4
+2024-09-02,India,Asia,Delhi,Home,Mixer,55209,4554.43,1,4.9,99064,8878,1,7
+2026-04-02,United Kingdom,Europe,London,Home,Vacuum Cleaner,105974,6835.0,1,2.8,92323,4092,6,5
+2024-11-08,Germany,Europe,Munich,Electronics,Tablet,223627,58296.47,4,4.8,75279,1418,7,8
+2026-05-18,United Kingdom,Europe,Manchester,Electronics,Laptop,315357,31530.2,8,4.6,37988,6993,10,6
+2025-10-12,Canada,North America,Toronto,Electronics,Smartphone,420501,68923.51,5,4.5,93621,1840,10,7
+2026-05-28,India,Asia,Delhi,Fashion,Shoes,55419,7780.71,3,2.7,98712,5807,7,6
+2025-08-10,United States,North America,Chicago,Sports,Gym Bag,330894,92877.89,13,4.4,93186,4259,8,7
+2026-05-03,Canada,North America,Toronto,Home,Mixer,406364,59434.89,12,3.8,75217,5100,2,1
+2025-04-29,India,Asia,Mumbai,Fashion,Handbag,363869,92973.01,10,3.7,87522,593,1,5
+2026-02-28,Pakistan,Asia,Lahore,Home,Mixer,476385,58496.43,20,4.1,49233,6592,6,10
+2025-12-14,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,491955,41545.66,17,3.4,91556,1750,6,10
+2026-02-25,United Kingdom,Europe,London,Fashion,Handbag,437462,107065.96,14,3.3,57661,9732,5,5
+2025-04-23,United Kingdom,Europe,London,Sports,Football,67119,11118.06,20,4.1,89344,4954,8,7
+2025-07-25,United States,North America,New York,Home,Air Fryer,40003,8812.91,14,4.2,63994,3522,10,8
+2026-02-19,Canada,North America,Toronto,Sports,Gym Bag,453443,84262.54,11,4.9,86564,9088,8,6
+2025-06-30,India,Asia,Mumbai,Sports,Tennis Racket,144447,35703.59,18,4.1,55816,8958,2,4
+2025-02-08,Pakistan,Asia,Islamabad,Fashion,Handbag,266504,75532.88,2,4.1,18524,668,9,2
+2025-02-24,United States,North America,Los Angeles,Electronics,Smartphone,177474,30696.73,10,3.2,49600,7592,2,1
+2024-10-14,United Kingdom,Europe,London,Home,Vacuum Cleaner,33076,2770.15,4,2.7,10783,6329,6,9
+2024-12-02,Canada,North America,Toronto,Electronics,Laptop,391768,103427.96,16,2.5,93098,6512,1,1
+2024-12-13,Canada,North America,Vancouver,Fashion,Jacket,233295,21242.74,20,2.8,96783,5718,9,7
+2024-09-01,Germany,Europe,Munich,Home,Vacuum Cleaner,413212,58641.74,12,4.2,68718,1304,9,6
+2025-04-19,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,224668,54184.99,16,3.0,24489,5918,6,9
+2026-02-26,India,Asia,Delhi,Sports,Football,78030,13890.18,12,2.8,83010,7015,2,7
+2024-07-06,Saudi Arabia,Middle East,Jeddah,Home,Mixer,80434,23414.82,18,4.8,30799,5330,7,2
+2026-04-25,India,Asia,Mumbai,Electronics,Laptop,128172,34624.49,12,3.1,12578,1191,2,2
+2025-04-30,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,397640,67666.97,19,3.3,47597,4090,5,2
+2024-10-10,Saudi Arabia,Middle East,Jeddah,Sports,Football,172774,47844.15,12,4.6,87651,9801,0,3
+2024-09-14,Germany,Europe,Munich,Electronics,Smartphone,68724,7933.8,3,3.2,43653,3766,1,1
+2025-11-04,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,489048,112796.83,19,2.7,63075,5042,8,6
+2025-07-02,Germany,Europe,Munich,Sports,Tennis Racket,294927,32147.5,20,3.2,46465,2426,2,1
+2024-10-26,United Kingdom,Europe,London,Home,Vacuum Cleaner,284937,25721.98,6,4.7,70039,4533,9,7
+2025-11-02,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,171810,13643.48,13,2.8,80575,5972,5,6
+2024-09-08,United Kingdom,Europe,London,Home,Air Fryer,326404,17748.7,16,4.2,25693,7255,4,1
+2025-07-05,Canada,North America,Vancouver,Fashion,Jacket,351230,83091.82,16,2.6,79091,3477,10,5
+2025-11-27,Saudi Arabia,Middle East,Riyadh,Home,Mixer,18954,3995.33,15,4.5,84527,9598,9,9
+2026-05-23,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,84541,7720.37,19,4.6,89356,7273,3,10
+2024-11-03,Germany,Europe,Berlin,Sports,Gym Bag,192312,13578.66,3,4.7,34245,4444,1,10
+2025-06-12,United Kingdom,Europe,London,Home,Vacuum Cleaner,88997,12972.65,15,4.1,70420,2919,0,3
+2024-08-22,Germany,Europe,Munich,Home,Air Fryer,90051,5914.52,8,2.7,21261,8372,3,4
+2024-07-28,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,230998,57045.03,10,3.8,41645,5586,9,2
+2025-03-30,United Kingdom,Europe,Manchester,Fashion,Shoes,249004,19052.95,5,4.2,91930,8303,10,10
+2025-01-04,United Kingdom,Europe,Manchester,Electronics,Tablet,60840,17513.53,11,4.5,97008,2390,8,3
+2026-01-20,United Kingdom,Europe,London,Home,Mixer,195462,22161.78,6,3.9,16241,4807,6,7
+2026-04-30,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,347480,42042.62,18,3.7,48310,1740,2,3
+2026-01-28,United States,North America,New York,Fashion,Handbag,428310,30026.3,12,3.9,28535,6126,8,9
+2024-10-11,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,364164,44205.74,16,2.6,72380,8985,10,6
+2025-01-23,United Kingdom,Europe,London,Sports,Football,298015,78231.71,13,4.6,86086,7574,10,2
+2026-03-14,United States,North America,Los Angeles,Fashion,Handbag,384335,87752.26,13,2.8,39978,5320,1,3
+2025-04-19,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,464130,31850.71,3,4.7,49337,8716,4,7
+2025-09-25,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,64521,5288.35,5,4.3,71618,4196,8,5
+2026-03-23,Germany,Europe,Berlin,Sports,Football,109248,8998.01,7,3.4,23059,686,8,6
+2024-11-26,United Arab Emirates,Middle East,Abu Dhabi,Sports,Football,143648,27452.93,9,3.3,97516,3731,9,2
+2024-11-11,United States,North America,New York,Sports,Tennis Racket,374938,70379.87,18,3.4,22598,5638,1,7
+2025-06-22,India,Asia,Bangalore,Fashion,Handbag,291456,61457.63,9,3.6,30483,1233,5,5
+2026-05-22,United Arab Emirates,Middle East,Dubai,Sports,Football,492324,94929.1,8,2.5,82753,6658,1,5
+2025-12-25,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,90753,25222.2,10,2.6,85293,9701,3,3
+2024-07-18,United States,North America,Chicago,Electronics,Laptop,202947,30326.97,17,3.1,89062,7620,5,3
+2026-02-20,Canada,North America,Toronto,Sports,Gym Bag,137170,35215.51,2,3.7,13369,6193,2,6
+2024-12-26,Canada,North America,Toronto,Home,Mixer,97855,6196.91,16,4.1,42231,1779,4,2
+2025-07-16,United States,North America,New York,Sports,Gym Bag,31416,8629.6,12,4.2,83513,1535,7,4
+2024-09-28,Canada,North America,Vancouver,Home,Air Fryer,346582,51817.32,3,4.5,71981,8085,9,5
+2024-07-06,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,464809,76993.8,5,3.2,13576,4878,4,4
+2025-07-27,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,391610,22816.11,15,2.9,36062,7059,8,6
+2024-11-18,United Kingdom,Europe,Manchester,Home,Mixer,286837,59690.38,3,4.4,84486,3037,10,10
+2025-12-30,United Kingdom,Europe,London,Electronics,Smartphone,15445,4192.4,7,4.4,10617,7233,7,3
+2024-07-22,United Kingdom,Europe,Manchester,Electronics,Laptop,406986,95034.43,5,3.5,24260,3096,2,3
+2026-04-06,United States,North America,Los Angeles,Home,Mixer,143228,36546.09,2,2.5,51223,6841,6,5
+2025-04-22,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,79992,7187.48,4,2.7,67787,8063,2,7
+2024-10-14,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,71098,18309.01,7,4.2,24102,1095,1,3
+2026-05-17,India,Asia,Delhi,Home,Vacuum Cleaner,135186,39539.15,8,3.4,62088,5074,1,4
+2025-11-27,Germany,Europe,Berlin,Home,Vacuum Cleaner,342834,96400.56,7,3.6,86962,9021,7,9
+2026-04-28,United States,North America,Los Angeles,Home,Air Fryer,490746,94263.31,20,4.3,99145,5841,8,5
+2026-02-11,United States,North America,New York,Home,Mixer,198833,48474.75,6,4.1,93492,7376,6,2
+2024-11-05,United States,North America,New York,Home,Air Fryer,241300,65415.33,11,4.9,9477,8883,6,4
+2025-09-23,Germany,Europe,Berlin,Fashion,Jacket,24959,1831.69,15,3.1,60102,962,9,10
+2026-03-23,Canada,North America,Toronto,Home,Vacuum Cleaner,315109,54092.02,20,2.7,90304,7564,3,7
+2025-08-13,Canada,North America,Vancouver,Sports,Tennis Racket,412219,75028.99,10,4.5,63114,851,6,3
+2026-01-01,Canada,North America,Vancouver,Fashion,Shoes,202595,51889.5,12,3.0,6490,9230,7,6
+2024-07-30,Germany,Europe,Munich,Home,Mixer,163942,19097.71,8,3.9,41699,4595,0,5
+2025-09-12,Pakistan,Asia,Islamabad,Home,Mixer,468402,43789.74,19,3.1,56004,9508,3,10
+2025-06-03,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,468391,32231.8,20,4.2,9634,343,0,1
+2025-11-29,Saudi Arabia,Middle East,Jeddah,Home,Mixer,476500,63305.66,12,3.3,33518,4424,2,9
+2024-09-08,United Kingdom,Europe,London,Sports,Tennis Racket,51268,6533.14,4,2.9,80249,4406,10,4
+2024-07-26,Germany,Europe,Berlin,Fashion,Shoes,256307,61129.86,17,2.7,14923,2192,8,8
+2025-10-02,United States,North America,Chicago,Sports,Football,317036,43344.97,5,2.6,72682,6187,8,4
+2025-06-09,United States,North America,Los Angeles,Fashion,Jacket,355266,70499.77,9,3.9,82796,1271,8,9
+2025-09-25,Canada,North America,Toronto,Home,Mixer,329901,96928.37,3,3.5,13009,7392,8,2
+2025-07-27,United States,North America,Chicago,Fashion,Handbag,391649,81539.78,9,2.8,96266,6209,3,4
+2025-11-03,United States,North America,Chicago,Electronics,Laptop,489782,54587.25,8,4.4,41444,3631,3,8
+2025-09-26,United States,North America,Los Angeles,Electronics,Laptop,246667,24999.48,12,3.3,66346,5215,7,10
+2025-04-14,Saudi Arabia,Middle East,Jeddah,Home,Mixer,370207,77259.27,5,3.4,27695,1233,7,5
+2025-07-17,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,139291,16798.55,19,4.9,73208,3664,0,5
+2025-04-11,United States,North America,Los Angeles,Electronics,Smartphone,183572,32440.2,6,3.1,62231,3630,9,6
+2025-09-09,Germany,Europe,Munich,Fashion,Handbag,177682,52014.49,9,3.7,32876,7189,3,5
+2025-09-17,India,Asia,Delhi,Sports,Football,427324,107798.84,19,4.2,75165,225,8,1
+2025-04-25,India,Asia,Delhi,Home,Mixer,215747,30842.56,11,3.7,51072,2444,2,2
+2025-02-12,Pakistan,Asia,Karachi,Sports,Gym Bag,345771,56383.45,9,2.8,54607,9732,0,4
+2026-06-15,Pakistan,Asia,Lahore,Fashion,Shoes,227810,18114.1,2,4.5,93787,5961,3,10
+2025-01-08,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,264282,67664.83,11,3.7,51483,1937,6,1
+2024-09-07,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,88236,14044.6,2,3.8,19918,8656,9,5
+2024-12-30,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,401758,78069.97,13,2.6,66200,8434,1,4
+2025-08-22,United States,North America,Chicago,Electronics,Tablet,356893,21712.84,12,4.1,17795,972,6,9
+2024-06-25,Pakistan,Asia,Islamabad,Sports,Football,236728,54579.8,7,3.4,27370,8721,9,4
+2025-08-10,Saudi Arabia,Middle East,Riyadh,Home,Mixer,289888,78393.62,15,3.1,28248,9434,9,3
+2024-09-03,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,361577,104314.5,12,4.5,66438,4726,0,7
+2025-02-16,Germany,Europe,Munich,Electronics,Smartphone,18530,1546.67,13,5.0,52951,8515,2,7
+2026-06-14,Germany,Europe,Munich,Home,Mixer,136550,21142.06,20,2.6,6899,5257,10,1
+2025-02-21,United Kingdom,Europe,London,Electronics,Smartphone,185541,12891.8,6,4.4,13212,4700,1,5
+2026-05-14,Canada,North America,Vancouver,Fashion,Handbag,358967,95672.85,17,4.4,95390,6841,6,8
+2024-06-30,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,19131,2319.29,16,4.0,78377,4305,2,6
+2025-07-23,Saudi Arabia,Middle East,Riyadh,Home,Mixer,108971,28850.68,2,3.9,9556,3772,8,9
+2025-10-24,Saudi Arabia,Middle East,Jeddah,Home,Mixer,415985,45759.77,9,4.8,42982,1453,5,8
+2025-03-30,Pakistan,Asia,Lahore,Sports,Gym Bag,137313,35780.91,15,3.1,66698,3640,5,6
+2025-01-14,Pakistan,Asia,Islamabad,Home,Mixer,296979,59774.28,10,4.6,97340,3698,10,1
+2025-05-07,Germany,Europe,Berlin,Electronics,Tablet,365384,97366.32,10,3.3,78237,927,2,6
+2025-09-13,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,287521,18851.14,11,3.3,52828,6135,7,7
+2025-12-03,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,180986,49647.91,4,2.7,60850,8530,3,4
+2026-05-18,United States,North America,Los Angeles,Home,Air Fryer,261673,37271.78,20,3.0,84060,9605,3,10
+2025-06-10,Pakistan,Asia,Lahore,Fashion,Handbag,497001,117052.6,15,4.0,59402,3805,4,6
+2025-03-08,Germany,Europe,Berlin,Sports,Gym Bag,274474,14887.59,19,2.6,84357,6482,5,8
+2026-06-12,United Arab Emirates,Middle East,Dubai,Sports,Football,420051,116555.19,19,3.3,71346,6830,9,3
+2025-11-01,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,108880,32501.67,10,4.6,61364,4609,5,7
+2026-01-19,India,Asia,Bangalore,Home,Mixer,231549,40962.81,2,3.5,34688,3953,7,1
+2025-09-18,Germany,Europe,Munich,Home,Vacuum Cleaner,431352,45061.86,16,3.8,54047,313,8,5
+2026-01-13,Germany,Europe,Munich,Electronics,Laptop,491320,135390.2,4,2.7,37831,9092,10,3
+2024-09-07,India,Asia,Mumbai,Electronics,Laptop,21401,5069.01,6,4.9,13549,2044,7,3
+2025-08-11,India,Asia,Mumbai,Home,Air Fryer,185428,31145.53,17,4.6,54229,6546,10,5
+2025-07-27,India,Asia,Bangalore,Fashion,Shoes,409496,103448.39,2,4.7,83175,9548,9,7
+2025-11-18,Germany,Europe,Berlin,Sports,Gym Bag,450500,134194.88,11,4.8,87290,938,7,2
+2025-12-30,India,Asia,Mumbai,Sports,Football,209526,25318.58,2,3.2,49301,3658,5,2
+2025-03-16,United Kingdom,Europe,London,Fashion,Handbag,251733,30663.92,14,2.5,65339,170,1,1
+2025-07-17,United States,North America,Chicago,Home,Air Fryer,388553,113874.03,13,3.7,40960,8082,3,4
+2025-10-27,India,Asia,Mumbai,Electronics,Tablet,213705,20359.63,3,2.6,67547,3650,1,2
+2026-05-24,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,297621,57542.19,11,2.7,10220,5824,6,2
+2025-12-23,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,469197,28580.3,12,4.9,70854,7242,7,4
+2025-12-16,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,351977,58295.08,5,2.7,61583,8268,3,2
+2025-10-29,United States,North America,Los Angeles,Fashion,Handbag,494538,112012.58,8,5.0,9801,3825,9,10
+2026-02-16,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,230941,14361.51,12,4.8,72573,9486,5,3
+2025-02-03,United Kingdom,Europe,London,Home,Air Fryer,282610,54120.92,7,2.9,49035,9338,2,2
+2025-07-10,India,Asia,Mumbai,Sports,Tennis Racket,188843,31304.74,9,4.6,13224,2268,4,10
+2025-09-24,United States,North America,New York,Fashion,Jacket,304979,35774.46,12,3.0,63977,7103,6,2
+2025-05-03,Canada,North America,Vancouver,Electronics,Laptop,215317,37293.87,11,3.9,45915,1619,7,6
+2025-12-13,United States,North America,New York,Home,Air Fryer,323199,49298.31,15,2.9,66721,3156,5,1
+2024-11-18,Germany,Europe,Munich,Home,Vacuum Cleaner,231406,55048.06,3,3.5,23677,8368,1,3
+2025-05-21,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,471624,124504.41,9,2.9,69894,6715,3,8
+2025-01-04,Canada,North America,Toronto,Sports,Gym Bag,191136,49090.99,3,2.8,35254,4242,2,1
+2024-12-29,India,Asia,Delhi,Electronics,Smartphone,370263,67617.54,15,4.6,55339,7274,4,9
+2025-09-18,Germany,Europe,Berlin,Home,Air Fryer,10591,2723.04,3,4.3,67286,8635,3,2
+2024-09-29,Canada,North America,Toronto,Electronics,Tablet,239248,29497.62,14,4.8,37997,5432,6,3
+2025-09-22,Pakistan,Asia,Lahore,Fashion,Jacket,285184,55352.57,14,4.6,29225,6431,8,1
+2026-01-03,Canada,North America,Vancouver,Electronics,Smartphone,44745,11481.41,14,3.0,55106,2314,4,3
+2024-09-02,Canada,North America,Vancouver,Home,Air Fryer,72916,14742.07,17,2.7,80668,6936,2,1
+2025-04-12,India,Asia,Mumbai,Sports,Football,464220,36366.61,13,3.4,10692,4396,4,10
+2024-08-05,Germany,Europe,Munich,Sports,Football,196952,57536.05,7,4.7,16063,8032,0,8
+2026-01-26,Saudi Arabia,Middle East,Riyadh,Home,Air Fryer,490827,126407.61,10,2.9,91341,7150,2,10
+2025-05-02,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,424768,125696.06,10,3.6,74783,3915,5,5
+2025-02-01,United Kingdom,Europe,London,Sports,Football,48209,8485.99,15,3.8,23630,9825,5,8
+2025-02-11,United States,North America,Los Angeles,Fashion,Handbag,140884,40513.88,7,4.3,48451,6332,7,4
+2025-03-10,India,Asia,Mumbai,Home,Air Fryer,306115,61911.61,14,4.2,48779,1929,5,4
+2024-08-24,United Kingdom,Europe,Manchester,Fashion,Shoes,20692,4467.46,6,4.4,74481,558,8,4
+2025-02-09,Germany,Europe,Berlin,Home,Vacuum Cleaner,214661,56897.0,13,4.9,47362,2243,3,5
+2026-02-21,United States,North America,Los Angeles,Fashion,Shoes,55337,15823.58,17,4.7,78579,2930,8,9
+2024-11-01,United States,North America,Chicago,Home,Mixer,436817,49828.43,7,2.9,21358,1091,5,8
+2024-08-09,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,36712,3123.64,14,4.4,55956,2542,5,5
+2025-09-06,Pakistan,Asia,Islamabad,Home,Mixer,391178,79368.06,14,2.9,62528,9907,3,3
+2026-01-31,Pakistan,Asia,Islamabad,Electronics,Tablet,164935,27281.34,1,4.8,35564,7495,3,9
+2026-02-05,India,Asia,Bangalore,Home,Vacuum Cleaner,144346,17855.27,8,3.3,10368,2344,0,2
+2026-06-20,United Kingdom,Europe,Manchester,Sports,Football,350096,55334.34,6,4.7,29305,7754,6,5
+2026-06-23,Pakistan,Asia,Lahore,Home,Vacuum Cleaner,166788,48187.21,6,3.5,68523,993,8,5
+2025-01-31,Germany,Europe,Berlin,Electronics,Smartphone,78362,7150.95,13,3.0,18509,3958,4,2
+2025-03-29,Canada,North America,Vancouver,Fashion,Handbag,380991,21060.1,13,2.6,11009,5584,5,7
+2024-09-15,Pakistan,Asia,Karachi,Home,Air Fryer,102186,9968.19,14,2.8,46441,8428,5,7
+2026-05-31,Germany,Europe,Munich,Home,Vacuum Cleaner,303327,50049.56,6,3.8,95327,9863,8,8
+2025-03-01,India,Asia,Bangalore,Sports,Gym Bag,383910,27924.94,2,3.9,28466,8936,6,4
+2024-09-12,Pakistan,Asia,Islamabad,Home,Mixer,409785,108117.97,13,2.9,71399,4421,6,5
+2026-06-17,Pakistan,Asia,Karachi,Fashion,Jacket,291121,68155.13,5,3.9,33514,6082,1,2
+2024-12-25,India,Asia,Delhi,Electronics,Smartphone,374758,29422.71,20,3.3,72854,9116,8,4
+2025-11-09,United Kingdom,Europe,Manchester,Electronics,Tablet,214115,28691.93,10,4.3,95717,9149,5,10
+2026-01-13,Germany,Europe,Munich,Home,Vacuum Cleaner,167819,39889.46,15,3.2,52633,6710,3,7
+2025-03-26,Canada,North America,Vancouver,Sports,Tennis Racket,354633,32501.1,14,2.9,73097,5830,10,2
+2026-04-28,United States,North America,New York,Electronics,Tablet,438090,84887.95,20,4.8,95633,9281,9,7
+2025-09-23,Pakistan,Asia,Karachi,Electronics,Smartphone,250350,25277.71,11,4.2,99602,1924,4,1
+2024-10-27,India,Asia,Delhi,Sports,Gym Bag,279171,23503.61,14,4.1,14709,686,0,9
+2025-07-09,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,289498,39566.63,1,2.7,57875,5250,2,8
+2025-05-04,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,402288,63836.06,3,4.7,6757,3064,2,9
+2025-06-01,United Kingdom,Europe,Manchester,Electronics,Laptop,493342,84019.18,2,3.8,86424,1059,3,8
+2026-06-17,United States,North America,Los Angeles,Home,Mixer,486432,35873.6,10,2.9,35058,9726,0,2
+2024-07-30,Pakistan,Asia,Lahore,Sports,Gym Bag,424234,53487.52,9,4.7,98025,9213,0,6
+2025-11-20,United States,North America,Los Angeles,Electronics,Tablet,38209,9974.55,9,3.1,86658,7118,9,7
+2025-01-30,Canada,North America,Vancouver,Sports,Tennis Racket,149828,23394.27,3,3.5,39003,8124,2,6
+2024-12-11,Germany,Europe,Munich,Sports,Gym Bag,387785,107974.15,9,2.7,13411,5476,5,3
+2026-06-22,Canada,North America,Toronto,Fashion,Handbag,320846,43088.45,9,4.9,50981,3071,5,8
+2025-03-23,Germany,Europe,Berlin,Fashion,Handbag,304369,23262.36,16,4.1,15985,8804,3,6
+2025-08-09,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,216868,25470.57,11,3.4,49827,2663,10,5
+2026-01-01,Canada,North America,Vancouver,Sports,Tennis Racket,339541,37707.15,2,5.0,51275,5914,7,3
+2024-12-06,Saudi Arabia,Middle East,Jeddah,Sports,Football,421446,70544.52,16,3.0,32068,1013,8,2
+2025-10-31,Canada,North America,Toronto,Fashion,Shoes,25403,6250.07,15,4.1,42116,4168,10,3
+2026-01-04,United Kingdom,Europe,Manchester,Electronics,Smartphone,479742,101409.67,4,3.1,27959,4474,10,6
+2025-08-27,United Kingdom,Europe,London,Fashion,Shoes,138934,25058.08,18,4.8,14870,7071,8,7
+2026-01-05,Canada,North America,Vancouver,Electronics,Laptop,121919,31593.11,6,3.3,10801,7046,8,3
+2025-08-03,India,Asia,Mumbai,Sports,Gym Bag,83137,8002.31,20,3.2,83756,7856,4,3
+2025-05-06,Canada,North America,Toronto,Fashion,Jacket,313809,87605.42,6,4.2,46268,1007,5,2
+2025-08-18,Pakistan,Asia,Karachi,Fashion,Jacket,18334,1656.81,16,3.1,6023,3324,2,8
+2025-06-15,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,50326,7216.34,11,3.4,18975,6225,9,3
+2025-11-12,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,234770,38636.68,10,3.0,95695,893,10,9
+2025-07-16,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Jacket,361444,30608.13,12,4.2,11388,6931,8,6
+2025-11-04,Pakistan,Asia,Karachi,Sports,Tennis Racket,119028,14450.21,19,3.5,84672,4467,9,6
+2025-03-16,United Arab Emirates,Middle East,Dubai,Fashion,Handbag,478568,83718.21,13,3.2,85856,6957,10,7
+2025-08-11,Saudi Arabia,Middle East,Riyadh,Sports,Gym Bag,350511,77011.0,4,3.6,41928,5336,9,2
+2026-01-20,United Kingdom,Europe,Manchester,Electronics,Laptop,427265,54608.72,7,4.1,22334,9717,3,6
+2025-10-11,United States,North America,Chicago,Electronics,Smartphone,189011,12919.42,14,3.5,83189,366,2,7
+2026-01-14,United States,North America,Los Angeles,Home,Vacuum Cleaner,282834,50806.51,3,3.8,74009,5873,1,4
+2026-05-15,Germany,Europe,Berlin,Fashion,Handbag,446745,85126.11,15,4.5,51593,9413,1,10
+2026-06-08,Canada,North America,Vancouver,Fashion,Shoes,314553,46400.53,2,3.2,12023,5540,1,4
+2025-11-20,Pakistan,Asia,Islamabad,Fashion,Shoes,217239,21771.67,18,4.7,11676,6976,6,8
+2024-12-27,Canada,North America,Toronto,Fashion,Handbag,16115,4603.5,10,4.0,24438,5748,4,8
+2025-12-09,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,285287,74882.66,13,4.7,55898,4827,2,9
+2026-04-12,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,404225,102286.92,11,4.5,51730,2218,9,3
+2024-07-21,Canada,North America,Vancouver,Home,Mixer,81929,11246.23,19,4.5,19810,7791,10,7
+2026-06-11,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,78025,9399.82,13,2.9,16185,7434,10,10
+2025-04-12,United Arab Emirates,Middle East,Dubai,Sports,Football,247713,32159.95,3,3.5,82431,7522,10,6
+2025-10-23,Pakistan,Asia,Islamabad,Electronics,Laptop,114631,12562.05,3,3.3,31219,9874,8,4
+2025-12-18,United States,North America,Chicago,Fashion,Shoes,397951,71004.58,18,3.9,88541,6632,2,7
+2025-10-21,Canada,North America,Toronto,Electronics,Smartphone,476404,95095.42,3,3.1,44888,7113,4,10
+2025-09-10,Pakistan,Asia,Islamabad,Home,Air Fryer,127783,23064.22,5,3.1,54521,5285,7,5
+2024-08-21,United Kingdom,Europe,Manchester,Sports,Tennis Racket,140400,38933.23,8,4.3,19046,2867,5,8
+2024-11-01,India,Asia,Mumbai,Fashion,Handbag,432608,44166.79,18,3.6,31749,3279,7,10
+2024-07-08,Canada,North America,Vancouver,Fashion,Shoes,446227,93042.23,2,4.9,38893,2955,2,5
+2026-04-27,Pakistan,Asia,Lahore,Electronics,Tablet,312684,24210.81,19,3.8,76859,8163,10,10
+2026-02-15,United Kingdom,Europe,Manchester,Electronics,Tablet,106878,9386.46,13,2.5,47225,132,2,1
+2025-09-26,Canada,North America,Vancouver,Electronics,Smartphone,83834,12255.2,10,3.8,75292,7263,1,7
+2025-03-19,Pakistan,Asia,Islamabad,Sports,Gym Bag,71490,7484.7,11,3.1,68066,2882,3,7
+2025-10-23,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,156142,12769.57,13,4.6,59156,3516,4,6
+2026-04-24,Canada,North America,Toronto,Fashion,Handbag,426494,95521.29,7,2.7,65909,7352,3,2
+2024-07-06,United Kingdom,Europe,London,Electronics,Smartphone,467706,108346.89,13,3.9,26923,7663,1,6
+2026-04-19,Canada,North America,Vancouver,Fashion,Handbag,484407,130549.55,8,4.7,56622,9804,1,10
+2025-10-16,Germany,Europe,Munich,Fashion,Handbag,306752,27743.27,13,4.8,47442,3253,1,10
+2024-07-15,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,289115,45796.94,9,4.6,59963,3358,1,9
+2025-07-24,India,Asia,Delhi,Home,Mixer,356397,59390.52,1,4.3,86645,8842,0,5
+2026-01-07,United States,North America,New York,Fashion,Handbag,395475,48106.32,5,3.1,71570,2855,10,4
+2025-04-11,Canada,North America,Toronto,Fashion,Handbag,422664,113169.41,16,2.8,56898,9046,4,6
+2026-05-14,India,Asia,Bangalore,Fashion,Jacket,63928,4745.23,11,4.1,25313,5049,4,3
+2024-09-05,United Arab Emirates,Middle East,Dubai,Sports,Football,63346,18347.31,20,2.9,61812,6865,7,9
+2025-04-27,Canada,North America,Vancouver,Fashion,Handbag,177461,33478.63,13,4.1,6506,1809,10,6
+2024-09-01,India,Asia,Mumbai,Home,Air Fryer,210084,61010.8,19,4.0,32058,1665,5,5
+2026-02-12,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,464939,124207.09,4,3.0,27845,1015,2,9
+2026-03-27,United States,North America,New York,Electronics,Tablet,381627,96760.96,9,3.0,22212,2431,7,6
+2026-03-27,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,196403,56643.42,18,3.2,72712,1877,1,3
+2024-09-20,Canada,North America,Vancouver,Electronics,Laptop,124590,25878.12,17,3.2,17769,7661,6,5
+2026-05-20,United Kingdom,Europe,London,Electronics,Laptop,174034,47532.97,8,2.9,32291,9373,10,9
+2025-04-22,United States,North America,New York,Home,Mixer,306950,67704.47,18,3.6,46575,2763,4,1
+2025-11-09,Germany,Europe,Munich,Fashion,Shoes,194386,45885.19,1,4.6,49155,7107,8,4
+2026-06-06,Pakistan,Asia,Karachi,Sports,Gym Bag,167464,28496.64,1,2.7,96384,7924,8,6
+2024-12-12,Canada,North America,Toronto,Home,Mixer,353664,106037.76,6,2.6,49559,6497,2,5
+2025-07-28,United Arab Emirates,Middle East,Dubai,Home,Mixer,238623,39986.48,6,3.3,90763,4843,4,4
+2025-11-12,Canada,North America,Vancouver,Fashion,Handbag,311757,34807.6,7,4.4,5761,1454,1,3
+2024-08-07,United States,North America,Chicago,Electronics,Laptop,73441,7786.34,18,4.9,39845,3129,4,1
+2024-11-28,India,Asia,Mumbai,Sports,Gym Bag,123616,12043.92,4,2.9,35248,9412,4,10
+2024-08-07,United States,North America,Chicago,Electronics,Smartphone,470599,49831.66,11,4.3,99934,571,4,8
+2026-04-12,Pakistan,Asia,Lahore,Fashion,Jacket,119188,26827.45,12,4.4,30456,2598,0,1
+2024-08-31,United Kingdom,Europe,Manchester,Home,Vacuum Cleaner,171145,35486.62,3,2.5,63005,3554,8,3
+2025-06-14,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,192296,47949.07,3,4.2,83598,5281,0,10
+2026-05-16,Germany,Europe,Munich,Sports,Gym Bag,18283,5384.28,7,4.7,16286,7118,4,1
+2025-05-25,United States,North America,Chicago,Sports,Football,467190,90496.01,1,2.9,56235,9602,5,3
+2025-09-02,United Kingdom,Europe,London,Electronics,Smartphone,76211,6780.25,15,4.5,49657,2627,10,5
+2026-01-20,India,Asia,Delhi,Sports,Gym Bag,407215,36412.29,16,3.7,67166,3821,2,7
+2025-02-03,India,Asia,Delhi,Fashion,Handbag,195472,38270.63,20,3.4,18624,7089,0,9
+2025-04-05,Canada,North America,Vancouver,Home,Mixer,331070,98230.16,13,4.6,94705,527,4,4
+2025-12-12,Pakistan,Asia,Karachi,Electronics,Tablet,186767,24585.73,5,4.1,97218,6471,6,8
+2025-10-31,Pakistan,Asia,Islamabad,Home,Mixer,271423,28419.31,2,3.3,81647,3737,3,4
+2024-08-20,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,308994,51139.35,15,2.6,7752,8122,1,9
+2025-12-17,United States,North America,Chicago,Home,Mixer,349247,43263.88,7,4.6,25790,421,7,6
+2024-07-26,United Kingdom,Europe,London,Home,Vacuum Cleaner,349588,90184.33,1,3.1,66729,5928,0,1
+2026-02-15,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Smartphone,497117,92690.54,5,4.1,84415,6853,2,3
+2025-09-01,United Kingdom,Europe,London,Fashion,Shoes,29031,4597.87,8,3.3,77533,7069,0,10
+2025-07-01,Canada,North America,Vancouver,Fashion,Jacket,406686,51055.01,3,4.1,92170,3865,8,9
+2026-06-01,Canada,North America,Toronto,Sports,Gym Bag,38184,3522.09,6,4.4,82812,2653,0,10
+2024-11-22,India,Asia,Delhi,Electronics,Smartphone,104723,6129.99,13,3.1,49173,9734,10,3
+2025-03-05,Canada,North America,Toronto,Electronics,Smartphone,108148,31371.33,10,3.9,59222,2476,3,1
+2025-07-14,India,Asia,Mumbai,Sports,Football,208817,53084.29,4,3.1,10449,2010,4,3
+2026-02-06,India,Asia,Mumbai,Electronics,Smartphone,328940,69408.62,2,4.1,29166,6286,3,2
+2025-08-26,India,Asia,Mumbai,Sports,Football,278568,59961.58,8,4.9,9388,6205,3,8
+2025-04-29,United States,North America,Chicago,Fashion,Jacket,95859,20452.04,14,4.1,64905,9474,0,6
+2025-10-17,Pakistan,Asia,Lahore,Fashion,Shoes,11255,2426.49,9,4.5,40393,2172,9,7
+2024-12-15,United Kingdom,Europe,London,Home,Mixer,188634,10514.19,2,2.6,87330,7722,1,8
+2025-03-04,United Kingdom,Europe,Manchester,Sports,Tennis Racket,135339,21455.81,8,4.2,50749,9750,4,8
+2025-09-24,United Kingdom,Europe,London,Fashion,Shoes,358062,86099.43,12,2.9,18691,2755,9,6
+2025-09-19,Germany,Europe,Berlin,Home,Air Fryer,268756,15078.01,9,4.5,13856,2126,6,5
+2024-08-03,Canada,North America,Vancouver,Fashion,Handbag,93486,4731.93,6,3.0,73378,7823,7,4
+2024-12-31,Germany,Europe,Munich,Home,Mixer,84476,10599.05,7,4.4,76274,7729,7,9
+2025-10-20,Canada,North America,Vancouver,Electronics,Tablet,245995,12925.9,15,4.8,82558,7916,1,5
+2024-08-20,Pakistan,Asia,Islamabad,Electronics,Laptop,427153,123536.61,10,4.7,10634,4583,2,5
+2026-05-12,Canada,North America,Toronto,Home,Vacuum Cleaner,306398,31252.35,5,3.5,60403,2414,8,3
+2025-12-04,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,242208,53642.8,5,4.9,8937,3079,4,2
+2025-03-23,United Kingdom,Europe,London,Fashion,Shoes,257786,59677.57,5,3.0,59039,4539,2,4
+2024-08-01,Germany,Europe,Munich,Electronics,Tablet,52756,5414.69,15,3.2,67513,6407,0,1
+2024-09-17,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,411528,54730.77,1,3.6,55209,8815,5,8
+2026-04-04,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,85572,20533.28,16,4.6,65435,5224,10,5
+2025-09-07,Pakistan,Asia,Lahore,Sports,Football,317968,77118.74,6,4.8,74807,3866,1,1
+2025-11-29,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,272588,55546.32,2,3.8,36744,5672,4,3
+2025-06-12,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Shoes,354342,98174.07,5,2.5,37913,5842,5,6
+2025-02-28,United Kingdom,Europe,London,Sports,Gym Bag,378156,39681.66,12,3.6,52150,1822,0,5
+2024-06-28,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,128358,35350.63,10,3.5,5147,7029,9,8
+2025-04-10,Pakistan,Asia,Lahore,Sports,Gym Bag,445746,112715.66,18,4.2,30947,1102,1,3
+2025-08-26,India,Asia,Delhi,Home,Vacuum Cleaner,156089,10112.38,9,2.7,78755,2142,7,6
+2025-01-17,Pakistan,Asia,Karachi,Fashion,Jacket,475828,58292.66,9,3.5,83683,9580,7,7
+2024-08-12,United Arab Emirates,Middle East,Abu Dhabi,Sports,Gym Bag,182797,53457.12,8,3.5,29929,3969,10,2
+2024-11-27,Saudi Arabia,Middle East,Riyadh,Home,Mixer,430720,35135.84,20,4.3,68422,4820,5,3
+2025-11-05,Germany,Europe,Berlin,Fashion,Handbag,54229,15696.61,10,4.5,20225,8623,0,10
+2024-12-02,Canada,North America,Toronto,Fashion,Handbag,32104,4802.23,4,3.5,30303,1625,1,10
+2026-03-01,United Arab Emirates,Middle East,Abu Dhabi,Sports,Tennis Racket,430356,30123.95,17,2.5,83938,1453,1,7
+2024-08-29,United Kingdom,Europe,London,Electronics,Tablet,37592,3606.47,1,4.2,44630,4678,3,2
+2025-01-26,Pakistan,Asia,Lahore,Fashion,Handbag,291496,49151.67,12,4.2,21201,6263,8,7
+2025-12-11,United States,North America,Chicago,Electronics,Tablet,92815,21945.9,20,3.0,84480,9307,2,4
+2024-08-10,United Arab Emirates,Middle East,Dubai,Home,Mixer,370626,40885.04,11,4.3,19638,8583,6,5
+2025-02-15,Canada,North America,Vancouver,Electronics,Tablet,246473,22362.32,9,2.5,12270,5077,6,7
+2026-01-17,Pakistan,Asia,Islamabad,Fashion,Handbag,340048,28473.04,4,3.2,95305,8373,2,5
+2025-08-05,United Kingdom,Europe,Manchester,Home,Mixer,282179,50164.47,10,2.7,99749,7912,4,2
+2024-07-19,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,64068,7713.07,15,3.7,42117,4579,10,2
+2025-11-28,India,Asia,Delhi,Sports,Gym Bag,460010,40678.87,20,2.6,26811,4935,8,10
+2025-07-29,Germany,Europe,Berlin,Sports,Tennis Racket,447928,23635.2,6,3.9,87798,2448,7,4
+2024-12-25,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,29964,4632.4,8,4.4,58799,9051,8,9
+2026-04-27,United Kingdom,Europe,Manchester,Sports,Football,98405,13196.7,10,3.6,10732,4618,5,9
+2025-02-16,Saudi Arabia,Middle East,Jeddah,Home,Vacuum Cleaner,178928,22413.9,15,4.4,24044,1004,6,7
+2024-09-14,United States,North America,Los Angeles,Fashion,Shoes,352680,64087.3,13,3.1,91643,7648,9,6
+2026-01-26,United Kingdom,Europe,London,Home,Air Fryer,431279,100670.68,3,2.6,51468,8430,3,6
+2025-01-20,Pakistan,Asia,Islamabad,Electronics,Smartphone,235011,69628.1,18,4.8,36375,4515,0,5
+2025-08-19,Saudi Arabia,Middle East,Jeddah,Home,Air Fryer,471461,91644.17,6,4.0,39112,1005,7,3
+2025-07-03,Germany,Europe,Munich,Electronics,Smartphone,226212,61105.85,14,3.8,85999,619,1,2
+2025-10-15,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,81752,11036.79,5,4.3,61349,5680,10,7
+2024-07-17,United States,North America,Chicago,Fashion,Jacket,477388,111486.75,11,4.7,45979,224,4,10
+2025-11-27,United States,North America,New York,Home,Air Fryer,31379,7814.38,10,4.5,19516,5742,4,10
+2025-10-06,Canada,North America,Vancouver,Fashion,Shoes,334156,88652.55,5,2.9,10325,4527,4,7
+2025-12-27,United States,North America,Los Angeles,Fashion,Shoes,48370,7918.66,14,2.9,58656,7888,8,2
+2024-11-27,Germany,Europe,Berlin,Electronics,Laptop,449814,70381.81,5,2.9,52683,3114,0,8
+2025-07-25,India,Asia,Bangalore,Home,Air Fryer,233275,34622.67,19,4.7,94139,4654,5,4
+2025-01-02,India,Asia,Mumbai,Home,Mixer,12204,2335.83,5,4.1,55434,4962,10,3
+2025-04-09,India,Asia,Delhi,Home,Mixer,406501,43485.38,14,4.8,15188,4501,10,3
+2026-02-20,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,398054,109682.58,5,3.9,77860,5952,1,10
+2024-07-17,Canada,North America,Vancouver,Fashion,Handbag,438789,93328.62,10,4.5,37572,8547,5,9
+2024-08-05,Pakistan,Asia,Karachi,Fashion,Jacket,117746,10804.0,17,4.6,13212,7368,3,10
+2025-08-28,Germany,Europe,Berlin,Fashion,Handbag,11904,3084.79,16,4.4,14295,3672,6,7
+2024-10-01,Canada,North America,Vancouver,Electronics,Laptop,45287,6591.95,13,4.1,84102,5766,4,8
+2024-10-15,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,165711,29623.32,16,4.3,51204,203,6,3
+2026-05-21,India,Asia,Mumbai,Fashion,Jacket,320849,36792.87,9,3.8,88769,3727,9,6
+2024-07-19,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,179709,29876.83,11,3.3,85540,656,0,3
+2024-10-01,Germany,Europe,Munich,Electronics,Tablet,296074,64059.36,16,4.8,33229,272,7,8
+2025-01-07,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,49884,13301.4,13,2.7,96893,1502,4,8
+2025-09-19,India,Asia,Mumbai,Sports,Tennis Racket,177121,43981.5,5,2.7,65825,5072,5,9
+2025-12-19,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,348721,103331.41,13,4.5,11728,4217,3,3
+2024-07-31,India,Asia,Delhi,Fashion,Shoes,402095,53471.38,15,2.6,36956,1721,1,3
+2025-04-02,United Kingdom,Europe,Manchester,Fashion,Shoes,263234,76285.53,9,2.8,31543,7406,1,10
+2024-08-11,United Kingdom,Europe,London,Sports,Tennis Racket,42030,4344.01,14,4.9,95910,2732,10,8
+2024-07-23,United Kingdom,Europe,Manchester,Fashion,Shoes,190140,42727.93,5,4.8,43668,2804,10,9
+2026-05-03,Canada,North America,Vancouver,Fashion,Shoes,46676,9161.15,17,4.0,62691,2878,9,1
+2025-09-14,India,Asia,Mumbai,Home,Vacuum Cleaner,279601,55293.07,6,5.0,92568,1494,8,6
+2024-07-09,United States,North America,Los Angeles,Fashion,Jacket,367729,82839.52,10,3.0,42476,1808,4,4
+2025-10-19,Germany,Europe,Berlin,Fashion,Shoes,293620,70355.12,6,2.6,70737,886,7,7
+2025-01-07,Saudi Arabia,Middle East,Jeddah,Sports,Football,130244,14694.5,4,3.8,23759,5981,7,9
+2025-10-16,United States,North America,Chicago,Sports,Football,293414,28742.89,10,3.3,76832,9556,6,5
+2025-02-26,Saudi Arabia,Middle East,Jeddah,Electronics,Smartphone,344411,88869.99,20,3.0,18585,5649,5,5
+2025-03-08,United Kingdom,Europe,London,Home,Vacuum Cleaner,16914,1577.28,10,3.3,81919,5023,6,3
+2024-08-19,Pakistan,Asia,Lahore,Home,Vacuum Cleaner,425426,22901.27,19,3.2,88973,4182,2,5
+2025-09-04,Canada,North America,Toronto,Home,Air Fryer,67540,12037.76,10,4.5,34460,9688,6,3
+2025-02-05,Germany,Europe,Berlin,Home,Air Fryer,484915,49819.47,13,3.0,56271,7559,5,6
+2026-03-16,United States,North America,New York,Sports,Gym Bag,109733,29438.72,4,4.3,52821,3329,6,1
+2025-07-14,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,275332,21923.66,7,4.1,74274,1656,1,9
+2026-01-09,Germany,Europe,Munich,Electronics,Laptop,130795,30931.32,4,4.3,85122,997,2,6
+2026-05-28,United Kingdom,Europe,London,Fashion,Handbag,292746,75874.86,8,4.1,18389,4644,6,6
+2025-07-23,United States,North America,Los Angeles,Electronics,Laptop,483907,128495.42,15,4.8,95579,6996,10,3
+2024-07-02,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,314947,72425.38,4,3.3,23396,9613,10,2
+2025-09-15,Saudi Arabia,Middle East,Jeddah,Fashion,Handbag,103801,10063.76,2,4.9,21539,9523,0,2
+2024-10-08,United Kingdom,Europe,Manchester,Fashion,Jacket,51006,7130.13,6,3.0,95184,6303,2,6
+2025-05-31,Germany,Europe,Berlin,Fashion,Shoes,354679,71765.27,10,3.5,32295,5201,2,6
+2025-04-24,Canada,North America,Vancouver,Electronics,Tablet,482904,48863.19,7,3.5,19693,6309,0,8
+2025-11-07,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,178471,36016.28,5,3.6,21351,4674,9,3
+2025-01-08,Canada,North America,Toronto,Sports,Gym Bag,79004,4669.86,18,4.6,68017,7736,4,3
+2026-05-16,United Kingdom,Europe,Manchester,Home,Mixer,168230,34772.56,7,2.7,46524,8161,7,1
+2025-09-21,India,Asia,Delhi,Sports,Tennis Racket,451010,39219.22,4,3.7,57650,6790,8,2
+2025-06-16,Canada,North America,Vancouver,Home,Vacuum Cleaner,151907,44788.9,18,4.2,55209,2322,6,9
+2025-11-20,United States,North America,Los Angeles,Home,Air Fryer,290665,40813.66,16,3.7,90931,3704,2,9
+2025-03-18,United Kingdom,Europe,London,Fashion,Shoes,197065,29631.26,12,4.5,66841,496,0,7
+2025-10-19,Pakistan,Asia,Islamabad,Electronics,Smartphone,467705,136655.7,7,4.1,58607,6626,7,9
+2026-06-17,United Kingdom,Europe,London,Sports,Football,477653,117867.26,14,3.8,28679,3908,2,3
+2025-06-13,Germany,Europe,Berlin,Sports,Football,331050,57016.26,20,4.6,37094,9888,7,6
+2024-11-29,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,331608,92519.2,15,2.5,26415,8496,5,2
+2025-07-01,Canada,North America,Toronto,Sports,Football,263605,46433.96,4,4.1,43395,6375,2,5
+2025-12-17,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,155665,14836.31,1,3.8,63970,6689,5,8
+2026-03-13,India,Asia,Bangalore,Electronics,Laptop,376504,28576.34,3,3.2,62389,7926,10,6
+2026-05-29,Saudi Arabia,Middle East,Riyadh,Electronics,Tablet,259876,15118.06,14,4.7,77818,7342,7,9
+2025-04-17,Saudi Arabia,Middle East,Riyadh,Sports,Tennis Racket,321767,87057.51,2,4.1,78668,1671,8,7
+2024-08-11,Pakistan,Asia,Lahore,Fashion,Shoes,392517,54246.61,17,3.2,5443,4499,3,2
+2024-11-26,India,Asia,Mumbai,Fashion,Shoes,150952,39404.07,14,3.9,32024,1515,3,9
+2025-12-07,Pakistan,Asia,Islamabad,Sports,Tennis Racket,378889,83492.44,17,4.9,36246,6271,7,6
+2024-09-24,United Kingdom,Europe,Manchester,Sports,Football,334553,46763.74,12,5.0,58214,1506,1,6
+2025-06-20,Saudi Arabia,Middle East,Riyadh,Home,Vacuum Cleaner,88192,9621.94,10,3.9,74128,8699,8,8
+2025-12-24,Pakistan,Asia,Islamabad,Fashion,Shoes,146875,17339.91,1,3.8,29458,3636,10,6
+2025-09-11,Canada,North America,Vancouver,Home,Air Fryer,348403,36039.93,19,3.3,33861,6245,2,7
+2025-12-07,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,441287,56929.19,12,2.6,90544,8094,3,7
+2026-02-26,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,300298,48902.47,20,3.4,90485,3209,5,10
+2025-04-19,India,Asia,Bangalore,Home,Air Fryer,304259,16887.07,9,3.4,6636,8722,10,7
+2024-12-23,United Kingdom,Europe,Manchester,Sports,Gym Bag,412921,111245.92,11,3.2,85925,1784,10,7
+2025-06-21,Pakistan,Asia,Karachi,Sports,Football,215600,24670.75,5,2.8,75469,296,5,10
+2024-12-04,Germany,Europe,Munich,Electronics,Smartphone,309286,74082.92,1,5.0,67164,1824,5,2
+2024-06-29,United States,North America,Los Angeles,Electronics,Laptop,75890,5531.71,3,4.2,52549,4676,8,1
+2024-11-28,United Kingdom,Europe,London,Sports,Tennis Racket,277296,67792.45,3,4.4,98798,7945,10,6
+2024-08-08,Saudi Arabia,Middle East,Jeddah,Sports,Football,253485,33570.29,8,2.7,98986,2461,3,1
+2026-01-04,Germany,Europe,Munich,Fashion,Handbag,121181,19136.31,3,4.6,33546,8928,5,9
+2026-03-08,United States,North America,New York,Electronics,Laptop,312895,29746.52,14,4.8,89489,1926,0,5
+2024-08-15,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,90910,12398.48,20,4.2,12088,1243,3,7
+2025-09-09,Pakistan,Asia,Karachi,Sports,Tennis Racket,367683,88958.14,5,3.7,77200,1855,3,8
+2026-05-19,Saudi Arabia,Middle East,Riyadh,Home,Mixer,40610,5897.89,10,2.9,14468,8060,6,9
+2025-06-11,United States,North America,Los Angeles,Sports,Tennis Racket,162410,27661.88,13,3.1,16121,8496,2,4
+2025-11-08,Germany,Europe,Munich,Home,Vacuum Cleaner,221672,18887.53,14,4.6,34078,2163,1,7
+2025-10-31,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,335853,46004.51,3,3.9,89883,2632,5,5
+2026-04-14,Germany,Europe,Munich,Sports,Football,246598,37517.04,10,3.9,13170,8857,6,4
+2025-12-12,Pakistan,Asia,Islamabad,Fashion,Handbag,391545,56664.11,13,4.7,76468,5670,9,1
+2026-05-03,United States,North America,New York,Home,Vacuum Cleaner,49401,8870.25,6,2.6,71936,6519,0,3
+2024-09-18,United Kingdom,Europe,Manchester,Fashion,Shoes,134561,34333.96,5,3.0,63692,1106,9,4
+2024-11-15,United States,North America,New York,Sports,Football,225443,52159.88,11,4.5,27891,8251,6,7
+2024-10-08,India,Asia,Bangalore,Sports,Gym Bag,159861,18923.8,10,2.8,57148,3066,10,6
+2025-01-12,United Kingdom,Europe,London,Electronics,Tablet,24145,6383.21,12,3.8,95093,9101,5,1
+2025-01-05,Canada,North America,Vancouver,Sports,Gym Bag,414420,42160.03,1,4.0,20527,5515,6,2
+2025-06-14,India,Asia,Bangalore,Fashion,Shoes,14000,2092.33,2,3.4,22372,9216,1,10
+2024-10-03,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,298262,34108.89,17,3.7,67090,6342,2,2
+2024-10-15,Canada,North America,Vancouver,Home,Air Fryer,306481,36961.81,10,2.5,17087,7082,7,9
+2025-10-03,United Arab Emirates,Middle East,Abu Dhabi,Home,Vacuum Cleaner,402140,56948.39,11,4.7,32217,8759,3,10
+2024-09-04,United Arab Emirates,Middle East,Dubai,Fashion,Shoes,341673,55726.85,10,4.7,89751,2707,10,3
+2025-10-03,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Tablet,218560,42935.51,1,3.0,36573,9873,5,1
+2025-07-10,United States,North America,Los Angeles,Sports,Gym Bag,363932,23916.18,11,4.5,69303,8476,10,5
+2025-04-29,United States,North America,New York,Electronics,Tablet,71589,13422.0,14,4.3,85468,4197,4,9
+2025-05-12,Pakistan,Asia,Lahore,Fashion,Jacket,357172,44048.04,4,4.6,47247,4179,9,2
+2026-06-14,India,Asia,Delhi,Fashion,Jacket,88867,13376.18,17,3.4,16924,8696,6,8
+2025-05-01,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,99248,10670.36,17,3.8,9877,3577,8,6
+2025-06-09,Germany,Europe,Berlin,Fashion,Handbag,170321,29841.28,3,3.8,99364,488,9,5
+2025-01-19,United Kingdom,Europe,Manchester,Fashion,Jacket,196916,58179.11,6,3.0,20715,6225,10,6
+2026-02-02,India,Asia,Mumbai,Fashion,Handbag,422367,98570.66,17,4.8,52357,786,1,7
+2025-10-27,Pakistan,Asia,Islamabad,Fashion,Shoes,130407,22597.54,7,4.3,82534,5327,8,6
+2026-05-16,United States,North America,Chicago,Sports,Football,379421,68415.73,3,2.8,85074,8271,2,5
+2025-05-14,Canada,North America,Vancouver,Sports,Gym Bag,265683,79652.12,6,3.6,26342,2857,0,4
+2024-08-13,Saudi Arabia,Middle East,Jeddah,Sports,Gym Bag,10350,2683.33,18,3.3,62593,880,4,1
+2025-07-12,Saudi Arabia,Middle East,Riyadh,Fashion,Shoes,151331,19829.97,15,4.5,24789,2687,0,5
+2024-12-15,United States,North America,Chicago,Fashion,Jacket,381234,111721.95,5,3.1,99432,6107,10,10
+2025-11-05,Saudi Arabia,Middle East,Jeddah,Electronics,Laptop,328994,37207.48,1,5.0,65595,4501,9,1
+2025-01-11,United Kingdom,Europe,London,Sports,Tennis Racket,363415,99818.27,18,4.3,11132,1746,7,3
+2025-06-18,Saudi Arabia,Middle East,Jeddah,Sports,Tennis Racket,299693,38377.78,12,3.9,14748,5718,10,3
+2024-10-04,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,11899,1012.69,7,3.1,74056,1334,10,7
+2026-05-10,Pakistan,Asia,Islamabad,Home,Air Fryer,145418,7561.8,19,2.6,37374,2818,9,6
+2024-07-26,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,432571,109784.93,15,4.1,15784,4337,10,9
+2025-04-20,India,Asia,Delhi,Electronics,Tablet,130134,27245.07,1,3.1,40864,4753,0,3
+2025-04-07,Canada,North America,Toronto,Fashion,Shoes,11841,3090.31,11,3.6,26272,3893,9,5
+2025-07-24,Pakistan,Asia,Lahore,Sports,Football,330702,57973.26,15,4.7,35346,5769,2,10
+2025-07-30,Pakistan,Asia,Islamabad,Fashion,Shoes,174370,44024.39,10,4.7,27462,8654,7,6
+2024-09-14,United Kingdom,Europe,London,Sports,Tennis Racket,435804,130019.09,16,3.1,33329,8789,8,8
+2026-05-17,Pakistan,Asia,Karachi,Electronics,Laptop,112779,28131.33,9,2.6,27266,2094,9,8
+2026-06-17,Pakistan,Asia,Lahore,Sports,Football,89403,25906.83,16,2.8,91520,9857,2,3
+2025-10-18,Pakistan,Asia,Islamabad,Electronics,Tablet,62839,6256.94,4,3.9,29007,7137,5,6
+2024-11-24,Germany,Europe,Berlin,Home,Air Fryer,63362,13888.35,13,2.8,93261,5059,10,1
+2026-03-25,United States,North America,Los Angeles,Fashion,Shoes,334172,72786.24,19,3.7,84880,8994,8,9
+2026-05-19,Canada,North America,Toronto,Fashion,Shoes,439975,95656.09,17,4.1,62661,4585,8,8
+2025-02-15,India,Asia,Bangalore,Sports,Tennis Racket,254068,73715.07,20,3.8,89882,6987,10,3
+2024-08-07,United Kingdom,Europe,Manchester,Sports,Gym Bag,175024,21695.06,5,4.8,72310,144,10,9
+2025-03-18,Canada,North America,Toronto,Home,Vacuum Cleaner,398893,104858.49,9,3.5,30402,8313,1,8
+2024-12-13,Canada,North America,Toronto,Electronics,Tablet,136814,21910.9,20,3.6,83054,4201,6,7
+2025-03-23,United Arab Emirates,Middle East,Dubai,Electronics,Laptop,280360,30532.74,6,5.0,88960,5742,10,5
+2026-05-24,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,244949,16080.77,19,3.9,22503,6057,2,4
+2025-01-24,United States,North America,New York,Sports,Tennis Racket,98651,24613.23,11,4.9,25122,3864,2,9
+2025-03-23,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,243914,53768.76,4,4.2,25835,3968,1,2
+2025-06-28,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,493475,50780.78,13,3.8,62368,2869,1,10
+2025-10-01,United States,North America,New York,Electronics,Laptop,386125,67987.45,7,5.0,82513,8505,10,6
+2025-12-22,India,Asia,Bangalore,Home,Air Fryer,255593,24750.11,1,4.2,97141,7501,5,2
+2026-05-11,Saudi Arabia,Middle East,Riyadh,Sports,Football,385298,115478.06,15,2.8,91720,5260,5,1
+2025-03-24,United Kingdom,Europe,London,Fashion,Handbag,51212,10257.45,20,2.9,84467,1757,5,4
+2025-08-19,United Kingdom,Europe,London,Electronics,Laptop,42241,6597.99,13,4.1,9436,9191,4,1
+2024-07-20,India,Asia,Bangalore,Electronics,Tablet,447260,40722.96,9,3.4,55174,8737,4,4
+2024-09-19,Pakistan,Asia,Karachi,Home,Air Fryer,352875,71398.84,15,3.4,8294,3103,5,4
+2024-11-27,Germany,Europe,Berlin,Home,Air Fryer,137038,22615.2,19,3.2,75132,4145,1,9
+2026-01-24,India,Asia,Delhi,Sports,Football,487795,129531.52,13,4.5,21717,6299,7,2
+2025-06-04,Canada,North America,Vancouver,Home,Mixer,358993,92563.99,20,4.6,76732,9976,8,8
+2025-04-23,Pakistan,Asia,Islamabad,Fashion,Handbag,114662,32895.07,14,5.0,89088,272,6,4
+2024-07-18,Canada,North America,Vancouver,Fashion,Handbag,226115,15067.38,7,3.3,21108,3769,2,9
+2024-09-10,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,26894,7040.94,11,4.2,71750,3809,7,3
+2024-08-23,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,481904,120801.23,15,2.9,37146,6175,5,10
+2024-07-24,Saudi Arabia,Middle East,Riyadh,Fashion,Jacket,104640,13703.01,19,4.6,12446,8715,2,7
+2024-09-28,Canada,North America,Vancouver,Sports,Gym Bag,64982,3306.76,14,4.0,93581,1945,0,9
+2025-12-19,Canada,North America,Vancouver,Sports,Tennis Racket,32893,7778.05,20,3.9,18417,7716,2,8
+2026-05-07,United States,North America,Chicago,Electronics,Laptop,478574,61329.26,4,4.9,65569,3087,7,4
+2025-10-23,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,225005,31241.2,6,3.3,83607,7159,2,5
+2025-12-27,Canada,North America,Toronto,Electronics,Smartphone,78596,9640.76,16,3.8,41552,1478,9,4
+2025-04-05,United Arab Emirates,Middle East,Dubai,Electronics,Tablet,131632,29721.06,14,3.0,58235,7167,1,3
+2024-07-22,United States,North America,New York,Electronics,Tablet,275984,60424.39,14,4.3,70580,7999,4,9
+2025-12-05,India,Asia,Delhi,Electronics,Laptop,254370,65532.89,7,2.9,64542,8354,2,8
+2024-06-25,United Arab Emirates,Middle East,Dubai,Sports,Tennis Racket,18313,4430.38,10,2.7,7412,509,2,6
+2025-03-05,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,125540,13238.31,19,2.5,21088,1609,2,5
+2025-09-14,Canada,North America,Vancouver,Home,Mixer,157498,39614.94,16,4.4,41937,1876,7,7
+2025-01-06,India,Asia,Delhi,Sports,Gym Bag,195687,13781.01,9,2.5,96799,8035,2,7
+2025-10-03,Germany,Europe,Munich,Electronics,Smartphone,409074,92989.97,6,2.5,18388,9831,2,7
+2024-09-16,United Kingdom,Europe,London,Home,Vacuum Cleaner,448961,68534.79,16,2.9,36670,527,1,4
+2025-01-09,Pakistan,Asia,Lahore,Fashion,Shoes,49344,5744.16,20,4.5,11247,4519,10,10
+2024-10-16,Canada,North America,Vancouver,Fashion,Jacket,168259,9908.71,1,4.2,53171,5663,10,3
+2026-02-28,India,Asia,Delhi,Electronics,Laptop,474271,31387.12,10,2.5,6329,1683,5,2
+2025-04-22,United Arab Emirates,Middle East,Abu Dhabi,Fashion,Handbag,158021,29725.93,9,3.9,75765,9988,8,3
+2025-12-25,India,Asia,Mumbai,Fashion,Shoes,55362,15491.91,13,3.3,37779,5393,0,8
+2025-01-22,United States,North America,Los Angeles,Electronics,Smartphone,212725,63657.11,8,3.9,31577,705,9,9
+2026-06-23,Germany,Europe,Munich,Electronics,Laptop,419967,69756.01,19,4.9,84154,8389,1,6
+2025-06-02,United Kingdom,Europe,London,Sports,Tennis Racket,343928,19296.7,13,4.9,36328,7483,10,1
+2026-03-04,Canada,North America,Vancouver,Home,Mixer,93470,12513.32,17,3.0,91910,5083,7,9
+2024-08-16,United States,North America,New York,Sports,Football,440032,85710.78,13,2.9,34114,1926,10,4
+2026-06-20,Germany,Europe,Berlin,Fashion,Handbag,234166,41476.8,1,2.9,92704,6625,7,5
+2024-11-24,India,Asia,Delhi,Home,Vacuum Cleaner,441821,38861.82,11,3.1,98286,6722,9,9
+2025-03-18,Saudi Arabia,Middle East,Riyadh,Sports,Football,36105,2579.49,10,3.3,62809,8477,0,2
+2025-12-20,India,Asia,Delhi,Electronics,Smartphone,404746,56220.57,6,4.2,67976,8923,10,6
+2025-04-29,Germany,Europe,Berlin,Electronics,Laptop,133642,8485.16,8,4.6,76790,6247,6,8
+2025-05-09,India,Asia,Delhi,Sports,Tennis Racket,356280,77139.13,11,4.8,14779,3297,4,4
+2026-06-16,India,Asia,Bangalore,Electronics,Smartphone,267875,22500.67,2,3.3,25141,6226,10,10
+2026-03-07,United Kingdom,Europe,Manchester,Electronics,Smartphone,160752,19099.4,17,4.1,58871,8323,4,6
+2026-02-11,United States,North America,Los Angeles,Sports,Tennis Racket,86424,19607.54,12,2.6,93802,4504,3,7
+2026-05-10,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,326941,59740.07,14,2.8,10958,3707,10,5
+2025-07-30,Canada,North America,Toronto,Fashion,Handbag,494265,104609.2,20,3.5,76941,7705,8,9
+2024-11-16,United States,North America,Los Angeles,Electronics,Laptop,155007,14547.52,11,4.6,88708,2432,0,2
+2025-01-17,India,Asia,Delhi,Fashion,Jacket,315046,47664.24,4,3.4,52731,5340,4,9
+2024-10-30,United States,North America,Los Angeles,Sports,Gym Bag,146159,42200.99,4,2.8,13060,8545,7,4
+2024-08-08,United Arab Emirates,Middle East,Dubai,Sports,Football,411161,44541.15,12,4.3,60388,5454,2,2
+2024-12-29,India,Asia,Bangalore,Sports,Gym Bag,29814,6830.78,3,3.4,85152,7233,0,1
+2025-09-23,Pakistan,Asia,Lahore,Fashion,Jacket,263324,40254.4,11,3.0,99206,7672,5,8
+2025-10-09,Germany,Europe,Munich,Electronics,Laptop,393595,41727.45,5,2.8,59043,4776,1,2
+2026-06-21,Saudi Arabia,Middle East,Riyadh,Electronics,Laptop,332354,25148.15,10,4.4,98524,446,4,8
+2025-08-04,Canada,North America,Toronto,Electronics,Tablet,426368,52990.26,14,4.2,45595,7332,5,3
+2025-11-27,United States,North America,New York,Home,Vacuum Cleaner,447239,75951.91,14,2.7,56300,9795,2,1
+2025-05-22,Saudi Arabia,Middle East,Riyadh,Fashion,Handbag,27582,2781.75,18,4.5,50731,5529,10,2
+2025-11-05,Canada,North America,Toronto,Fashion,Handbag,238159,17143.33,13,3.2,35800,4597,8,3
+2026-03-14,Canada,North America,Vancouver,Sports,Tennis Racket,88694,21783.32,6,4.6,44499,4349,0,6
+2026-01-25,United States,North America,Los Angeles,Electronics,Tablet,183942,36328.59,5,2.8,93374,4437,5,1
+2024-11-10,United States,North America,Los Angeles,Electronics,Tablet,354279,82921.11,9,3.1,91554,2628,1,9
+2025-09-12,Saudi Arabia,Middle East,Riyadh,Electronics,Smartphone,297213,25661.68,16,4.6,99115,5432,5,3
+2026-02-28,Germany,Europe,Berlin,Fashion,Jacket,144406,17047.48,18,3.7,82657,6228,9,4
+2025-10-05,United Kingdom,Europe,Manchester,Fashion,Jacket,293352,66982.87,7,2.7,54050,3299,5,7
+2025-03-26,Saudi Arabia,Middle East,Riyadh,Home,Mixer,488758,50270.06,15,3.2,94215,2645,6,2
+2025-12-04,United Arab Emirates,Middle East,Dubai,Home,Vacuum Cleaner,434577,43546.97,6,4.8,83216,6256,2,1
+2024-08-07,India,Asia,Bangalore,Electronics,Smartphone,73719,21225.47,7,4.8,8105,1988,6,8
+2025-10-22,United Kingdom,Europe,London,Electronics,Tablet,152624,28689.9,6,3.2,35725,6454,1,9
+2024-12-10,United States,North America,Chicago,Sports,Football,464102,119138.05,2,3.4,70948,4216,2,9
+2024-07-17,United States,North America,New York,Home,Vacuum Cleaner,494758,45664.29,9,3.1,5689,5832,4,7
+2025-05-01,Germany,Europe,Munich,Fashion,Jacket,207791,43009.95,13,4.2,59696,274,1,9
+2024-09-23,United States,North America,New York,Fashion,Shoes,215579,22424.63,16,3.5,91438,2368,9,4
+2024-08-30,Germany,Europe,Berlin,Home,Air Fryer,112844,6677.4,19,2.9,38644,1024,10,8
+2025-06-02,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,193185,17974.03,13,3.8,65636,7434,9,9
+2024-10-02,Pakistan,Asia,Karachi,Home,Vacuum Cleaner,369450,24518.9,5,3.8,82888,2492,7,10
+2025-02-03,Saudi Arabia,Middle East,Jeddah,Fashion,Jacket,416264,109569.9,1,3.3,69315,3121,3,10
+2025-04-19,Pakistan,Asia,Lahore,Electronics,Laptop,477539,82775.54,11,2.8,87372,4455,3,4
+2025-05-29,India,Asia,Delhi,Home,Air Fryer,56635,13413.88,4,4.6,96486,1684,7,6
+2025-02-04,United Arab Emirates,Middle East,Abu Dhabi,Electronics,Laptop,367714,86196.97,17,2.8,75248,8538,7,4
+2024-09-22,India,Asia,Mumbai,Fashion,Handbag,161905,44028.68,8,2.8,43008,428,7,5
+2025-10-05,United Arab Emirates,Middle East,Dubai,Electronics,Smartphone,315043,84505.58,4,4.0,12116,9358,2,7
+2025-05-31,United Arab Emirates,Middle East,Dubai,Fashion,Jacket,61789,17095.87,7,4.1,11869,2061,8,8
+2025-05-09,United States,North America,Chicago,Sports,Football,260160,40788.55,15,3.4,97095,8585,8,3
+2025-09-28,Pakistan,Asia,Islamabad,Sports,Gym Bag,14599,2476.89,5,2.8,24426,121,10,9
+2026-04-27,United States,North America,Los Angeles,Home,Air Fryer,274061,41401.43,8,4.3,34334,2553,2,7
+2025-06-02,Canada,North America,Vancouver,Electronics,Tablet,290218,28643.42,6,2.8,52918,2620,9,3
+2025-01-17,United States,North America,New York,Home,Air Fryer,280917,25656.89,4,4.9,67593,7719,10,1
+2025-06-21,United Arab Emirates,Middle East,Dubai,Home,Air Fryer,29258,6123.46,1,4.1,73512,4288,6,2
+2025-10-05,Canada,North America,Vancouver,Sports,Gym Bag,54605,3136.12,13,5.0,19539,6420,3,2
+2025-04-10,Germany,Europe,Berlin,Sports,Football,272771,39134.87,7,3.5,13271,3670,1,6
+2025-04-25,United States,North America,Los Angeles,Fashion,Shoes,189240,29674.01,17,4.1,30292,2987,0,4
+2026-01-08,Germany,Europe,Munich,Electronics,Tablet,449984,103388.16,2,3.5,49803,6340,9,8
+2024-09-09,United States,North America,Chicago,Home,Mixer,443224,99936.25,19,2.6,36967,946,5,8
+2025-01-18,Germany,Europe,Munich,Sports,Football,165691,19832.9,4,3.5,21775,8001,6,2
+2025-01-26,India,Asia,Delhi,Fashion,Jacket,106589,15064.97,4,4.9,24304,6048,1,8
+2024-11-22,United Arab Emirates,Middle East,Abu Dhabi,Home,Air Fryer,343861,21472.23,17,4.2,61244,5135,4,5
+2025-03-10,Pakistan,Asia,Karachi,Electronics,Laptop,138269,18012.56,5,3.0,76153,8786,2,3
+2026-04-10,United Kingdom,Europe,London,Sports,Football,476916,70642.76,15,2.6,10983,4217,3,2
+2025-03-15,Canada,North America,Vancouver,Electronics,Smartphone,276326,58475.04,1,3.2,70522,8984,3,7
+2024-11-11,United Arab Emirates,Middle East,Abu Dhabi,Home,Mixer,193804,27015.02,15,3.2,54683,4992,10,7
+2026-01-25,India,Asia,Bangalore,Electronics,Laptop,496525,53298.89,7,3.2,9762,7846,9,9
+2025-08-01,Canada,North America,Vancouver,Electronics,Tablet,64543,16191.71,14,3.3,98487,6568,8,8
+2025-07-24,Saudi Arabia,Middle East,Jeddah,Home,Mixer,295621,84692.78,6,3.7,89811,5144,0,3
+2025-05-12,Pakistan,Asia,Karachi,Electronics,Tablet,123170,25690.8,6,4.7,20931,7287,4,2
